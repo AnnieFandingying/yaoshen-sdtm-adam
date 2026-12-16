@@ -1,0 +1,9 @@
+USUBJID,FASFL,IRCEVFL,TRTAN,TRTA,RESP,BOR07,RESP14,BOR14
+SYN-001,Y,Y,1,Synthetic cohort,1,CR,1,CR
+SYN-002,Y,Y,1,Synthetic cohort,1,PR,1,PR
+SYN-003,Y,Y,1,Synthetic cohort,1,PR,0,SD
+SYN-004,Y,Y,1,Synthetic cohort,0,SD,1,PR
+SYN-005,Y,Y,1,Synthetic cohort,0,PD,0,PD
+SYN-006,Y,Y,1,Synthetic cohort,0,NE,1,PR
+SYN-007,Y,N,1,Synthetic cohort,0,MISSING,0,MISSING
+SYN-008,Y,N,1,Synthetic cohort,0,MISSING,0,MISSING

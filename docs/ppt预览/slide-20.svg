@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="19  需求设计、代码原型与验收状态分别记录">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">19  需求设计、代码原型与验收状态分别记录</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">本页反映当前 PoC 状态；接口和页面存在不代表统计业务已经验收。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  现状与待建设  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">20</text>
+<rect x="66.0" y="210.0" width="264.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="80.4" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">能力</text>
+<rect x="330.0" y="210.0" width="558.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="344.40000000000003" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">当前已具备</text>
+<rect x="888.0" y="210.0" width="648.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="902.4000000000001" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">仍需建设与验收</text>
+<rect x="66.0" y="273.6" width="264.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">Agent / AI</text>
+<rect x="330.0" y="273.6" width="558.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="344.40000000000003" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">固定工具链；规则、SAS解释、规则-程序三类</text>
+<text x="344.40000000000003" y="341.75" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">模型入口</text>
+<rect x="888.0" y="273.6" width="648.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">真实服务成功响应、候选质量与调用状态验收</text>
+<rect x="66.0" y="361.20000000000005" width="264.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">来源关系图</text>
+<rect x="330.0" y="361.20000000000005" width="558.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="344.40000000000003" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">define.xml 明示关系 SVG 交互图、过滤、</text>
+<text x="344.40000000000003" y="429.34999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">证据和待核项</text>
+<rect x="888.0" y="361.20000000000005" width="648.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">逐类验证来源解析、规模性能及用户验收</text>
+<rect x="66.0" y="448.8" width="264.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">SAS / 分析</text>
+<rect x="330.0" y="448.8" width="558.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="344.40000000000003" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">有限基线、TEAE、疗效与 KM 候选</text>
+<rect x="888.0" y="448.8" width="648.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">完整 AE/LB/VS/ECG、宏适配与独立验证</text>
+<rect x="66.0" y="536.4000000000001" width="264.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">执行 / 结果</text>
+<rect x="330.0" y="536.4000000000001" width="558.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="344.40000000000003" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">外部 SAS 人工执行、Log/CSV 比对</text>
+<rect x="888.0" y="536.4000000000001" width="648.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">作业接口、幂等、TFL 行列映射</text>
+<rect x="66.0" y="624.0" width="264.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">Skill / 恢复</text>
+<rect x="330.0" y="624.0" width="558.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="344.40000000000003" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">固定代码/模板；本机材料变更提示</text>
+<rect x="888.0" y="624.0" width="648.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">持久检查点、模块方法版本、回归审批发布</text>
+<rect x="66.0" y="744.0" width="1470.0" height="76.8" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="90.0" y="785.8700000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.666666666666668" font-weight="700" text-anchor="start" fill="#A77822">当前没有在线自学习；“自进化”是原分析模块中经专家、回归和审批的离线方法改进。</text>
+</svg>

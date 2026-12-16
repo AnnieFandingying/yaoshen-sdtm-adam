@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" FileType="Snapshot" FileOID="SYNTHETIC-ONLY">
+  <Study OID="SYN"><MetaDataVersion OID="MDV.SYN">
+    <ItemGroupDef OID="IG.ADSL" Name="ADSL"><ItemRef ItemOID="IT.USUBJID" Mandatory="Yes"/><ItemRef ItemOID="IT.TRTAN" Mandatory="Yes"/><ItemRef ItemOID="IT.AGE"/><ItemRef ItemOID="IT.SEX"/><ItemRef ItemOID="IT.FASFL"/></ItemGroupDef>
+    <ItemDef OID="IT.USUBJID" Name="USUBJID" DataType="text"><Description><TranslatedText>Unique subject identifier</TranslatedText></Description></ItemDef>
+    <ItemDef OID="IT.TRTAN" Name="TRTAN" DataType="integer"><Description><TranslatedText>Planned treatment numeric code</TranslatedText></Description></ItemDef>
+    <ItemDef OID="IT.AGE" Name="AGE" DataType="integer"><Description><TranslatedText>Age at baseline</TranslatedText></Description></ItemDef>
+    <ItemDef OID="IT.SEX" Name="SEX" DataType="text"><Description><TranslatedText>Sex</TranslatedText></Description></ItemDef>
+    <ItemDef OID="IT.FASFL" Name="FASFL" DataType="text"><Description><TranslatedText>Full analysis set flag</TranslatedText></Description></ItemDef>
+  </MetaDataVersion></Study>
+</ODM>

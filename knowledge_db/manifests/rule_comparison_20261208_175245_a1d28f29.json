@@ -1,0 +1,128 @@
+{
+  "invocation_id": "rule_comparison_20261208_175245_a1d28f29",
+  "timestamp": "2026-12-08T17:52:45.476426",
+  "task_type": "rule_comparison",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127.pdf",
+      "sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+      "role": "screened_rules",
+      "characters": 83375
+    },
+    {
+      "filename": "advs.txt",
+      "sha256": "24ad8e26d24c264bc8d94225553f2ca4aa63df1cb25cb93894f566b150d3d1df",
+      "role": "applicant_sas",
+      "characters": 8672
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_code_comparison-v1",
+    "variables": {
+      "selected_file_count": 2,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "characters_sent": 20000,
+          "text_sha256": "dad61216d394d0156a26541b726a41bfb7b2b5ef8393a7af382300c6217ccf28"
+        },
+        {
+          "filename": "advs.txt",
+          "characters_sent": 8672,
+          "text_sha256": "24ad8e26d24c264bc8d94225553f2ca4aa63df1cb25cb93894f566b150d3d1df"
+        }
+      ],
+      "prompt_characters": 30650
+    },
+    "full_prompt_sha256": "25e81e285f71a5f36ab270d35d2b5270fee11c0fde676b7f2ad21d5fcd750533",
+    "full_prompt_preview": "[已脱敏] rule_code_comparison 请求，包含 2 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "07578f6495121deabf166756a0aa47f845b5a053068f0379e7565826971e2478",
+    "result": {
+      "task": "rule_code_comparison",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 5,
+      "source_quote_match_count": 2,
+      "candidates": [
+        {
+          "rule_source": "SAP_20261127.pdf",
+          "rule_quote": "Safety set (SS) includes all patients who received at least one dose of . This data set is primarily used for analysis of safety data.",
+          "sas_source": "advs.txt",
+          "sas_quote": "if saffl ne 'Y' then delete;",
+          "candidate_assessment": "possible_match",
+          "question": "代码中saffl是否直接对应SS分析集标志？需确认ADSL中saffl的定义是否与SAP中SS一致。",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "rule_source": "SAP_20261127.pdf",
+          "rule_quote": "规则引文未能在所选原文中精确匹配",
+          "sas_source": "advs.txt",
+          "sas_quote": "left join vs3(where=(ablfl='Y')) b on a.subjid = b.subjid and a.param = b.param",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码中ablfl='Y'标识基线记录，并通过join取基线值，与SAP中基线定义是否完全一致？需确认ablfl生成逻辑。",
+          "evidence_verified": false,
+          "status": "证据未核实"
+        },
+        {
+          "rule_source": "SAP_20261127.pdf",
+          "rule_quote": "规则引文未能在所选原文中精确匹配",
+          "sas_source": "advs.txt",
+          "sas_quote": "代码引文未能在所选源码中精确匹配",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码中chg计算与SAP中CFB定义一致，但需确认仅对基线后记录计算是否与SAP一致。",
+          "evidence_verified": false,
+          "status": "证据未核实"
+        },
+        {
+          "rule_source": "SAP_20261127.pdf",
+          "rule_quote": "Study day will be derived using the first dose date as the reference to calculate the time interval (days) between the event date or assessment date and the first dose date.",
+          "sas_source": "advs.txt",
+          "sas_quote": "adt = input(vsdtc, yymmdd10.); ady = vsdy;",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码直接使用vsdy变量，未显示如何由vsdtc和首次给药日期计算，需进一步确认vsdy是否已按SAP规则派生。",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "rule_source": "SAP_20261127.pdf",
+          "rule_quote": "规则引文未能在所选原文中精确匹配",
+          "sas_source": "advs.txt",
+          "sas_quote": "ablfl = vsblfl;",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "SAP对同日评估有特殊处理规则，代码中直接用vsblfl（可能来自SDTM），但未体现SAP中的判断逻辑，可能存在差异。",
+          "evidence_verified": false,
+          "status": "证据未核实"
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_code_comparison', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 5, 'source_quote_match_count': 2, 'candidates': [{'rule_source': 'SAP_20261127.pdf', 'rule_quote': 'Safety set (SS) includes all patients who received at least one dose of . This data set is primarily used for analysis of safety data.', 'sas_source': 'advs.txt', 'sas_quote': \"if saffl ne 'Y' then delete;\", 'candidate_assessment': 'possible_match', 'question': '代码中saffl是否直接对应SS分析集标志？需确认ADSL中saff..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 38369.746667,
+    "provider_request_id": "01a25511e4ede61472a1325a455141da",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

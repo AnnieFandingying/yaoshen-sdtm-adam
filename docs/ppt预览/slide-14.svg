@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="13  三类保存内容，解决三种不同问题">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">13  三类保存内容，解决三种不同问题</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">它们可以关联同一个任务，但不能混成一份“长期聊天记忆”。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  恢复与复用  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">14</text>
+<rect x="66.0" y="222.0" width="480.0" height="470.4" rx="12" fill="#EAF1F8" stroke="#CBDDD5"/>
+<text x="87.6" y="266.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#456481">任务状态 / 检查点</text>
+<text x="87.6" y="333.20000000000005" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">回答：这次做到哪一步？</text>
+<text x="87.6" y="365.73333333333335" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="87.6" y="398.2666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">保存状态、未决项、版本</text>
+<text x="87.6" y="430.8" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">程序、SAS 作业与结果位置</text>
+<text x="87.6" y="463.33333333333337" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="87.6" y="495.8666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">作用：跨天、失败后可恢复</text>
+<text x="87.6" y="528.4000000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">例子：SAS 已提交，待查结果</text>
+<rect x="561.5999999999999" y="222.0" width="480.0" height="470.4" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="583.1999999999999" y="266.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">研究档案</text>
+<text x="583.1999999999999" y="333.20000000000005" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">回答：本研究为什么这样做？</text>
+<text x="583.1999999999999" y="365.73333333333335" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="583.1999999999999" y="398.2666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">保存 SAP 口径、字段映射</text>
+<text x="583.1999999999999" y="430.8" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">证据、审批与审阅结论</text>
+<text x="583.1999999999999" y="463.33333333333337" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="583.1999999999999" y="495.8666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">作用：本研究一致与可追溯</text>
+<text x="583.1999999999999" y="528.4000000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">例子：安全集分母为 100</text>
+<rect x="1057.2" y="222.0" width="476.40000000000003" height="470.4" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1078.8" y="266.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">模块内 Skill</text>
+<text x="1078.8" y="333.20000000000005" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">回答：同类任务怎么检查？</text>
+<text x="1078.8" y="365.73333333333335" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="1078.8" y="398.2666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">保存方法步骤与工具约束</text>
+<text x="1078.8" y="430.8" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">模板引用、正反例及版本</text>
+<text x="1078.8" y="463.33333333333337" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="1078.8" y="495.8666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">作用：复用已验证的方法</text>
+<text x="1078.8" y="528.4000000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">例子：独立核查人群分母</text>
+<rect x="66.0" y="734.4" width="1470.0" height="76.8" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="90.0" y="776.2700000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.666666666666668" font-weight="700" text-anchor="start" fill="#176451">一个任务等待两天需要检查点；同一分母风险反复出现且可验证，才值得沉淀方法。</text>
+</svg>

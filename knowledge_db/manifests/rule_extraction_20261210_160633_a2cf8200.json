@@ -1,0 +1,175 @@
+{
+  "invocation_id": "rule_extraction_20261210_160633_a2cf8200",
+  "timestamp": "2026-12-10T16:06:33.221177",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127.pdf",
+      "sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+      "role": "screened_rules",
+      "characters": 83375
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "characters_sent": 20000,
+          "text_sha256": "dad61216d394d0156a26541b726a41bfb7b2b5ef8393a7af382300c6217ccf28"
+        }
+      ],
+      "prompt_characters": 20677
+    },
+    "full_prompt_sha256": "033f32f6d1cac887b025ada82a5ea608131ca13496f65c80350f6c20655cea8c",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "57de642c6f36aa37f04f2d7c4dccfcdcdf57890e8e3e79f4fcfc45334afd3a89",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 12,
+      "source_quote_match_count": 6,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "FAS定义",
+          "status": "待人工确认",
+          "evidence": "Full analysis set (FAS) includes all patients who received at least one dose of with FL confirmed by central lab.",
+          "source": "SAP_20261127.pdf",
+          "question": "FL确认的具体标准是什么？是否要求中央实验室确认后才能纳入FAS？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "SS定义",
+          "status": "待人工确认",
+          "evidence": "Safety set (SS) includes all patients who received at least one dose of . This data set is primarily used for analysis of safety data.",
+          "source": "SAP_20261127.pdf",
+          "question": "安全性分析是否全部基于SS进行？是否还有其它安全性分析集？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_3",
+          "name": "安全支持分析集定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "该分析集用于支持性分析，其主要用途和与SS的差异是否需要进一步明确？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_4",
+          "name": "IRC疗效可评估集定义",
+          "status": "待人工确认",
+          "evidence": "IRC efficacy evaluable set includes patients who have measurable lesions at baseline and at least one post-treatment evaluable tumor evaluation evaluated by IRC from FAS.",
+          "source": "SAP_20261127.pdf",
+          "question": "该分析集作为支持性分析集，主要疗效分析是否仅基于FAS？如何权衡？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_5",
+          "name": "基线定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "同一天评估是否在给药后取决于计划安排，但实际操作中如何确认没有明确信息？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_6",
+          "name": "数据截止规则",
+          "status": "待人工确认",
+          "evidence": "Only data with the scan / assessment / sample collection date or event start date (eg, vital sign assessment date or adverse event start date) prior to or on the analysis cut-off date will be included in the analysis.",
+          "source": "SAP_20261127.pdf",
+          "question": "当评估日期或事件日期缺失时，该规则如何应用？是否需额外处理？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_7",
+          "name": "主要终点ORR定义",
+          "status": "待人工确认",
+          "evidence": "ORR is defined as the proportion of patients who achieve CR or PR. The denominator for calculating ORR will include all patients in the corresponding analysis population.",
+          "source": "SAP_20261127.pdf",
+          "question": "分母是否明确为FAS中所有患者？若存在不可评估患者，如何处理？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_8",
+          "name": "BOR定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "对于未进展且无后线治疗的患者，BOR是否基于最后一次可评估评估？如何定义“可评估”？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_9",
+          "name": "PFS定义和删失规则",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "PFS删失规则中的“充分评估”定义是否明确？具体如何操作？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_10",
+          "name": "PFS删失表Table 2",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "“连续缺失/不充分评估”的窗口计算是否按计划评估间期实施？需确认具体日期计算。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_11",
+          "name": "TTR定义",
+          "status": "待人工确认",
+          "evidence": "TTR is defined as the time from the first dose of study drug to the first objective response. TTR only applies to patients who achieve CR or PR.",
+          "source": "SAP_20261127.pdf",
+          "question": "TTR是否仅对达到CR/PR的患者计算？若患者首次缓解后删失，如何处理？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_12",
+          "name": "OS定义和删失",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "如果死亡日期部分缺失（如只有月份），如何处理？该规则仅提及完全缺失，是否需补充规则？",
+          "evidence_verified": false
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 12, 'source_quote_match_count': 6, 'candidates': [{'id': 'model_candidate_1', 'name': 'FAS定义', 'status': '待人工确认', 'evidence': 'Full analysis set (FAS) includes all patients who received at least one dose of with FL confirmed by central lab.', 'source': 'SAP_20261127.pdf', 'question': 'FL确认的具体标准是什么？是否要求中央实验室确认后才能纳入FAS？', 'evidence_verified': True}, {'id': 'model_candidate_2', 'name': 'SS定义', 'status'..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 63860.15158400005,
+    "provider_request_id": "01a25efd6151e2aa649de256a8d583d4",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

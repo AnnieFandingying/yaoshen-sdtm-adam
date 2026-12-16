@@ -1,0 +1,63 @@
+{
+  "invocation_id": "sas_explanation_20261208_174649_922af164",
+  "timestamp": "2026-12-08T17:46:49.100580",
+  "task_type": "sas_explanation",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "advs.txt",
+      "sha256": "24ad8e26d24c264bc8d94225553f2ca4aa63df1cb25cb93894f566b150d3d1df",
+      "role": "applicant_sas",
+      "characters": 8672
+    }
+  ],
+  "prompt": {
+    "template_version": "review-sas_explanation-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "advs.txt",
+          "characters_sent": 8672,
+          "text_sha256": "24ad8e26d24c264bc8d94225553f2ca4aa63df1cb25cb93894f566b150d3d1df"
+        }
+      ],
+      "prompt_characters": 10037
+    },
+    "full_prompt_sha256": "762cd2ae22487d9dc8301ec686fdd18084af4d7dd50c19b198dc8a838b1e83f9",
+    "full_prompt_preview": "[已脱敏] sas_explanation 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "request_status",
+    "sha256": "642b2f9da9d8dce98fc07ee9c1d92cda165c93d1c1afc983c3a0108b7d99394f",
+    "result": {
+      "task": "sas_explanation",
+      "status": "request_failed"
+    },
+    "preview": "{'task': 'sas_explanation', 'status': 'request_failed'}"
+  },
+  "execution": {
+    "success": false,
+    "error_message": "模型服务超时；未采纳模型结果",
+    "execution_time_ms": 94500.00645800003,
+    "provider_request_id": null,
+    "provider_status_code": null
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

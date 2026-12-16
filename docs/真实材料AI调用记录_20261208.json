@@ -1,0 +1,231 @@
+{
+  "report_date": "2026-12-08",
+  "run_id": "20261127",
+  "input_material_manifest": "../20261127/实验结果/材料清单.csv",
+  "input_material_count": 20,
+  "input_role_counts": {
+    "adam_define": 1,
+    "applicant_sas": 17,
+    "screened_rules": 1,
+    "sdtm_define": 1
+  },
+  "material_validation": {
+    "status": "passed",
+    "validated_files": 20,
+    "clinical_row_data_files": 0,
+    "sas_source_files_passed_embedded_record_check": 17,
+    "details": "Two define.xml files, one SAP PDF, and 17 SAS source TXT files were validated. No observation dataset, TFL, or SAS Log was included."
+  },
+  "static_analysis": {
+    "http_status": 200,
+    "documents": 20,
+    "input_characters": 2446953,
+    "lineage_edges": 926,
+    "lineage_unresolved": 407,
+    "rule_candidates": 649,
+    "sas_steps": 708,
+    "risk_cue_count": 261,
+    "dependency_count": 113
+  },
+  "model_service": {
+    "configured": true,
+    "model": "deepseek-ai/DeepSeek-V4-Flash",
+    "endpoint_host": "api.siliconflow.cn",
+    "api_key_in_browser": false,
+    "request_timeout_seconds": 90,
+    "retry_attempts": 2
+  },
+  "new_real_material_calls": [
+    {
+      "invocation_id": "rule_extraction_20261208_175838_8b27e01b",
+      "timestamp": "2026-12-08T17:58:38.644128",
+      "task_type": "rule_extraction",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "success": true,
+      "provider_status_code": 200,
+      "provider_request_id": "01a25517488bceeb37ab8bf4a399183c",
+      "execution_time_ms": 25513,
+      "selected_materials": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "role": "screened_rules",
+          "file_sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+          "model_characters": 20000
+        }
+      ],
+      "candidate_count": 12,
+      "exact_quote_match_count": 4,
+      "not_human_reviewed": true,
+      "assessment_counts": {}
+    },
+    {
+      "invocation_id": "sas_explanation_20261208_175149_cc4c71fb",
+      "timestamp": "2026-12-08T17:51:49.288960",
+      "task_type": "sas_explanation",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "success": true,
+      "provider_status_code": 200,
+      "provider_request_id": "01a2551109567c00316db7605bd5dc4b",
+      "execution_time_ms": 28193,
+      "selected_materials": [
+        {
+          "filename": "advs.txt",
+          "role": "applicant_sas",
+          "file_sha256": "24ad8e26d24c264bc8d94225553f2ca4aa63df1cb25cb93894f566b150d3d1df",
+          "model_characters": 8672
+        }
+      ],
+      "candidate_count": 8,
+      "exact_quote_match_count": 8,
+      "not_human_reviewed": true,
+      "assessment_counts": {}
+    },
+    {
+      "invocation_id": "rule_comparison_20261208_175245_a1d28f29",
+      "timestamp": "2026-12-08T17:52:45.476426",
+      "task_type": "rule_comparison",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "success": true,
+      "provider_status_code": 200,
+      "provider_request_id": "01a25511e4ede61472a1325a455141da",
+      "execution_time_ms": 38370,
+      "selected_materials": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "role": "screened_rules",
+          "file_sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+          "model_characters": 20000
+        },
+        {
+          "filename": "advs.txt",
+          "role": "applicant_sas",
+          "file_sha256": "24ad8e26d24c264bc8d94225553f2ca4aa63df1cb25cb93894f566b150d3d1df",
+          "model_characters": 8672
+        }
+      ],
+      "candidate_count": 5,
+      "exact_quote_match_count": 2,
+      "not_human_reviewed": true,
+      "assessment_counts": {
+        "insufficient_evidence": 4,
+        "possible_match": 1
+      }
+    },
+    {
+      "invocation_id": "rule_extraction_20261208_184340_f06acff2",
+      "timestamp": "2026-12-08T18:43:40.806007",
+      "task_type": "rule_extraction",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "success": true,
+      "provider_status_code": 200,
+      "provider_request_id": "01a255408455c001944b4b713f07086f",
+      "execution_time_ms": 26067,
+      "call_path": "Chrome 工作台规则审阅页 → /api/agent-review",
+      "selected_materials": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "role": "screened_rules",
+          "file_sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+          "model_characters": 20000
+        }
+      ],
+      "candidate_count": 12,
+      "exact_quote_match_count": 6,
+      "not_human_reviewed": true,
+      "assessment_counts": {}
+    }
+  ],
+  "prior_successful_real_sap_calls": [
+    {
+      "invocation_id": "rule_extraction_20261208_172610_0d4dce88",
+      "timestamp": "2026-12-08T17:26:10.388927",
+      "task_type": "rule_extraction",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "success": true,
+      "provider_status_code": 200,
+      "provider_request_id": "01a254f98dd031ccb40026434b7448e3",
+      "execution_time_ms": 23077,
+      "selected_materials": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "role": "screened_rules",
+          "file_sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+          "model_characters": 20000
+        }
+      ],
+      "candidate_count": 10,
+      "exact_quote_match_count": 6,
+      "not_human_reviewed": true,
+      "assessment_counts": {}
+    },
+    {
+      "invocation_id": "rule_extraction_20261208_172046_0c3a078c",
+      "timestamp": "2026-12-08T17:20:46.360928",
+      "task_type": "rule_extraction",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "success": true,
+      "provider_status_code": 200,
+      "provider_request_id": "01a254f49c4f27ae6cbb699ca8063bf9",
+      "execution_time_ms": 20497,
+      "selected_materials": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "role": "screened_rules",
+          "file_sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+          "model_characters": 20000
+        }
+      ],
+      "candidate_count": 8,
+      "exact_quote_match_count": 0,
+      "not_human_reviewed": true,
+      "assessment_counts": {}
+    }
+  ],
+  "failed_real_material_attempts": [
+    {
+      "invocation_id": "rule_extraction_20261208_174448_694bce6a",
+      "timestamp": "2026-12-08T17:44:48.513116",
+      "task_type": "rule_extraction",
+      "success": false,
+      "error": "模型服务超时；未采纳模型结果",
+      "execution_time_ms": 48817,
+      "selected_materials": [
+        "SAP_20261127.pdf"
+      ]
+    },
+    {
+      "invocation_id": "sas_explanation_20261208_174649_922af164",
+      "timestamp": "2026-12-08T17:46:49.100580",
+      "task_type": "sas_explanation",
+      "success": false,
+      "error": "模型服务超时；未采纳模型结果",
+      "execution_time_ms": 94500,
+      "selected_materials": [
+        "advs.txt"
+      ]
+    },
+    {
+      "invocation_id": "sas_explanation_20261208_164217_80e62ed2",
+      "timestamp": "2026-12-08T16:42:17.640928",
+      "task_type": "sas_explanation",
+      "success": false,
+      "error": "模型服务超时；未采纳模型结果",
+      "execution_time_ms": 94431,
+      "selected_materials": [
+        "adae.txt",
+        "adcm.txt"
+      ]
+    }
+  ],
+  "human_review_status": "All model candidates remain unreviewed and unapproved.",
+  "browser_end_to_end": {
+    "status": "passed",
+    "material_count": 20,
+    "lineage_edges": 926,
+    "lineage_unresolved": 407,
+    "rule_candidates": 649,
+    "sas_steps": 708,
+    "real_material_model_task": "rule_extraction_20261208_184340_f06acff2",
+    "human_reviewed": false
+  }
+}

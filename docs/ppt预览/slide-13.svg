@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="12  持续改进放在原有验证与模块维护闭环">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">12  持续改进放在原有验证与模块维护闭环</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">本项目的“自进化”指经专家、回归和审批的离线更新，不是在线自学习。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  反馈治理流程图  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">13</text>
+<rect x="72.0" y="228.0" width="426.0" height="168.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="93.60000000000001" y="272.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">1  授权案例归档</text>
+<text x="93.60000000000001" y="337.65000000000003" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">差异、根因、复现资料</text>
+<text x="93.60000000000001" y="368.15000000000003" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">先确认本研究问题</text>
+<rect x="585.6" y="228.0" width="426.0" height="168.0" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="607.1999999999999" y="272.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">2  专家判断是否通用</text>
+<text x="607.1999999999999" y="337.65000000000003" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">适用范围是否明确？</text>
+<text x="607.1999999999999" y="368.15000000000003" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">能否独立验证并重复使用？</text>
+<rect x="1099.2" y="228.0" width="426.0" height="168.0" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="1120.8" y="272.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">研究特例</text>
+<text x="1120.8" y="337.65000000000003" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">只保存研究规则与决定</text>
+<text x="1120.8" y="368.15000000000003" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">不改变通用方法</text>
+<polyline points="498.00000000000006,312.0 585.6,312.0" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<polyline points="1011.5999999999999,312.0 1099.2,312.0" fill="none" stroke="#A77822" stroke-width="2.5" marker-end="url(#a)" />
+<text x="1026.0" y="282.6" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start" fill="#A77822">否</text>
+<rect x="585.6" y="491.99999999999994" width="426.0" height="186.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="607.1999999999999" y="536.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">3  修改原模块方法</text>
+<text x="607.1999999999999" y="601.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">补清单、模板或风险案例</text>
+<text x="607.1999999999999" y="632.15" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">加入独立回归验证</text>
+<polyline points="798.0,396.0 798.0,491.99999999999994" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<text x="816.0" y="442.2" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start" fill="#176451">通用</text>
+<rect x="1099.2" y="491.99999999999994" width="426.0" height="186.0" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="1120.8" y="536.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">4  QA 与版本审批</text>
+<text x="1120.8" y="601.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">通过才发布；失败留旧版</text>
+<text x="1120.8" y="632.15" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">记录理由和回滚版本</text>
+<polyline points="1011.5999999999999,584.4 1099.2,584.4" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="72.0" y="491.99999999999994" width="426.0" height="186.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="93.60000000000001" y="536.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">后续同类任务</text>
+<text x="93.60000000000001" y="601.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">显式使用批准的方法版本</text>
+<text x="93.60000000000001" y="632.15" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">旧任务与结论不自动改变</text>
+<polyline points="1312.8,678.0 1312.8,722.4 285.59999999999997,722.4 285.59999999999997,678.0" fill="none" stroke="#176451" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#a)" />
+<text x="528.0" y="758.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#61766F">不即时改规则，不自动微调，不由模型自评发布</text>
+</svg>

@@ -1,0 +1,74 @@
+{
+  "invocation_id": "sas_explanation_20261208_164217_80e62ed2",
+  "timestamp": "2026-12-08T16:42:17.640928",
+  "task_type": "sas_explanation",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "adae.txt",
+      "sha256": "23ec1f900a6c0aeb0f8e5998b265ef939c0dd6670865bc6098ae2bb083fa59f7",
+      "role": "applicant_sas",
+      "characters": 8743
+    },
+    {
+      "filename": "adcm.txt",
+      "sha256": "ad4489848d3968fcf9c0a7e2800d876884079f5382f79f3e690e48c95eb78059",
+      "role": "applicant_sas",
+      "characters": 7795
+    }
+  ],
+  "prompt": {
+    "template_version": "review-sas_explanation-v1",
+    "variables": {
+      "selected_file_count": 2,
+      "selected_files": [
+        {
+          "filename": "adae.txt",
+          "characters_sent": 8743,
+          "text_sha256": "23ec1f900a6c0aeb0f8e5998b265ef939c0dd6670865bc6098ae2bb083fa59f7"
+        },
+        {
+          "filename": "adcm.txt",
+          "characters_sent": 7795,
+          "text_sha256": "ad4489848d3968fcf9c0a7e2800d876884079f5382f79f3e690e48c95eb78059"
+        }
+      ],
+      "prompt_characters": 18298
+    },
+    "full_prompt_sha256": "0a4e46b4d75fe4289a5cb51ca4c3d46b23353c6fac8db086f915a72f2611752c",
+    "full_prompt_preview": "[已脱敏] sas_explanation 请求，包含 2 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "request_status",
+    "sha256": "642b2f9da9d8dce98fc07ee9c1d92cda165c93d1c1afc983c3a0108b7d99394f",
+    "result": {
+      "task": "sas_explanation",
+      "status": "request_failed"
+    },
+    "preview": "{'task': 'sas_explanation', 'status': 'request_failed'}"
+  },
+  "execution": {
+    "success": false,
+    "error_message": "模型服务超时；未采纳模型结果",
+    "execution_time_ms": 94430.97179200049,
+    "provider_request_id": null,
+    "provider_status_code": null
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

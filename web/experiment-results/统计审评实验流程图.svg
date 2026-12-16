@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 2400 1350">
+<defs><marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto"><path d="M1,1 L11,7 L1,13" fill="none" stroke="#61736E" stroke-width="2"/></marker></defs>
+<rect width="2400" height="1350" fill="#F4F7F5"/>
+<g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif">
+<text x="75" y="98" font-size="48" font-weight="700" fill="#183C35"><tspan x="75" dy="0">20261127 统计审评实验流程与完成状态</tspan></text>
+<text x="78" y="144" font-size="26" font-weight="400" fill="#61736E"><tspan x="78" dy="0">本轮完成材料解析和程序静态审阅，后续需人工裁定并在获批 SAS 环境复算</tspan></text>
+<line x1="75" y1="175" x2="2325" y2="175" stroke="#D4E1DA" stroke-width="3"/>
+<rect x="75" y="220" width="543" height="795" rx="24" fill="#FFFFFF" stroke="#D4E1DA" stroke-width="3"/>
+<rect x="75" y="220" width="543" height="12" rx="6" fill="#247458"/>
+<text x="103" y="285" font-size="18" font-weight="400" fill="#247458"><tspan x="103" dy="0">01</tspan></text>
+<text x="103" y="328" font-size="30" font-weight="700" fill="#183C35"><tspan x="103" dy="0">资料解析</tspan></text>
+<rect x="99" y="344" width="495" height="42" rx="12" fill="#E9F4EE"/>
+<text x="113" y="372" font-size="17" font-weight="600" fill="#247458"><tspan x="113" dy="0">本轮已完成</tspan></text>
+<text x="103" y="430" font-size="19" font-weight="700" fill="#247458"><tspan x="103" dy="0">输入材料</tspan></text>
+<text x="105" y="465" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• SDTM / ADaM define.xml</tspan></text>
+<text x="105" y="497" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• SAP PDF（40 页摘录）</tspan></text>
+<text x="105" y="529" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• 17 份 SAS 源码（TXT）</tspan></text>
+<text x="103" y="573" font-size="19" font-weight="700" fill="#247458"><tspan x="103" dy="0">处理内容</tspan></text>
+<text x="105" y="608" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• 校验文件角色与版本</tspan></text>
+<text x="105" y="640" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• 解析数据集、变量、方法</tspan></text>
+<text x="105" y="672" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• 保留 SAP 页码与文件哈希</tspan></text>
+<text x="103" y="716" font-size="19" font-weight="700" fill="#247458"><tspan x="103" dy="0">本阶段结果</tspan></text>
+<text x="105" y="751" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• SDTM 51 个数据集 / 749 变量</tspan></text>
+<text x="105" y="783" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• ADaM 17 个数据集 / 1,333 变量</tspan></text>
+<text x="105" y="815" font-size="18" font-weight="400" fill="#183C35"><tspan x="105" dy="0">• 明确关系候选 926 条</tspan></text>
+<rect x="95" y="896" width="503" height="68" rx="12" fill="#E9F4EE"/>
+<text x="107" y="926" font-size="16" font-weight="400" fill="#247458"><tspan x="107" dy="0">208 条 SDTM→ADaM；718 条 ADaM </tspan><tspan x="107" dy="22">内部来源</tspan></text>
+<path d="M619,585 L650,585" stroke="#61736E" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<rect x="644" y="220" width="543" height="795" rx="24" fill="#FFFFFF" stroke="#D4E1DA" stroke-width="3"/>
+<rect x="644" y="220" width="543" height="12" rx="6" fill="#247458"/>
+<text x="672" y="285" font-size="18" font-weight="400" fill="#247458"><tspan x="672" dy="0">02</tspan></text>
+<text x="672" y="328" font-size="30" font-weight="700" fill="#183C35"><tspan x="672" dy="0">规则与程序核验</tspan></text>
+<rect x="668" y="344" width="495" height="42" rx="12" fill="#E9F4EE"/>
+<text x="682" y="372" font-size="17" font-weight="600" fill="#247458"><tspan x="682" dy="0">静态候选已形成，待专家确认</tspan></text>
+<text x="672" y="430" font-size="19" font-weight="700" fill="#247458"><tspan x="672" dy="0">输入材料</tspan></text>
+<text x="674" y="465" font-size="18" font-weight="400" fill="#183C35"><tspan x="674" dy="0">• SAP 规则文字</tspan></text>
+<text x="674" y="497" font-size="18" font-weight="400" fill="#183C35"><tspan x="674" dy="0">• 申请人 ADaM 衍生 SAS</tspan></text>
+<text x="672" y="541" font-size="19" font-weight="700" fill="#247458"><tspan x="672" dy="0">处理内容</tspan></text>
+<text x="674" y="576" font-size="18" font-weight="400" fill="#183C35"><tspan x="674" dy="0">• Agent 编排本地证据检查</tspan></text>
+<text x="674" y="608" font-size="18" font-weight="400" fill="#183C35"><tspan x="674" dy="0">• 抽取规则并拆解 SAS 步骤</tspan></text>
+<text x="674" y="640" font-size="18" font-weight="400" fill="#183C35"><tspan x="674" dy="0">• 定位映射歧义与风险</tspan></text>
+<text x="672" y="684" font-size="19" font-weight="700" fill="#247458"><tspan x="672" dy="0">本阶段结果</tspan></text>
+<text x="674" y="719" font-size="18" font-weight="400" fill="#183C35"><tspan x="674" dy="0">• 649 条规则候选</tspan></text>
+<text x="674" y="751" font-size="18" font-weight="400" fill="#183C35"><tspan x="674" dy="0">• 708 个 SAS 程序步骤</tspan></text>
+<text x="674" y="783" font-size="18" font-weight="400" fill="#183C35"><tspan x="674" dy="0">• 261 条风险提示 / 113 项依赖</tspan></text>
+<rect x="664" y="918" width="503" height="51" rx="12" fill="#E9F4EE"/>
+<text x="676" y="948" font-size="16" font-weight="400" fill="#247458"><tspan x="676" dy="0">其中 160 条连续比较表达式需核对 SAS 逻辑</tspan></text>
+<path d="M1188,585 L1219,585" stroke="#61736E" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<rect x="1213" y="220" width="543" height="795" rx="24" fill="#FFFFFF" stroke="#D4E1DA" stroke-width="3"/>
+<rect x="1213" y="220" width="543" height="12" rx="6" fill="#9A6A20"/>
+<text x="1241" y="285" font-size="18" font-weight="400" fill="#9A6A20"><tspan x="1241" dy="0">03</tspan></text>
+<text x="1241" y="328" font-size="30" font-weight="700" fill="#183C35"><tspan x="1241" dy="0">独立复核程序</tspan></text>
+<rect x="1237" y="344" width="495" height="42" rx="12" fill="#FFF4DE"/>
+<text x="1251" y="372" font-size="17" font-weight="600" fill="#9A6A20"><tspan x="1251" dy="0">全量程序与运行验证待补</tspan></text>
+<text x="1241" y="430" font-size="19" font-weight="700" fill="#9A6A20"><tspan x="1241" dy="0">输入材料</tspan></text>
+<text x="1243" y="465" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• 专家确认的规则与映射</tspan></text>
+<text x="1243" y="497" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• SDTM 数据及程序依赖</tspan></text>
+<text x="1243" y="529" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• 获批 SAS 环境</tspan></text>
+<text x="1241" y="573" font-size="19" font-weight="700" fill="#9A6A20"><tspan x="1241" dy="0">处理内容</tspan></text>
+<text x="1243" y="608" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• 按确认规则编写独立 SAS</tspan></text>
+<text x="1243" y="640" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• 复核宏展开与数据连接</tspan></text>
+<text x="1243" y="672" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• 运行并检查 Log / 输出</tspan></text>
+<text x="1241" y="716" font-size="19" font-weight="700" fill="#9A6A20"><tspan x="1241" dy="0">本阶段结果</tspan></text>
+<text x="1243" y="751" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• 当前未形成全量可执行程序</tspan></text>
+<text x="1243" y="783" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• 未运行申请人或独立 SAS</tspan></text>
+<text x="1243" y="815" font-size="18" font-weight="400" fill="#183C35"><tspan x="1243" dy="0">• 没有数值与 TFL 比对</tspan></text>
+<rect x="1233" y="896" width="503" height="68" rx="12" fill="#FFF4DE"/>
+<text x="1245" y="926" font-size="16" font-weight="400" fill="#9A6A20"><tspan x="1245" dy="0">缺宏 / source2 / ADaM spec / </tspan><tspan x="1245" dy="22">数据 / Log / TFL；源码含 yyy 占位符</tspan></text>
+<path d="M1757,585 L1788,585" stroke="#61736E" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<rect x="1782" y="220" width="543" height="795" rx="24" fill="#FFFFFF" stroke="#D4E1DA" stroke-width="3"/>
+<rect x="1782" y="220" width="543" height="12" rx="6" fill="#9A6A20"/>
+<text x="1810" y="285" font-size="18" font-weight="400" fill="#9A6A20"><tspan x="1810" dy="0">04</tspan></text>
+<text x="1810" y="328" font-size="30" font-weight="700" fill="#183C35"><tspan x="1810" dy="0">敏感性分析程序</tspan></text>
+<rect x="1806" y="344" width="495" height="42" rx="12" fill="#FFF4DE"/>
+<text x="1820" y="372" font-size="17" font-weight="600" fill="#9A6A20"><tspan x="1820" dy="0">本轮未完成</tspan></text>
+<text x="1810" y="430" font-size="19" font-weight="700" fill="#9A6A20"><tspan x="1810" dy="0">输入材料</tspan></text>
+<text x="1812" y="465" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• 已完成的主要结果程序</tspan></text>
+<text x="1812" y="497" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• SAP 中明确的调整方法</tspan></text>
+<text x="1812" y="529" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• 审评专家确认</tspan></text>
+<text x="1810" y="573" font-size="19" font-weight="700" fill="#9A6A20"><tspan x="1810" dy="0">处理内容</tspan></text>
+<text x="1812" y="608" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• 保留主要分析基准版本</tspan></text>
+<text x="1812" y="640" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• 只按明确方法修改相关逻辑</tspan></text>
+<text x="1812" y="672" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• 与主要结果逐项对照</tspan></text>
+<text x="1810" y="716" font-size="19" font-weight="700" fill="#9A6A20"><tspan x="1810" dy="0">本阶段结果</tspan></text>
+<text x="1812" y="751" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• SAP 指定 Lugano 2014 ORR</tspan></text>
+<text x="1812" y="783" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• ADRS 有对应衍生变量候选</tspan></text>
+<text x="1812" y="815" font-size="18" font-weight="400" fill="#183C35"><tspan x="1812" dy="0">• 缺主要结果分析 SAS / TFL</tspan></text>
+<rect x="1802" y="918" width="503" height="51" rx="12" fill="#FFF4DE"/>
+<text x="1814" y="948" font-size="16" font-weight="400" fill="#9A6A20"><tspan x="1814" dy="0">不能只凭 ADaM 衍生程序生成完整敏感性分析</tspan></text>
+<rect x="75" y="1060" width="2250" height="192" rx="20" fill="#FFFFFF" stroke="#D4E1DA" stroke-width="2"/>
+<text x="105" y="1117" font-size="30" font-weight="700" fill="#183C35"><tspan x="105" dy="0">本轮实验边界</tspan></text>
+<rect x="105" y="1142" width="1005" height="68" rx="14" fill="#E9F4EE"/>
+<text x="128" y="1185" font-size="20" font-weight="600" fill="#247458"><tspan x="128" dy="0">已完成：材料清点、元数据解析、规则与代码静态候选、证据报告</tspan></text>
+<rect x="1140" y="1142" width="1150" height="68" rx="14" fill="#FFF4DE"/>
+<text x="1164" y="1185" font-size="20" font-weight="600" fill="#9A6A20"><tspan x="1164" dy="0">待完成：专家确认、缺失文件补齐、SAS 执行、数值/TFL 复核</tspan></text>
+<text x="78" y="1300" font-size="16" font-weight="400" fill="#61736E"><tspan x="78" dy="0">静态风险提示不等同于已确认错误；系统页面当前是可运行的本地 PoC，不执行 SAS。</tspan></text>
+</g></svg>

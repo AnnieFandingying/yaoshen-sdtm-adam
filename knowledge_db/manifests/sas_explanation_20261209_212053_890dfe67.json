@@ -1,0 +1,132 @@
+{
+  "invocation_id": "sas_explanation_20261209_212053_890dfe67",
+  "timestamp": "2026-12-09T21:20:53.160217",
+  "task_type": "sas_explanation",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "adcm.txt",
+      "sha256": "ad4489848d3968fcf9c0a7e2800d876884079f5382f79f3e690e48c95eb78059",
+      "role": "applicant_sas",
+      "characters": 7795
+    },
+    {
+      "filename": "adcv.txt",
+      "sha256": "10d6ec47843a6a611e3aef06b7da53a7fe047c1e75d21cd1739a0f00552a9a5e",
+      "role": "applicant_sas",
+      "characters": 5325
+    }
+  ],
+  "prompt": {
+    "template_version": "review-sas_explanation-v1",
+    "variables": {
+      "selected_file_count": 2,
+      "selected_files": [
+        {
+          "filename": "adcm.txt",
+          "characters_sent": 7795,
+          "text_sha256": "ad4489848d3968fcf9c0a7e2800d876884079f5382f79f3e690e48c95eb78059"
+        },
+        {
+          "filename": "adcv.txt",
+          "characters_sent": 5325,
+          "text_sha256": "10d6ec47843a6a611e3aef06b7da53a7fe047c1e75d21cd1739a0f00552a9a5e"
+        }
+      ],
+      "prompt_characters": 14704
+    },
+    "full_prompt_sha256": "1b76df6ad601e9694f31e35a2e621f4d25fb6324ae5114977ba0dfc58ed2c21c",
+    "full_prompt_preview": "[已脱敏] sas_explanation 请求，包含 2 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "c6cfeebc99858ad87d497797abd268052978556c109e7d165a079d91dcab14c5",
+    "result": {
+      "task": "sas_explanation",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 6,
+      "source_quote_match_count": 6,
+      "candidates": [
+        {
+          "source": "adcm.txt",
+          "quote": "if armnrs not in (\"筛选失败\" \"预筛选失败\");",
+          "operation": "筛选排除armnrs为筛选失败或预筛选失败的记录",
+          "interpretation": "仅保留armnrs非上述两个值的受试者，常用于剔除未随机化人群",
+          "question": "armnrs缺失时是否保留？待确认筛选逻辑",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "source": "adcm.txt",
+          "quote": "else if missing(cmstdtc) then do; astdt = trtsdt-1; astdtf = \"Y\"; end;",
+          "operation": "当cmstdtc缺失时，astdt取trtsdt-1且astdtf='Y'",
+          "interpretation": "对缺失的开始日期按治疗前1天推算，标记为Y",
+          "question": "trtsdt缺失时如何处理？需检查数据完整性",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "source": "adcm.txt",
+          "quote": "if not missing(atfl) and not missing(cmstdtc) and last.usubjid then anl01fl = \"Y\";",
+          "operation": "在按usubjid atfl cmstdtc cmseq排序后，对每个受试者最后一条且atfl和cmstdtc不缺失的记录标记anl01fl='Y'",
+          "interpretation": "用于选择分析标志，可能代表每例分析记录",
+          "question": "为何仅选最后一条？需确认分析集定义",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "source": "adcv.txt",
+          "quote": "if saffl ^= 'Y' then delete;",
+          "operation": "删除saffl不为'Y'的记录",
+          "interpretation": "仅保留安全分析集人群",
+          "question": "saffl缺失时也被删除，是否符合预期？",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "source": "adcv.txt",
+          "quote": "left join adam.adsl b on a.subjid = b.subjid",
+          "operation": "将cv与adsl按subjid左连接，获取saffl和siteid",
+          "interpretation": "补充ADSL变量，但后续删除saffl和siteid",
+          "question": "saffl和siteid在后续被drop，是否仅用于筛选？",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "source": "adcv.txt",
+          "quote": "if ady<basedy then do; base = .; basec = ''; end;",
+          "operation": "当ady小于基线日期时，将base和basec置空",
+          "interpretation": "基线前记录不计算基线值，后续才计算chg",
+          "question": "basedy缺失时如何处理？需检查基线定义",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        }
+      ]
+    },
+    "preview": "{'task': 'sas_explanation', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 6, 'source_quote_match_count': 6, 'candidates': [{'source': 'adcm.txt', 'quote': 'if armnrs not in (\"筛选失败\" \"预筛选失败\");', 'operation': '筛选排除armnrs为筛选失败或预筛选失败的记录', 'interpretation': '仅保留armnrs非上述两个值的受试者，常用于剔除未随机化人群', 'question': 'armnrs缺失时是否保留？待确认筛选逻辑', 'evidence_verified': True, 'status': '待人工核对'}, {'source': 'adcm.txt', 'quote': 'else if missing(cmstdtc) then do; astdt = trtsdt-1; astdtf = \"Y\"; end;',..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 15513.425375000026,
+    "provider_request_id": "01a25af6dc6b7b59892c193000f6b7c7",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

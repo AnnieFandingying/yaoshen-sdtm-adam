@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="11  Skill 沉淀成什么：每个分析模块里的方法契约">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">11  Skill 沉淀成什么：每个分析模块里的方法契约</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">首期用模块目录、版本控制和发布清单即可；不另建 Skill 平台。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  模块内方法  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">12</text>
+<rect x="66.0" y="210.0" width="294.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="80.4" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">方法契约</text>
+<rect x="360.0" y="210.0" width="642.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="374.40000000000003" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">AE 模块示例</text>
+<rect x="1002.0" y="210.0" width="534.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="1016.3999999999999" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">使用时约束</text>
+<rect x="66.0" y="273.6" width="294.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="310.63" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">身份与适用范围</text>
+<rect x="360.0" y="273.6" width="642.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="374.40000000000003" y="310.63" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">ae_incidence_review@1.0.0（设计示例）</text>
+<rect x="1002.0" y="273.6" width="534.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1016.3999999999999" y="310.63" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">标明负责人、范围与排除条件</text>
+<rect x="66.0" y="361.20000000000005" width="294.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="398.22999999999996" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">输入契约</text>
+<rect x="360.0" y="361.20000000000005" width="642.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="374.40000000000003" y="398.22999999999996" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">人群 / 组别 / 窗口 / 编码已确认</text>
+<rect x="1002.0" y="361.20000000000005" width="534.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="1016.3999999999999" y="398.22999999999996" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">缺必需规则就阻断</text>
+<rect x="66.0" y="448.8" width="294.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="485.83" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">工具与步骤</text>
+<rect x="360.0" y="448.8" width="642.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="374.40000000000003" y="485.83" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">查关联键 → 算分母 → 按层级计数</text>
+<rect x="1002.0" y="448.8" width="534.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1016.3999999999999" y="485.83" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">工具白名单，记录步骤证据</text>
+<rect x="66.0" y="536.4000000000001" width="294.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="573.43" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">模板与输出</text>
+<rect x="360.0" y="536.4000000000001" width="642.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="374.40000000000003" y="573.43" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">锁定模板、TFL 键、统计量与容差</text>
+<rect x="1002.0" y="536.4000000000001" width="534.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="1016.3999999999999" y="573.43" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">不填固定研究人数或字段名</text>
+<rect x="66.0" y="624.0" width="294.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="661.0300000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">验证与发布</text>
+<rect x="360.0" y="624.0" width="642.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="374.40000000000003" y="661.0300000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">正常、重复、零事件、错误分母案例</text>
+<rect x="1002.0" y="624.0" width="534.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1016.3999999999999" y="661.0300000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">独立回归、审批、版本固定</text>
+<rect x="66.0" y="744.0" width="1470.0" height="76.8" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="90.0" y="786.0250000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="700" text-anchor="start" fill="#176451">沉淀条件：能重复用、范围明确、有正反例、有人负责；并非因为对话轮数多。</text>
+</svg>

@@ -1,0 +1,139 @@
+{
+  "invocation_id": "rule_extraction_20261208_172046_0c3a078c",
+  "timestamp": "2026-12-08T17:20:46.360928",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127.pdf",
+      "sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+      "role": "screened_rules",
+      "characters": 83375
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "characters_sent": 20000,
+          "text_sha256": "dad61216d394d0156a26541b726a41bfb7b2b5ef8393a7af382300c6217ccf28"
+        }
+      ],
+      "prompt_characters": 20642
+    },
+    "full_prompt_sha256": "d3eb072e55092e01ba90b52c3dc8e0c83207fcbe590ba7dd029c1188ce79ed3c",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "d00d1ec06590dcab971e952ba9e941e0401fd8ed4874515bbb7136b42afcddd8",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 8,
+      "source_quote_match_count": 0,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "Analysis sets definitions",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "FAS定义中的'FL confirmed by central lab'具体指哪种FL确认？是否需明确FL诊断标准？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "Baseline definition",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "同日基线与给药时间顺序的具体判定标准是否在数据管理计划中定义？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_3",
+          "name": "PFS censoring rules",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "PFS计算中分母30.4375是否为固定月天数？是否需要考虑实际日历月差异？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_4",
+          "name": "PFS event date derivation for new lesions",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "对于基于新病灶的PD，如果新病灶在多次扫描中首次出现但后续扫描确认，是否仍用首次扫描日期？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_5",
+          "name": "OS censoring for missing death date",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "若死亡日期完全缺失，是否按删失处理？是否有敏感性分析？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_6",
+          "name": "Last known alive date derivation",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "对于已死亡但死亡日期缺失的患者，使用最后已知存活日期作为替代是否需在输出中明确标记？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_7",
+          "name": "Treatment period definition",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "'7-day window'具体指什么？如何应用于按访视汇总？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_8",
+          "name": "Data cut-off rule for ongoing events",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "对于AE/合并用药，是否所有缺失结束日期的事件都报告为'ongoing'？是否有例外情况？",
+          "evidence_verified": false
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 8, 'source_quote_match_count': 0, 'candidates': [{'id': 'model_candidate_1', 'name': 'Analysis sets definitions', 'status': '待人工确认', 'evidence': '模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。', 'source': 'SAP_20261127.pdf', 'question': \"FAS定义中的'FL confirmed by central lab'具体指哪种FL确认？是否需明确FL诊断标准？\", 'evidence_verified': False}, {'id': 'model_candidate_2', 'name': 'Baseline definition', 'status': '待人工确认', 'evidenc..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 20496.501125000123,
+    "provider_request_id": "01a254f49c4f27ae6cbb699ca8063bf9",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

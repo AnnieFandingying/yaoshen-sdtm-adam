@@ -1,0 +1,46 @@
+{
+  "documents": 20,
+  "input_characters": 2446953,
+  "sas_programs": 17,
+  "sas_lines": 7304,
+  "sdtm_datasets": 51,
+  "sdtm_variables": 749,
+  "adam_datasets": 17,
+  "adam_variables": 1333,
+  "lineage_edges": 926,
+  "sdtm_edges": 208,
+  "adam_edges": 718,
+  "lineage_unresolved": 407,
+  "unresolved_derived": 216,
+  "unresolved_assigned": 101,
+  "unresolved_predecessor": 88,
+  "unresolved_no_origin": 2,
+  "origin_types": {
+    "Predecessor": 1014,
+    "Assigned": 101,
+    "Derived": 216
+  },
+  "rule_candidates": 649,
+  "sas_steps": 708,
+  "risk_cue_count": 261,
+  "risk_cue_types": {
+    "连续比较表达式需核实 SAS 逻辑": 160,
+    "关键变量或特定记录的条件赋值需核对依据": 101
+  },
+  "chained_comparison_count": 160,
+  "chained_comparison_by_file": {
+    "adae.txt": 4,
+    "addates.txt": 24,
+    "adeg.txt": 4,
+    "adexs.txt": 7,
+    "adlb.txt": 97,
+    "adrs.txt": 3,
+    "adsl.txt": 3,
+    "adtr.txt": 2,
+    "adtte.txt": 12,
+    "advs.txt": 4
+  },
+  "dependency_count": 113,
+  "sas_available": false,
+  "data_artifacts": []
+}

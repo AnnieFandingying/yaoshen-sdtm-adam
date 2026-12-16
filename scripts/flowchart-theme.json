@@ -1,0 +1,23 @@
+{
+  "theme": "base",
+  "fontFamily": "PingFang SC, Microsoft YaHei, Arial, sans-serif",
+  "securityLevel": "strict",
+  "flowchart": {
+    "htmlLabels": true,
+    "curve": "linear",
+    "nodeSpacing": 28,
+    "rankSpacing": 35
+  },
+  "themeVariables": {
+    "fontSize": "16px",
+    "primaryColor": "#edf6f2",
+    "primaryTextColor": "#183b32",
+    "primaryBorderColor": "#4d816d",
+    "lineColor": "#586b66",
+    "secondaryColor": "#f3f6fa",
+    "tertiaryColor": "#fff7e8",
+    "clusterBkg": "#fafcfb",
+    "clusterBorder": "#b7cac1",
+    "edgeLabelBackground": "#ffffff"
+  }
+}

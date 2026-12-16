@@ -1,0 +1,22 @@
+合成演示 SAP 摘录（虚构，仅用于界面前置检查）
+研究编号：SYN-ORR-001
+版本：SYNTHETIC-0.1
+
+本文件不是医院或任何申办方的真实 SAP。以下文字只用于测试系统能否识别关键条款和显示前置条件。
+
+主要疗效分析
+主要终点为客观缓解率（ORR），由独立影像评估委员会（IRC）按 Lugano 2014 标准评估，在全分析集（FAS）中汇总。完全缓解（CR）或部分缓解（PR）计为应答。输出应包括应答人数、分析分母、ORR、双侧 95% 置信区间及最佳总体缓解（BOR）。
+
+Sensitivity analysis 1
+评估者：IRC。评估标准：Cheson 2007。分析人群：IRC 疗效可评价集（IRC efficacy evaluable set）。输出 ORR 和 BOR。疗效可评价集的具体纳入条件须由审评人员根据完整方案确认。
+
+Sensitivity analysis 2
+评估者：IRC。评估标准：Lugano 2014。分析人群：IRC 疗效可评价集（IRC efficacy evaluable set）。输出 ORR 和 BOR。疗效可评价集的具体纳入条件须由审评人员根据完整方案确认。
+
+方案组合候选（为满足界面流程演示而列出）
+方案 1：IRC Lugano 2014，FAS，输出 ORR、BOR、靶病灶最大变化和各访视肿瘤缩小汇总/清单。
+方案 2：IRC Cheson 2007，IRC 疗效可评价集，输出 ORR、BOR。
+方案 3：IRC Lugano 2014，IRC 疗效可评价集，输出 ORR、BOR。
+
+人工确认事项
+统计人员须回看获批的完整方案和 SAP，确认人群定义、评估者、标准编码、BOR/ORR 变量、缺失/NE 处理、分母、置信区间和输出范围。此合成摘录不能作为真实研究编程依据。

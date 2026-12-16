@@ -1,0 +1,251 @@
+<!doctype html><html lang='zh-CN'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>真实材料系统流程与使用指南</title><style>body{margin:0;background:#f3f6f4;color:#183c35;font:15px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}main{max-width:1080px;margin:30px auto;background:white;padding:48px 58px;box-shadow:0 8px 30px #183c3512}h1,h2,h3{color:#247458;line-height:1.45}h1{font-size:30px;border-bottom:3px solid #247458;padding-bottom:15px}h2{font-size:21px;margin-top:36px;padding-top:14px;border-top:1px solid #d4e1da}h3{font-size:16px;margin-top:24px}p,li{font-size:14px}a{color:#247458}table{width:100%;border-collapse:collapse;font-size:12px;margin:18px 0}th,td{border:1px solid #d4e1da;padding:8px 10px;text-align:left;vertical-align:top}th{background:#247458;color:#fff}tr:nth-child(even){background:#f7faf8}img{max-width:100%;height:auto;display:block;margin:22px auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f3;padding:14px;border-radius:6px;border:1px solid #e1e9e4;font:12px/1.55 ui-monospace,Menlo,monospace}code{overflow-wrap:anywhere;background:#f1f5f3;padding:1px 4px;border-radius:3px}blockquote{margin:18px 0;padding:12px 18px;border-left:4px solid #8cb5a0;background:#f2f7f3;color:#52645d}@media print{body{background:#fff}main{margin:0;max-width:none;padding:18mm;box-shadow:none}h2{break-after:avoid}table,img,pre{break-inside:avoid}}</style></head><body><main><h1>真实材料系统流程与使用指南</h1>
+<p><strong>适用工作区：</strong> <code>20261127</code> 真实材料包<br />
+<strong>系统地址：</strong> <code>http://127.0.0.1:8766/</code><br />
+<strong>配套技术报告：</strong> <a href="./%E7%9C%9F%E5%AE%9E%E6%9D%90%E6%96%99AI%E6%8E%A5%E5%85%A5%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A_20261208.md">真实材料 AI 接入技术报告</a></p>
+<h2>一、这套系统要做什么</h2>
+<p>系统帮助审评人员把 define.xml、SAP 和申请人 SAS 程序放到同一研究任务中，找出可直接定位的变量来源、需要核对的来源、统计规则候选和程序风险线索。用户可以在规则审阅页选择是否调用模型来辅助阅读真实 SAP 或 SAS。所有规则和模型输出都保留为待审候选，最终决定由审评人员作出。</p>
+<p>本系统不自动判断统计结论正确，不运行 SAS，也不把模型候选自动批准为规则。</p>
+<h2>二、本次真实材料包</h2>
+<table>
+<thead>
+<tr>
+<th>页面上传栏</th>
+<th>实际文件</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SDTM define.xml</td>
+<td><code>20261127/sdtm define/define.xml</code></td>
+<td>SDTM 数据域和变量定义</td>
+</tr>
+<tr>
+<td>ADaM define.xml</td>
+<td><code>20261127/adam define/define.xml</code></td>
+<td>ADaM 数据集、变量及来源说明</td>
+</tr>
+<tr>
+<td>SAP / 规则材料</td>
+<td><code>20261127/sap/SAP_20261127.pdf</code></td>
+<td>统计分析要求及规则依据</td>
+</tr>
+<tr>
+<td>申请人 SAS 源码</td>
+<td><code>20261127/sascode/</code> 下的 17 份 <code>.txt</code></td>
+<td>申请人衍生程序源码</td>
+</tr>
+</tbody>
+</table>
+<p>同目录中的 XSL 样式文件不属于本次审阅材料，不用上传。材料清单、文件哈希和静态输出保存在 <code>20261127/实验结果/</code>。</p>
+<h2>三、完整业务流程</h2>
+<pre><code class="language-mermaid">flowchart TD
+    A[选择真实研究材料] --&gt; B[登记 SDTM、ADaM、SAP、SAS]
+    B --&gt; C[确认不含受试者记录或临床结果]
+    C --&gt; D[本机服务解析材料]
+    D --&gt; E[查看来源图和待核表]
+    D --&gt; F[检查规则候选与程序线索]
+    F --&gt; G[审阅员确认本研究口径]
+    G --&gt; H[按任务选择模型及获准文件]
+    H --&gt; I[后端校验并实际调用模型服务]
+    I --&gt; J[对模型引文回查原文]
+    J --&gt; K[人工处置候选及差异]
+    K --&gt; L[确认映射并生成有限 SAS 候选]
+    L --&gt; M[在获批 SAS 环境复核、执行和记录]
+</code></pre>
+<h2>四、使用前启动工作台</h2>
+<p>在终端运行以下命令。若当前服务已在 <code>8766</code> 运行，不需要再启动一份。</p>
+<pre><code>
+![统计审评真实材料处理与 AI 辅助流程](真实材料AI审阅流程_20261208.png)bash
+cd &quot;/Users/annie/Desktop/北大/全重课题AI辅助编程/统计审评PoC&quot;
+source .venv/bin/activate
+python3 -m poc.server
+</code></pre>
+<p>终端窗口保持运行。浏览器打开 <code>http://127.0.0.1:8766/</code>。服务状态可在 <code>http://127.0.0.1:8766/api/health</code> 检查。真实 API Key 只放在项目 <code>.env</code>，不要写入网页代码、报告或浏览器控制台。</p>
+<h2>五、按页面操作真实材料</h2>
+<h3>1. 建立项目工作区</h3>
+<ol>
+<li>打开“项目总览”并填写、确认项目身份信息。</li>
+<li>如果项目身份资料暂缺，按页面提供的 PoC 临时分析入口继续处理材料。身份资料不完整时不要猜填受理号、药品名或适应症。</li>
+<li>进入“资料与规则 → 项目资料”。</li>
+</ol>
+<h3>2. 上传并解析材料</h3>
+<ol>
+<li>在 SDTM define.xml 栏选择 <code>define.xml</code>。</li>
+<li>在 ADaM define.xml 栏选择另一份 <code>define.xml</code>。</li>
+<li>在 SAP / 规则材料栏选择 <code>SAP_20261127.pdf</code>。</li>
+<li>在申请人 SAS 源码栏多选 <code>sascode</code> 目录下的 17 份 <code>.txt</code> 文件。</li>
+<li>对照实际文件确认不含受试者级观测记录、临床结果或 TFL，再勾选页面上的材料声明。</li>
+<li>点击“解析目前已上传材料”。</li>
+</ol>
+<p>若 Finder 不便多选，可分批上传。确认文件在正确材料栏后再解析。上传完成后刷新浏览器会清除当前文件选择状态，刷新后需重新选取本轮文件。</p>
+<h3>3. 查看衍生关系</h3>
+<p>打开“资料与规则 → 衍生关系”。本轮解析结果显示在当前研究区。没有本轮解析状态时，页面保持空白并提示先上传资料。只有主动点击“查看已完成的真实实验归档 · 20261127”才会载入已完成的真实实验快照。</p>
+<p>本批材料的已完成结果为 <strong>926 条明确来源关系</strong>和 <strong>407 个待核目标变量</strong>。关系图每次显示最多 120 条连线，可按 ADaM 数据集、关系类型和变量搜索。下方表格包括关系和待核目标，并可分页查看、下载 CSV。</p>
+<h3>4. 审阅 SAP 候选和程序线索</h3>
+<ol>
+<li>进入“规则审阅”，检查候选的 SAP 原文、位置、文件版本和适用任务。</li>
+<li>将规则标记为已核对前，先确认原文和本研究口径。工具抽取和模型提取都不代表规则已经批准。</li>
+<li>进入“程序解读与比对”，逐条查看程序步骤、文件行号、风险线索和外部宏依赖。</li>
+<li>风险线索表示需要检查的代码位置，不直接证明程序错误。</li>
+</ol>
+<h3>5. 实际调用 AI</h3>
+<ol>
+<li>回到“规则审阅”页的“可选 Agent 辅助审阅”卡片。</li>
+<li>选择本地复核任务。</li>
+<li>勾选“可选启用大模型辅助”。这表示获准将下方选中的文件片段发送到已配置模型服务。</li>
+<li>选择模型任务并勾选具体材料。
+<ul>
+<li>规则候选提取选择 <code>SAP_20261127.pdf</code>。</li>
+<li>SAS 程序解释选择要解释的 SAS TXT，例如 <code>advs.txt</code>。</li>
+<li>规则与程序对照至少选择 SAP 和一份 SAS TXT。</li>
+</ul>
+</li>
+<li>点击“运行 Agent 工具链”。</li>
+<li>查看模型状态、候选数、引文匹配数、实际发送文件和调用编号。点击调用编号可查看完整审计清单。</li>
+<li>对每条候选回到来源原文和源码判断。引文未匹配的候选不能作为规则依据。</li>
+</ol>
+<p>本次真实模型验证记录如下。</p>
+<table>
+<thead>
+<tr>
+<th>任务</th>
+<th>所选真实材料</th>
+<th>返回情况</th>
+<th>引文核对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>规则候选提取</td>
+<td><code>SAP_20261127.pdf</code></td>
+<td>12 条候选，HTTP 200</td>
+<td>4 条完全匹配</td>
+</tr>
+<tr>
+<td>规则候选提取（Chrome 页面实测）</td>
+<td><code>SAP_20261127.pdf</code></td>
+<td>12 条候选，HTTP 200</td>
+<td>6 条完全匹配</td>
+</tr>
+<tr>
+<td>SAS 程序解释</td>
+<td><code>advs.txt</code></td>
+<td>8 条解释，HTTP 200</td>
+<td>8 条完全匹配</td>
+</tr>
+<tr>
+<td>规则与程序对照</td>
+<td>SAP + <code>advs.txt</code></td>
+<td>5 条候选，HTTP 200</td>
+<td>2 条双侧引文匹配</td>
+</tr>
+</tbody>
+</table>
+<p>Chrome 页面这次真实调用的编号为 <code>rule_extraction_20261208_184340_f06acff2</code>，服务请求编号为 <code>01a255408455c001944b4b713f07086f</code>。完整记录中标明模型只收到 SAP 前 20,000 字符。以上候选都还没有人工签核。后端/API 规则提取的 8 条未匹配引文，以及 Chrome 页面本次调用的 6 条未匹配引文，均需人工回看。规则与程序对照中有 3 条未能双侧匹配，后端保留为证据不足。模型引文匹配只表示文字能在已发送材料中找到，不代表规则解释或统计结论正确。</p>
+<h3>6. 生成和验证 SAS 候选</h3>
+<ol>
+<li>确认与本任务相关的规则，并在衍生关系页选择有依据的代表性映射。</li>
+<li>确认字段含义、数据集、规则关联和分析范围。</li>
+<li>在“代码工作台”请求生成候选程序。</li>
+<li>审查程序中的待补项、结构检查和静态风险。</li>
+<li>下载后在获批 SAS 环境执行，保存 SAS 版本、依赖、Log、输出和复核意见。</li>
+</ol>
+<p>当前 PoC 不执行 SAS。生成代码候选不表示程序通过，也不代表统计结果正确。</p>
+<h2>六、如何识别 AI 确实被调用</h2>
+<p><strong>连接配置</strong>在 <code>.env</code> 由后端读取。页面显示“模型已配置”只表示环境变量齐全。确认实际调用需要同时看以下证据。</p>
+<ul>
+<li>Agent 输出状态为“模型请求成功”。</li>
+<li>服务商状态为 HTTP 200，页面显示 provider request ID。</li>
+<li>调用清单中有 <code>success=true</code>、所选文件名、文件 SHA-256、任务类型和响应编号。</li>
+<li>返回候选的引文匹配数与候选数可见。</li>
+</ul>
+<p>调用清单位于 <code>统计审评PoC/knowledge_db/manifests/</code>。模型关闭时，页面显示“未调用模型”，本机工具仍可处理材料。</p>
+<h2>七、关键数字的解释</h2>
+<table>
+<thead>
+<tr>
+<th>数字</th>
+<th>含义</th>
+<th>不能据此得出的结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>926</td>
+<td>define.xml 明确写出的来源关系候选</td>
+<td>不是 926 项错误或样本量</td>
+</tr>
+<tr>
+<td>407</td>
+<td>当前材料不能直接定位来源的 ADaM 目标变量</td>
+<td>不是已发现 407 项程序错误</td>
+</tr>
+<tr>
+<td>649</td>
+<td>SAP 文本规则候选</td>
+<td>不是 649 条已确认统计规则</td>
+</tr>
+<tr>
+<td>708</td>
+<td>SAS 静态拆解出的处理步骤</td>
+<td>不是 708 项需要单独签核的缺陷</td>
+</tr>
+<tr>
+<td>261</td>
+<td>静态扫描风险线索</td>
+<td>不是 261 个已确认错误</td>
+</tr>
+<tr>
+<td>113</td>
+<td>外部宏或程序依赖线索</td>
+<td>不能仅凭宏名称判断内部逻辑</td>
+</tr>
+</tbody>
+</table>
+<h2>八、故障排查</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>检查方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>页面不能打开</td>
+<td>确认终端服务运行在 8766，再检查 <code>/api/health</code></td>
+</tr>
+<tr>
+<td>大模型开关没有任务列表</td>
+<td>先上传并解析材料；模型任务只显示相应角色文件</td>
+</tr>
+<tr>
+<td>点击后显示超时</td>
+<td>查看页面错误和调用记录。默认超时 90 秒，客户端最多重试一次。失败结果不会被采纳</td>
+</tr>
+<tr>
+<td>模型返回候选但引文未匹配</td>
+<td>在原始 SAP/SAS 文件中定位。没有精确证据时保留为待核</td>
+</tr>
+<tr>
+<td>衍生关系页没有数据</td>
+<td>本轮材料尚未解析。上传并解析后查看本轮结果；归档的 20261127 快照需主动点击后查看</td>
+</tr>
+<tr>
+<td>刷新后上传文件消失</td>
+<td>浏览器的文件选择不跨刷新持久化，重新选择本轮材料后解析</td>
+</tr>
+</tbody>
+</table>
+<h2>九、对应交付文件</h2>
+<ul>
+<li><a href="./%E7%9C%9F%E5%AE%9E%E6%9D%90%E6%96%99AI%E6%8E%A5%E5%85%A5%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A_20261208.md">技术报告</a></li>
+<li><code>../20261127/实验结果/实验方案与结果.md</code></li>
+<li><code>../20261127/实验结果/实验摘要.json</code></li>
+<li><code>../20261127/实验结果/来源关系候选.csv</code></li>
+<li><code>../20261127/实验结果/SAP规则候选.csv</code></li>
+<li><code>../20261127/实验结果/SAS静态提示.csv</code></li>
+<li><code>../20261127/实验结果/真实材料AI调用记录_20261208.json</code></li>
+</ul>
+</main></body></html>

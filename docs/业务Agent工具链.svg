@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="04  Agent 做哪些事：受约束的工具调用与分支判断">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">04  Agent 做哪些事：受约束的工具调用与分支判断</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">任务由审阅员选择；Agent 提供候选和证据，不自行决定统计口径。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  Agent 工具链  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">05</text>
+<rect x="66.0" y="216.0" width="318.0" height="162.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="87.6" y="260.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">任务与方法版本</text>
+<text x="87.6" y="324.875" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">选择已支持的分析任务</text>
+<text x="87.6" y="354.3583333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">载入本模块检查契约</text>
+<rect x="444.0" y="216.0" width="318.0" height="162.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="465.6" y="260.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">规则证据</text>
+<text x="465.6" y="324.875" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">检索 SAP / Protocol</text>
+<text x="465.6" y="354.3583333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">保留原文、位置和缺项</text>
+<rect x="822.0" y="216.0" width="318.0" height="162.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="843.5999999999999" y="260.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">变量映射</text>
+<text x="843.5999999999999" y="324.875" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">解析 define.xml</text>
+<text x="843.5999999999999" y="354.3583333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">核对类型、编码与歧义</text>
+<rect x="1200" y="216.0" width="333.59999999999997" height="162.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1221.6" y="260.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">程序风险与依赖</text>
+<text x="1221.6" y="324.875" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">硬赋值 / 去重 / 分母</text>
+<text x="1221.6" y="354.3583333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">宏未知部分明确标注</text>
+<polyline points="384.0,297.6 444.0,297.6" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<polyline points="762.0,297.6 822.0,297.6" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<polyline points="1140.0,297.6 1200,297.6" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<polyline points="1366.8000000000002,378.0 1366.8000000000002,440.4 799.2,440.4 799.2,486.0" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="534.0" y="486.0" width="530.4" height="186.0" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="555.6" y="530.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">检查就绪状态与人工移交</text>
+<text x="555.6" y="595.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">证据齐备、映射明确、任务受支持</text>
+<text x="555.6" y="626.15" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">形成候选包、阻断清单和工具轨迹</text>
+<rect x="66.0" y="486.0" width="396.0" height="186.0" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="87.6" y="530.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">缺项 / 不支持</text>
+<text x="87.6" y="595.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">等待补资料、人工解释</text>
+<text x="87.6" y="626.15" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">保存状态，不填默认规则</text>
+<rect x="1134.0" y="486.0" width="399.6" height="186.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1155.6" y="530.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">逐项确认后</text>
+<text x="1155.6" y="595.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">调用受约束生成器</text>
+<text x="1155.6" y="626.15" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">再由人审程序、在 SAS 执行</text>
+<polyline points="534.0,582.0 462.0,582.0" fill="none" stroke="#A77822" stroke-width="2.5" marker-end="url(#a)" />
+<polyline points="1064.3999999999999,582.0 1134.0,582.0" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="66.0" y="735.6" width="1470.0" height="76.8" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="90.0" y="776.385" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.5" font-weight="700" text-anchor="start" fill="#176451">可选模型任务：规则候选提取、SAS 程序解释、规则与程序对照。仅发送所选材料，结果需做引文核验和人工复核。</text>
+</svg>

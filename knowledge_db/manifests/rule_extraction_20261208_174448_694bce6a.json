@@ -1,0 +1,63 @@
+{
+  "invocation_id": "rule_extraction_20261208_174448_694bce6a",
+  "timestamp": "2026-12-08T17:44:48.513116",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127.pdf",
+      "sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+      "role": "screened_rules",
+      "characters": 83375
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "characters_sent": 20000,
+          "text_sha256": "dad61216d394d0156a26541b726a41bfb7b2b5ef8393a7af382300c6217ccf28"
+        }
+      ],
+      "prompt_characters": 20642
+    },
+    "full_prompt_sha256": "d3eb072e55092e01ba90b52c3dc8e0c83207fcbe590ba7dd029c1188ce79ed3c",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "request_status",
+    "sha256": "e5d3d4ff3bb38b2a76544e6924b40131b11ca28ff6bdd15c49d8e33135e1f74c",
+    "result": {
+      "task": "rule_candidates",
+      "status": "request_failed"
+    },
+    "preview": "{'task': 'rule_candidates', 'status': 'request_failed'}"
+  },
+  "execution": {
+    "success": false,
+    "error_message": "模型服务超时；未采纳模型结果",
+    "execution_time_ms": 48816.647624999976,
+    "provider_request_id": null,
+    "provider_status_code": null
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

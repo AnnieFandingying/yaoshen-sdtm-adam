@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1550" viewBox="0 0 2600 1550">
+<defs><marker id="g" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2 2 L10 6 L2 10" fill="none" stroke="#176451" stroke-width="1.7"/></marker><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2 2 L10 6 L2 10" fill="none" stroke="#A66D1D" stroke-width="1.7"/></marker><marker id="b" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2 2 L10 6 L2 10" fill="none" stroke="#3A657C" stroke-width="1.7"/></marker></defs>
+<rect x="0" y="0" width="2600" height="1550" fill="#FFFFFF"/>
+<text x="90.0" y="65.5" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="37.5" fill="#183D38" font-weight="700">统计审评 Agent：业务审评与模块方法持续改进一体化流程</text>
+<text x="92.0" y="114.22222222222223" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22.22222222222222" fill="#60776E" font-weight="400">左侧完成单项研究审评；右侧在原分析模块中维护可复用方法。研究规则和最终结论均由人员确认。</text>
+<text x="105.0" y="176.38888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="26.38888888888889" fill="#176451" font-weight="700">A  单项研究：材料 → 复核 → 归档</text>
+<text x="1310.0" y="176.38888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="26.38888888888889" fill="#3A657C" font-weight="700">B  原模块维护：案例 → 验证 → 版本发布</text>
+<rect x="110.00000000000001" y="204.99999999999997" width="1000.0" height="105.0" rx="12" fill="#EFF6F2" stroke="#B7D2C6" stroke-width="1.5"/>
+<text x="132.0" y="240.41666666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#176451" font-weight="700">1  登记并解析研究资料</text>
+<text x="132.0" y="278.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">Protocol、SAP、define.xml、申请人 SAS、TFL 与版本</text>
+<rect x="110.00000000000001" y="347.0" width="1000.0" height="105.0" rx="12" fill="#EFF6F2" stroke="#B7D2C6" stroke-width="1.5"/>
+<text x="132.0" y="382.4166666666667" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#176451" font-weight="700">2  Agent 识别任务并使用模块内方法</text>
+<text x="132.0" y="420.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">按基线 / AE / LB / 疗效 / KM 选方法；可选模型协助规则与程序审阅</text>
+<rect x="110.00000000000001" y="488.99999999999994" width="1000.0" height="105.0" rx="12" fill="#EFF6F2" stroke="#B7D2C6" stroke-width="1.5"/>
+<text x="132.0" y="524.4166666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#176451" font-weight="700">3  Agent 调用工具并整理审阅候选</text>
+<text x="132.0" y="562.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">定位规则证据；建议字段映射；扫描 SAS 风险与依赖</text>
+<rect x="110.00000000000001" y="631.0" width="1000.0" height="105.0" rx="12" fill="#FFF5E2" stroke="#D5B577" stroke-width="1.5"/>
+<text x="132.0" y="666.4166666666665" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#A66D1D" font-weight="700">4  审阅员逐项确认规则与映射</text>
+<text x="132.0" y="704.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">人群、治疗组、访视、分母、缺失等；缺项或歧义阻断</text>
+<rect x="110.00000000000001" y="773.0" width="1000.0" height="105.0" rx="12" fill="#EFF6F2" stroke="#B7D2C6" stroke-width="1.5"/>
+<text x="132.0" y="808.4166666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#176451" font-weight="700">5  生成并执行 SAS 复核程序</text>
+<text x="132.0" y="846.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">仅用已确认口径；独立审查代码；在受控 SAS 环境执行</text>
+<rect x="110.00000000000001" y="915.0" width="1000.0" height="105.0" rx="12" fill="#FFF5E2" stroke="#D5B577" stroke-width="1.5"/>
+<text x="132.0" y="950.4166666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#A66D1D" font-weight="700">6  检查 Log、比对结果并独立复核</text>
+<text x="132.0" y="988.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">核对方法、分母、人数、去重、数值和版本；定位差异</text>
+<rect x="110.00000000000001" y="1057.0" width="1000.0" height="105.0" rx="12" fill="#EFF6F2" stroke="#B7D2C6" stroke-width="1.5"/>
+<text x="132.0" y="1092.4166666666667" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#176451" font-weight="700">7  归档研究证据与人工决定</text>
+<text x="132.0" y="1130.388888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">保存规则、映射、程序、Log、结果、差异与处置</text>
+<rect x="1320.0" y="204.99999999999997" width="865.0" height="105.0" rx="12" fill="#EDF4F8" stroke="#B4CBD8" stroke-width="1.5"/>
+<text x="1342.0" y="240.41666666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#3A657C" font-weight="700">B1  经授权收集反馈与差异案例</text>
+<text x="1342.0" y="278.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">按医院规则去标识化；保留可复现证据</text>
+<rect x="1320.0" y="347.0" width="865.0" height="105.0" rx="12" fill="#EDF4F8" stroke="#B4CBD8" stroke-width="1.5"/>
+<text x="1342.0" y="382.4166666666667" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#3A657C" font-weight="700">B2  统计专家分类并分析根因</text>
+<text x="1342.0" y="420.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">区分通用方法、研究特例、材料或工具问题</text>
+<rect x="1320.0" y="488.99999999999994" width="865.0" height="105.0" rx="12" fill="#FFF5E2" stroke="#D5B577" stroke-width="1.5"/>
+<text x="1342.0" y="524.4166666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#A66D1D" font-weight="700">B3  判断是否为可复用且可验证的方法</text>
+<text x="1342.0" y="562.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">通用方法才进入模块变更；研究口径不跨研究套用</text>
+<rect x="1320.0" y="631.0" width="865.0" height="105.0" rx="12" fill="#EDF4F8" stroke="#B4CBD8" stroke-width="1.5"/>
+<text x="1342.0" y="666.4166666666665" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#3A657C" font-weight="700">B4  修改原模块清单、模板或工具约束</text>
+<text x="1342.0" y="704.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">形成变更草案，写明范围、负责人及依赖</text>
+<rect x="1320.0" y="773.0" width="865.0" height="105.0" rx="12" fill="#EDF4F8" stroke="#B4CBD8" stroke-width="1.5"/>
+<text x="1342.0" y="808.4166666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#3A657C" font-weight="700">B5  固定基准与边界案例回归测试</text>
+<text x="1342.0" y="846.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">验证误报、漏报及既有任务是否退化</text>
+<rect x="1320.0" y="915.0" width="865.0" height="105.0" rx="12" fill="#FFF5E2" stroke="#D5B577" stroke-width="1.5"/>
+<text x="1342.0" y="950.4166666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#A66D1D" font-weight="700">B6  统计负责人 / QA / 系统负责人审批</text>
+<text x="1342.0" y="988.3888888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">审核验证证据、影响范围、发布和回滚</text>
+<rect x="1320.0" y="1057.0" width="865.0" height="105.0" rx="12" fill="#EDF4F8" stroke="#B4CBD8" stroke-width="1.5"/>
+<text x="1342.0" y="1092.4166666666667" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25.416666666666668" fill="#3A657C" font-weight="700">B7  发布模块方法版本</text>
+<text x="1342.0" y="1130.388888888889" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.38888888888889" fill="#183D38" font-weight="400">后续同类任务显式选用；既往结论不变</text>
+<polyline points="610.0,309.99999999999994 610.0,343.0" fill="none" stroke="#176451" stroke-width="2.0833333333333335" marker-end="url(#g)"/>
+<polyline points="1752.4999999999998,309.99999999999994 1752.4999999999998,343.0" fill="none" stroke="#3A657C" stroke-width="2.0833333333333335" marker-end="url(#b)"/>
+<polyline points="610.0,452.00000000000006 610.0,484.99999999999994" fill="none" stroke="#176451" stroke-width="2.0833333333333335" marker-end="url(#g)"/>
+<polyline points="1752.4999999999998,452.00000000000006 1752.4999999999998,484.99999999999994" fill="none" stroke="#3A657C" stroke-width="2.0833333333333335" marker-end="url(#b)"/>
+<polyline points="610.0,594.0 610.0,627.0" fill="none" stroke="#176451" stroke-width="2.0833333333333335" marker-end="url(#g)"/>
+<polyline points="1752.4999999999998,594.0 1752.4999999999998,627.0" fill="none" stroke="#3A657C" stroke-width="2.0833333333333335" marker-end="url(#b)"/>
+<polyline points="610.0,736.0 610.0,769.0" fill="none" stroke="#176451" stroke-width="2.0833333333333335" marker-end="url(#g)"/>
+<polyline points="1752.4999999999998,736.0 1752.4999999999998,769.0" fill="none" stroke="#3A657C" stroke-width="2.0833333333333335" marker-end="url(#b)"/>
+<polyline points="610.0,878.0000000000001 610.0,911.0000000000001" fill="none" stroke="#176451" stroke-width="2.0833333333333335" marker-end="url(#g)"/>
+<polyline points="1752.4999999999998,878.0000000000001 1752.4999999999998,911.0000000000001" fill="none" stroke="#3A657C" stroke-width="2.0833333333333335" marker-end="url(#b)"/>
+<polyline points="610.0,1020.0000000000001 610.0,1053.0" fill="none" stroke="#176451" stroke-width="2.0833333333333335" marker-end="url(#g)"/>
+<polyline points="1752.4999999999998,1020.0000000000001 1752.4999999999998,1053.0" fill="none" stroke="#3A657C" stroke-width="2.0833333333333335" marker-end="url(#b)"/>
+<text x="634.0" y="753.0" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.0" fill="#176451" font-weight="400">确认后</text>
+<text x="634.0" y="1037.0" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.0" fill="#176451" font-weight="400">符合标准并签核</text>
+<polyline points="110.00000000000001,665.9999999999999 61.0,665.9999999999999 61.0,541.0 106.0,541.0" fill="none" stroke="#A66D1D" stroke-width="2.0833333333333335" marker-end="url(#a)"/>
+<text x="70.0" y="609.2777777777778" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.277777777777779" fill="#A66D1D" font-weight="700">补证据</text>
+<polyline points="110.00000000000001,988.0000000000001 27.0,988.0000000000001 27.0,706.9999999999999 106.0,706.9999999999999" fill="none" stroke="#A66D1D" stroke-width="2.0833333333333335" marker-end="url(#a)"/>
+<text x="36.0" y="818.2777777777777" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.277777777777779" fill="#A66D1D" font-weight="700">差异返工</text>
+<polyline points="1110.0,1110.0 1158.0,1110.0 1158.0,258.0 1316.0,258.0" fill="none" stroke="#3A657C" stroke-width="2.0833333333333335" stroke-dasharray="9 7" marker-end="url(#b)"/>
+<text x="1165.0" y="247.27777777777774" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.277777777777779" fill="#3A657C" font-weight="700">授权案例</text>
+<polyline points="1320.0,1109.0 1238.0,1109.0 1238.0,399.0 1113.9999999999998,399.0" fill="none" stroke="#3A657C" stroke-width="2.0833333333333335" stroke-dasharray="9 7" marker-end="url(#b)"/>
+<text x="1164.0" y="386.27777777777777" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.277777777777779" fill="#3A657C" font-weight="700">后续任务</text>
+<rect x="2225.0" y="488.99999999999994" width="305.0" height="105.0" rx="12" fill="#FFF5E2" stroke="#D5B577" stroke-width="1.5"/>
+<text x="2242.0" y="524.2222222222222" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22.22222222222222" fill="#A66D1D" font-weight="700">否：研究特例</text>
+<text x="2242.0" y="559.8055555555555" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16.805555555555557" fill="#183D38" font-weight="400">留研究档案，不改通用方法</text>
+<polyline points="2185.0,542.0 2225.0,542.0" fill="none" stroke="#A66D1D" stroke-width="2.0833333333333335" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<text x="2192.0" y="527.2777777777778" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.277777777777779" fill="#A66D1D" font-weight="700">否</text>
+<text x="1775.0" y="609.2777777777778" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.277777777777779" fill="#3A657C" font-weight="700">是：形成变更草案</text>
+<rect x="2225.0" y="853.9999999999999" width="305.0" height="118.0" rx="12" fill="#FFF5E2" stroke="#D5B577" stroke-width="1.5"/>
+<text x="2242.0" y="887.6666666666666" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.666666666666668" fill="#A66D1D" font-weight="700">未通过：暂不发布</text>
+<text x="2242.0" y="923.8055555555555" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16.805555555555557" fill="#183D38" font-weight="400">保留现有版本；修订</text>
+<text x="2242.0" y="943.9722222222222" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16.805555555555557" fill="#183D38" font-weight="400">或记录拒绝原因</text>
+<polyline points="2185.0,826.0 2204.0,826.0 2204.0,884.0 2225.0,884.0" fill="none" stroke="#A66D1D" stroke-width="2.0833333333333335" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<polyline points="2185.0,968.0 2210.0,968.0 2210.0,942.0 2225.0,942.0" fill="none" stroke="#A66D1D" stroke-width="2.0833333333333335" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<polyline points="2530.0,913.0000000000001 2556.0,913.0000000000001 2556.0,683.0 2190.0,683.0" fill="none" stroke="#A66D1D" stroke-width="2.0833333333333335" stroke-dasharray="9 7" marker-end="url(#a)"/>
+<text x="2231.0" y="670.8333333333334" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15.833333333333334" fill="#A66D1D" font-weight="700">修订并重新验证</text>
+<rect x="110.00000000000001" y="1205.0" width="2420.0" height="145.0" rx="12" fill="#F7FAF8" stroke="#D5E4DC" stroke-width="1.5"/>
+<text x="135.0" y="1243.25" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="21.25" fill="#183D38" font-weight="400">贯穿全程：保存任务编号、材料及方法版本、已确认规则、映射、未决项、SAS 作业号、结果和人工处置；恢复时核对输入变化。</text>
+<text x="135.0" y="1285.0" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="20.0" fill="#60776E" font-weight="400">图例：绿色实线 = 本次审评   蓝色实线 = 模块维护步骤   蓝色虚线 = 授权案例 / 后续复用   橙色箭头 = 阻断、返工或不通过</text>
+<text x="110.00000000000001" y="1388.611111111111" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="18.61111111111111" fill="#60776E" font-weight="400">现有原型：已配置 V4-Flash，Agent API 对合成 SAP 成功返回；V4-Pro 历史请求超时。浏览器逐步操作仍需 UAT。</text>
+<text x="110.00000000000001" y="1453.3333333333333" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="18.333333333333332" fill="#A66D1D" font-weight="700">范围待签署：原始 DOCX 将 SDTM→ADaM 与敏感性程序列为目标，Excel 对首期起点和敏感性范围另有规定。启动前需书面确认分阶段边界。</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="07  LB、VS / ECG：按参数目录逐项验证">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">07  LB、VS / ECG：按参数目录逐项验证</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">沿用原安全性模块；优先适配可用且锁定版本的 SAS 宏。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  分析模块  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">08</text>
+<rect x="66.0" y="210.0" width="240.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="80.4" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">模块</text>
+<rect x="306.0" y="210.0" width="612.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="320.4" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">关键规则与方法资产</text>
+<rect x="917.9999999999999" y="210.0" width="618.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="932.4" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">输出与人工控制</text>
+<rect x="66.0" y="273.6" width="240.0" height="136.79999999999998" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="311.715" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">LB / 实验室</text>
+<rect x="306.0" y="273.6" width="612.0" height="136.79999999999998" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="320.4" y="311.715" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">单位、正常范围、基线、最差值</text>
+<text x="320.4" y="342.825" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">CTCAE 版本、Shift、可评价分母</text>
+<rect x="917.9999999999999" y="273.6" width="618.0" height="136.79999999999998" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="932.4" y="311.715" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">描述、Shift、异常、趋势、Listing</text>
+<text x="932.4" y="342.825" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">逐参数确认阈值与等级规则</text>
+<rect x="66.0" y="410.4" width="240.0" height="136.79999999999998" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="448.515" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">VS / 生命体征</text>
+<rect x="306.0" y="410.4" width="612.0" height="136.79999999999998" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="320.4" y="448.515" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">参数、单位、基线、访视窗口</text>
+<text x="320.4" y="479.625" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">CHG/BASE 一致、重复测量</text>
+<rect x="917.9999999999999" y="410.4" width="618.0" height="136.79999999999998" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="932.4" y="448.515" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">各指标汇总、变化及异常</text>
+<text x="932.4" y="479.625" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">确认每人每时点记录选取</text>
+<rect x="66.0" y="547.2" width="240.0" height="136.79999999999998" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="585.3149999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">ECG / 心电图</text>
+<rect x="306.0" y="547.2" width="612.0" height="136.79999999999998" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="320.4" y="585.3149999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">QT/QTc 类型、校正法、时点</text>
+<text x="320.4" y="616.425" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">绝对值、较基线变化及异常阈值</text>
+<rect x="917.9999999999999" y="547.2" width="618.0" height="136.79999999999998" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="932.4" y="585.3149999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">ECG/QTc 汇总与异常</text>
+<text x="932.4" y="616.425" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="400" text-anchor="start" fill="#183D38">规则不明确则阻断</text>
+<rect x="66.0" y="741.5999999999999" width="1470.0" height="76.8" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="90.0" y="783.625" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="700" text-anchor="start" fill="#176451">一个参数通过不代表整模块通过；全部适用参数要有规则、参考结果与验证记录。</text>
+</svg>

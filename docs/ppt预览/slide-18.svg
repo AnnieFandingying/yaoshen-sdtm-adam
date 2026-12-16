@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="17  分阶段落地：先闭环，再覆盖模块与工程化">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">17  分阶段落地：先闭环，再覆盖模块与工程化</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">建议排期；审批、宏与真实数据就绪决定实际日历时间。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  实施计划  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">18</text>
+<rect x="66.0" y="210.0" width="216.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="80.4" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">建议周次</text>
+<rect x="282.0" y="210.0" width="606.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="296.40000000000003" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">工作重点</text>
+<rect x="888.0" y="210.0" width="648.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="902.4000000000001" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">里程碑 / 责任</text>
+<rect x="66.0" y="273.6" width="216.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">W1–2</text>
+<rect x="282.0" y="273.6" width="606.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="296.40000000000003" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">范围、TFL、数据权限、宏和参考集</text>
+<rect x="888.0" y="273.6" width="648.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">业务负责人 / 专家：冻结范围及规则</text>
+<rect x="66.0" y="361.20000000000005" width="216.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">W3–4</text>
+<rect x="282.0" y="361.20000000000005" width="606.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="296.40000000000003" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">基线或 AE 的合成最小闭环</text>
+<rect x="888.0" y="361.20000000000005" width="648.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">统计 AI / SAS：完整可复现一次任务</text>
+<rect x="66.0" y="448.8" width="216.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">W5–8</text>
+<rect x="282.0" y="448.8" width="606.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="296.40000000000003" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">安全性、疗效、KM、程序审查与溯源</text>
+<rect x="888.0" y="448.8" width="648.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">各模块：清单、模板、案例同步交付</text>
+<rect x="66.0" y="536.4000000000001" width="216.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">W7–10</text>
+<rect x="282.0" y="536.4000000000001" width="606.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="296.40000000000003" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">恢复、版本、SAS 接口、审计和发布</text>
+<rect x="888.0" y="536.4000000000001" width="648.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">Agent / 平台：失败恢复演练通过</text>
+<rect x="66.0" y="624.0" width="216.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">W11–14</text>
+<rect x="282.0" y="624.0" width="606.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="296.40000000000003" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">冻结版本、独立 UAT、回归与培训</text>
+<rect x="888.0" y="624.0" width="648.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="902.4000000000001" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">专家 / QA：指标、限制及签核完整</text>
+<rect x="66.0" y="744.0" width="1470.0" height="76.8" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="90.0" y="785.7150000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.5" font-weight="700" text-anchor="start" fill="#A77822">增量需显式分配资源，可能另需 1–2 周缓冲；真实数据未批准则继续合成验证。</text>
+</svg>

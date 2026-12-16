@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="02  范围冲突与分阶段路线">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">02  范围冲突与分阶段路线</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">原始 DOCX 与 Excel 对首期 SDTM 起点、敏感性分析和真实数据执行范围有冲突，须书面确认。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  范围与依据  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">03</text>
+<rect x="66.0" y="218.4" width="480.0" height="471.6" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="87.6" y="263.09999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">阶段 A · Excel 首期建议</text>
+<text x="87.6" y="329.135" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">ADaM 起点</text>
+<text x="87.6" y="361.05833333333334" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">基线、AE、LB、VS / ECG</text>
+<text x="87.6" y="392.9816666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">简单连续 / 二分类疗效、一个 KM</text>
+<text x="87.6" y="424.905" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">SAS 审查与 ADaM→TFL 溯源</text>
+<text x="87.6" y="456.8283333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">批准环境执行及结果比对</text>
+<rect x="561.5999999999999" y="218.4" width="480.0" height="471.6" rx="12" fill="#EAF1F8" stroke="#CBDDD5"/>
+<text x="583.1999999999999" y="263.09999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#456481">阶段 B：原始 DOCX 目标</text>
+<text x="583.1999999999999" y="329.135" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">SDTM→ADaM 衍生复核</text>
+<text x="583.1999999999999" y="361.05833333333334" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">define.xml 来源关系交互图</text>
+<text x="583.1999999999999" y="392.9816666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">基于完整主要程序的敏感性程序</text>
+<text x="583.1999999999999" y="424.905" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">申请人程序过程与 SAP 逐项比对</text>
+<text x="583.1999999999999" y="456.8283333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">按批准范围验证并保留证据</text>
+<rect x="1057.2" y="218.4" width="476.40000000000003" height="471.6" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="1078.8" y="263.09999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">启动前由负责人确认</text>
+<text x="1078.8" y="328.825" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="400" text-anchor="start" fill="#183D38">DOCX 将 SDTM 衍生与敏感性列为</text>
+<text x="1078.8" y="360.3416666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="400" text-anchor="start" fill="#183D38">目标</text>
+<text x="1078.8" y="391.85833333333335" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="400" text-anchor="start" fill="#183D38">Excel 首期部分条款暂不纳入</text>
+<text x="1078.8" y="423.375" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="1078.8" y="454.89166666666665" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="400" text-anchor="start" fill="#183D38">确认数据权限、宏版本、SAS 接入</text>
+<text x="1078.8" y="486.4083333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="400" text-anchor="start" fill="#183D38">及第一阶段交付和工时</text>
+<rect x="66.0" y="732.0" width="1470.0" height="76.8" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="90.0" y="774.025" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="700" text-anchor="start" fill="#176451">未签范围确认单前不把两份材料合并成一个默认口径；复杂模型与在线自学习不在当前 PoC。</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1320" viewBox="0 0 1600 1320" role="img" aria-label="医院业务 Skill｜受控持续改进闭环">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L8,5 L0,9" fill="none" stroke="#638379" stroke-width="1.6"/></marker>
+  <marker id="amber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L8,5 L0,9" fill="none" stroke="#b48b42" stroke-width="1.6"/></marker>
+</defs>
+<rect width="1600" height="1320" fill="#fff"/>
+<g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" fill="#173d35">
+<text x="65" y="72" font-size="43" font-weight="700">医院业务 Skill｜受控持续改进闭环</text>
+<text x="65" y="119" font-size="25" fill="#5c726b">本方案中的“自进化”指离线、受审核的版本迭代 · 当前 PoC 尚未实现</text>
+<line x1="65" y1="147" x2="1535" y2="147" stroke="#d6e4de" stroke-width="2"/>
+
+<rect x="90" y="190" width="920" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="118" y="233" font-size="32" font-weight="600" fill="#176451">1  经授权收集审阅反馈与差异案例</text>
+<text x="118" y="275" font-size="28" font-weight="400" fill="#173d35">按医院规则去标识化，保留复现材料与访问控制</text>
+<path d="M550 303 V338" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<rect x="90" y="340" width="920" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="118" y="383" font-size="32" font-weight="600" fill="#176451">2  统计专家分类并分析原因</text>
+<text x="118" y="425" font-size="28" font-weight="400" fill="#173d35">区分通用方法、研究特例、工具缺陷与材料问题</text>
+<path d="M550 453 V488" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<rect x="90" y="490" width="920" height="112" rx="15" fill="#fff5e1" stroke="#d4b478" stroke-width="2"/>
+<text x="118" y="533" font-size="32" font-weight="600" fill="#a06c22">3  判断是否适合沉淀为通用能力</text>
+<text x="118" y="575" font-size="28" font-weight="400" fill="#173d35">仅将有证据、可复用且能验证的经验转成变更提案</text>
+<path d="M550 603 V638" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<rect x="90" y="640" width="920" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="118" y="683" font-size="32" font-weight="600" fill="#176451">4  形成 Skill / 规则 / 模板变更草案</text>
+<text x="118" y="725" font-size="28" font-weight="400" fill="#173d35">标明适用范围、依赖版本、责任人与预期改善</text>
+<path d="M550 753 V788" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<rect x="90" y="790" width="920" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="118" y="833" font-size="32" font-weight="600" fill="#176451">5  固定基准与边界案例回归测试</text>
+<text x="118" y="875" font-size="28" font-weight="400" fill="#173d35">检查误报、漏报、错误阻断和既有任务是否回归</text>
+<path d="M550 903 V938" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<rect x="90" y="940" width="920" height="112" rx="15" fill="#fff5e1" stroke="#d4b478" stroke-width="2"/>
+<text x="118" y="983" font-size="32" font-weight="600" fill="#a06c22">6  统计负责人、QA 与系统负责人审批</text>
+<text x="118" y="1025" font-size="28" font-weight="400" fill="#173d35">审查验证证据、影响范围及发布 / 回滚方案</text>
+<path d="M550 1053 V1088" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" stroke-dasharray="9 8"/>
+<rect x="90" y="1090" width="920" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="118" y="1133" font-size="32" font-weight="600" fill="#176451">7  发布到医院业务 Skill 库</text>
+<text x="118" y="1175" font-size="28" font-weight="400" fill="#173d35">后续任务显式选择新版本；不追溯改写既往结论</text>
+<rect x="1160" y="190" width="375" height="250" rx="16" fill="#f8faf9" stroke="#d4e0da" stroke-width="2"/>
+<text x="1185" y="236" font-size="30" font-weight="600" fill="#176451">沉淀什么</text>
+<text x="1185" y="289" font-size="26" font-weight="400" fill="#173d35">检查清单和风险模式</text>
+<text x="1185" y="331" font-size="26" font-weight="400" fill="#173d35">已验证的模板引用</text>
+<text x="1185" y="373" font-size="26" font-weight="400" fill="#173d35">正反例与回归案例</text>
+<text x="1185" y="415" font-size="26" font-weight="400" fill="#173d35">版本和变更记录</text>
+<rect x="1160" y="490" width="375" height="170" rx="15" fill="#fff5e1" stroke="#d4b478" stroke-width="2"/>
+<text x="1188" y="533" font-size="32" font-weight="600" fill="#a06c22">否：保持研究特例</text>
+<text x="1188" y="575" font-size="26" font-weight="400" fill="#173d35">记录本研究问题</text>
+<text x="1188" y="614" font-size="26" font-weight="400" fill="#173d35">或不采纳的原因</text>
+<path d="M1010 546 H1157" fill="none" stroke="#b48b42" stroke-width="3" marker-end="url(#amber)" stroke-dasharray="9 8"/>
+<text x="1068" y="532" font-size="26" font-weight="400" fill="#a06c22">否</text>
+<rect x="1160" y="925" width="375" height="175" rx="15" fill="#fff5e1" stroke="#d4b478" stroke-width="2"/>
+<text x="1188" y="968" font-size="32" font-weight="600" fill="#a06c22">不通过：暂不发布</text>
+<text x="1188" y="1010" font-size="26" font-weight="400" fill="#173d35">当前生产版本不变</text>
+<text x="1188" y="1049" font-size="26" font-weight="400" fill="#173d35">修订提案或记录拒绝</text>
+<path d="M1010 996 H1157" fill="none" stroke="#b48b42" stroke-width="3" marker-end="url(#amber)" stroke-dasharray="9 8"/>
+<path d="M1348 925 V752 H1013" fill="none" stroke="#b48b42" stroke-width="3" marker-end="url(#amber)" stroke-dasharray="9 8"/>
+<text x="1155" y="726" font-size="25" font-weight="400" fill="#a06c22">退回修订 / 重新验证</text>
+<text x="1160" y="1172" font-size="26" font-weight="400" fill="#5c726b">不得直接在线改生产规则</text>
+<text x="1160" y="1213" font-size="26" font-weight="400" fill="#5c726b">每次审评固定所用版本</text>
+<text x="65" y="1286" font-size="24" font-weight="400" fill="#5c726b">虚线表示经过授权和治理的版本流转，不表示模型自动训练或反馈后立即生效。</text>
+</g></svg>

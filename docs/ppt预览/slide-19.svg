@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="18  现有原型怎么试跑，API Key 放哪里">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">18  现有原型怎么试跑，API Key 放哪里</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">密钥只由后端读取；配置存在、请求发出和模型成功返回是三种不同状态。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  本地运行  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">19</text>
+<rect x="66.0" y="222.0" width="720.0" height="474.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="87.6" y="266.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">本地闭环</text>
+<text x="87.6" y="331.34000000000003" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">1  运行 python -m poc.server 并打开智航工作台</text>
+<text x="87.6" y="361.4333333333334" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">2  上传 examples/synthetic/ 合成材料</text>
+<text x="87.6" y="391.5266666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">3  运行本地 Agent；按任务选模型辅助模式</text>
+<text x="87.6" y="421.62" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">4  仅勾选获准的合成规则文本或 SAS 源码</text>
+<text x="87.6" y="451.71333333333337" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">5  查看候选、引文核验和服务端调用记录</text>
+<text x="87.6" y="481.8066666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">6  SAS 候选需独立审查后在受控环境执行</text>
+<text x="87.6" y="511.9000000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="87.6" y="541.9933333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">本 PoC 不执行 SAS。</text>
+<rect x="816.0" y="222.0" width="717.6" height="474.0" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="837.5999999999999" y="266.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">可选模型配置</text>
+<text x="837.5999999999999" y="331.96000000000004" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">项目根目录：统计审评PoC/.env</text>
+<text x="837.5999999999999" y="362.8666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">由 .env.example 复制后填写</text>
+<text x="837.5999999999999" y="393.77333333333337" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.333333333333332" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="837.5999999999999" y="424.68000000000006" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">LLM_BASE_URL = 获批服务地址</text>
+<text x="837.5999999999999" y="455.5866666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">LLM_MODEL = 服务商模型名称</text>
+<text x="837.5999999999999" y="486.49333333333334" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">LLM_API_KEY = 真实密钥</text>
+<text x="837.5999999999999" y="517.4" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.333333333333332" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="837.5999999999999" y="548.3066666666666" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.333333333333332" font-weight="400" text-anchor="start" fill="#183D38">仅后端读取；重启后逐份选择获批文本。</text>
+<rect x="66.0" y="735.6" width="1470.0" height="76.8" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="90.0" y="776.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#A77822">当前已切至 V4-Flash，/api/agent-review 合成 SAP 调用成功，5/5 引文匹配；Pro 历史请求超时。</text>
+</svg>

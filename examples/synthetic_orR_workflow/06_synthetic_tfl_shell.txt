@@ -1,0 +1,15 @@
+合成空白 TFL 表壳说明
+研究编号：SYN-ORR-DEMO
+版本：SYNTHETIC-1.0
+无患者结果，不是正式研究表格。
+
+表 1 主要分析：IRC / Cheson 2007 / FAS
+建议展示 BOR 分类人数，CR+PR 应答人数，ORR 分母，应答比例和双侧 95% Clopper-Pearson 精确置信区间。
+
+表 2 敏感性分析汇总
+方案 1：IRC / Lugano 2014 / FAS。
+方案 2：IRC / Cheson 2007 / IRC 疗效可评价集。
+方案 3：IRC / Lugano 2014 / IRC 疗效可评价集。
+每个方案建议展示 CR、PR、SD、PD、NE、缺失、应答人数、分母、ORR 和双侧 95% 精确置信区间。
+
+仅供系统演示表结构。真实输出必须依据获批 SAP 和正式 TFL 核准。

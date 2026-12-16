@@ -1,0 +1,85 @@
+{
+  "invocation_id": "rule_extraction_20261208_001322_6a2852d7",
+  "timestamp": "2026-12-08T00:13:22.869375",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "sap_excerpt.txt",
+      "sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c",
+      "role": "screened_rules",
+      "characters": 228
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "sap_excerpt.txt",
+          "characters_sent": 228,
+          "text_sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c"
+        }
+      ],
+      "prompt_characters": 438
+    },
+    "full_prompt_sha256": "f89cfabfac30bd819685e4b7df253c8ac5d03bccdaa69a953cd9db4c36d9b164",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "b441d764e4d3a3b3e6af5b59d363a06bb673b0bfa02165d41b2e54a113f65fd4",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 2,
+      "source_quote_match_count": 2,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "全分析集定义与主要分析集",
+          "status": "待人工确认",
+          "evidence": "全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。主要疗效按随机分组进行分析，ADSL 中 FASFL='Y' 的受试者纳入基线描述。",
+          "source": "sap_excerpt.txt",
+          "question": "该FAS定义及FASFL赋值逻辑是否与经确认的SAP一致？主要疗效分析集是否仅基于FAS？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "基线变量汇总方法",
+          "status": "待人工确认",
+          "evidence": "基线年龄以连续变量汇总，采用均值、标准差、中位数、四分位数、最小值和最大值；性别按治疗组列示频数。",
+          "source": "sap_excerpt.txt",
+          "question": "基线其他连续/分类变量的汇总方法是否均已明确？汇总是否均按治疗组分层？缺失数据处理规则需确认。",
+          "evidence_verified": true
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 2, 'source_quote_match_count': 2, 'candidates': [{'id': 'model_candidate_1', 'name': '全分析集定义与主要分析集', 'status': '待人工确认', 'evidence': \"全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。主要疗效按随机分组进行分析，ADSL 中 FASFL='Y' 的受试者纳入基线描述。\", 'source': 'sap_excerpt.txt', 'question': '该FAS定义及FASFL赋值逻辑是否与经确认的SAP一致？主要疗效分析集是否仅基于FAS？', 'evidence_verified': True}, {'id': 'model_candidate_2', 'name': '基线变量汇总方法', 'status': '待人工确认', 'evidence..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 13947.678417,
+    "provider_request_id": "01a25148095b114a0088dce925c51d93",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

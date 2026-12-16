@@ -1,0 +1,228 @@
+<!doctype html><html lang='zh-CN'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>20261127统计审评实验报告</title><style>
+    body{margin:0;background:#f2f6f3;color:#183c35;font-family:'Microsoft YaHei','PingFang SC',sans-serif;line-height:1.75}
+    main{max-width:1020px;margin:30px auto;background:#fff;padding:48px 58px;box-shadow:0 8px 28px #183c3512}
+    h1,h2,h3{color:#247458;line-height:1.4}h1{font-size:30px}h2{font-size:21px;margin-top:34px;border-top:1px solid #d4e1da;padding-top:14px}h3{font-size:16px}
+    p,li{font-size:14px}table{width:100%;border-collapse:collapse;font-size:12px;margin:18px 0}th,td{border:1px solid #d4e1da;padding:8px;vertical-align:top}th{background:#247458;color:white;text-align:left}tr:nth-child(even){background:#f7faf8}
+    img{max-width:100%;height:auto;display:block;margin:20px auto}code,pre{background:#f1f5f3;overflow-wrap:anywhere}pre{padding:12px;white-space:pre-wrap}
+    @media print{body{background:white}main{margin:0;box-shadow:none;padding:0}}
+    </style></head><body><main><h1>20261127 统计审评实验方案与结果报告</h1>
+<h2>实验目标</h2>
+<p>用本目录提供的单项研究材料，验证能否把 SAP 规定、define.xml 数据关系和申请人 SAS 衍生程序串起来，形成可追溯的程序审阅依据，并确认哪些交付可由现有材料支撑、哪些还缺输入。</p>
+<p>本次是<strong>材料与源代码静态审阅实验</strong>。实验不读取受试者数据，不执行 SAS，因此不报告任何临床统计结果或数值一致率。</p>
+<p>本报告中的“20261127 静态材料实验”与“2026-12-08 Chrome 合成材料 AI 页面验收”是两个不同实验批次。后者只验证合成材料下的页面/API调用，不把模型结果并入本研究规则结论。</p>
+<h2>对应的项目需求</h2>
+<p>项目要从 SDTM 来源材料出发，核对申请人如何衍生 ADaM，以及这些定义和代码是否符合 SAP。项目需要形成四项结果：</p>
+<ol>
+<li>按确认口径编写并复核 SDTM→ADaM 衍生及分析 SAS 程序。</li>
+<li>展示 define.xml 明确记载的数据集/变量来源关系图，关系线能回到来源材料。</li>
+<li>以完整主要结果分析程序和明确敏感性分析规则为基础，编制敏感性分析程序。</li>
+<li>逐步解释申请人 SAS 程序，并把关键代码和 SAP 规则逐项对照，列出一致候选、差异线索和待核项。</li>
+</ol>
+<h2>实验流程</h2>
+<figure><img alt="统计审评实验流程图" src="统计审评实验流程图.png"><figcaption>图 1  20261127 统计审评实验流程与完成状态</figcaption></figure>
+<p><img src="%E7%BB%9F%E8%AE%A1%E5%AE%A1%E8%AF%84%E5%AE%9E%E9%AA%8C%E6%B5%81%E7%A8%8B%E5%9B%BE.png" alt="20261127 统计审评实验流程图" /></p>
+<p>当前目录可完成到 <strong>F 的静态候选审阅</strong>，并初步检查 G 的放行条件。缺少数据、宏及主结果程序，因此 H–K 的执行和数值验证不能在本轮完成。</p>
+<h2>实验设计</h2>
+<p>实验先清点输入和文件版本，再完整解析两份 define.xml，保留原文件哈希；按 XML 明示的来源文本连 SDTM→ADaM 及 ADaM 内部关系；从 SAP PDF 提取带页码的规则候选；逐份扫描 SAS 步骤、赋值条件和宏依赖；最后由规则/代码片段人工对照，列出有依据的复核事项。</p>
+<p>主要观察指标包括材料解析覆盖数、define.xml 关系数、未解析关系数及原因、SAP 规则候选数量、申请人 SAS 程序数量、宏依赖数量、静态风险提示数量。风险提示只是待核线索，不等于发现错误。</p>
+<h2>输入材料</h2>
+<ul>
+<li>SDTM define.xml 一份，ADaM define.xml 一份，两个 XSL 文件只用于 XML 浏览样式，不作为统计规则输入。</li>
+<li>SAP PDF 一份，40 个物理页；按项目方确认作为本轮完整 SAP 使用。页面页脚范围只作文件信息，不作为完整性阻断条件。</li>
+<li>ADaM 衍生 SAS 源码 17 份，扩展名为 TXT，共 7304 行。</li>
+<li>实际用于自动解析的材料共 20 份，合计 2,446,953 个提取字符。每份输入的 SHA-256 记录在 <code>材料清单.csv</code>。</li>
+</ul>
+<p>本目录没有 SDTM/ADaM 受试者记录、TFL 结果表、SAS Log 或 Listing。
+程序依赖宏和用户格式等也未全部提供。SAP 是否可用于本任务以审阅员对研究版本和关键原文的确认结果为准，页码统计不作为阻断条件。</p>
+<h2>实验结果</h2>
+<h2>敏感性分析前置检查结果</h2>
+<p>本地前置检查状态为 <code>blocked_missing_inputs</code>。系统明确返回 <code>can_generate_study_program=false</code>、<code>can_execute_or_validate_results=false</code>。下列检查只表示材料或字段是否找到，不表示已获专家批准。</p>
+<ul>
+<li><strong>SAP 关键条款候选定位</strong>：已找到候选材料。材料中识别到 Cheson 2007、Lugano 2014、敏感性分析及疗效可评价集相关候选文字。页码统计不参与准备状态判定，仍需审评员对照获批 SAP 确认原文、版本和适用口径。</li>
+<li><strong>相关 ADaM 数据集和字段定义</strong>：已找到候选材料。define.xml 中找到 ADSL、ADRS 及核心候选字段；字段编码和实际数据值仍需核对。</li>
+<li><strong>主要 ORR 分析程序材料</strong>：未满足。当前材料中没有单独登记的主要结果 ORR 分析程序；ADRS 衍生源码不能替代主分析程序。</li>
+<li><strong>对应 TFL / 表壳</strong>：未满足。当前材料中没有 TFL 或表壳，无法核对 ORR、BOR、置信区间及肿瘤缩小汇总要求。</li>
+<li><strong>三种组合的文字候选</strong>：已找到候选材料。识别到候选组合：Lugano 2014 / FAS、Cheson 2007 / IRC 疗效可评价集、Lugano 2014 / IRC 疗效可评价集；须按完整 SAP 人工确认。</li>
+<li><strong>获批数据环境中的执行与独立复核</strong>：未满足。需由中心在获批 SAS 环境使用受试者级 ADaM 数据运行；本 PoC 不接收患者数据，也不执行 SAS。</li>
+</ul>
+<p>SAP 文本中识别出的方案候选如下，需依据完整获批 SAP 人工确认：</p>
+<ul>
+<li>候选方案 1：IRC Lugano 2014 / FAS；输出 ORR、BOR、靶病灶最大及各访视肿瘤缩小汇总与清单。</li>
+<li>候选方案 2：IRC Cheson 2007 / IRC 疗效可评价集；输出 ORR、BOR。</li>
+<li>候选方案 3：IRC Lugano 2014 / IRC 疗效可评价集；输出 ORR、BOR。</li>
+</ul>
+<p>当前阻断原因见 <code>敏感性分析前置条件检查.json</code>。通用单表达式替换入口无法表达本研究三种人群与评估标准组合，不能代替研究专用变体生成器。</p>
+<ul>
+<li>SDTM define.xml 解析出 51 个数据集和 749 个变量；ADaM define.xml 解析出 17 个数据集和 1333 个变量。</li>
+<li>17 份 SAS 源码与 define.xml 中 17 个 ADaM 数据集名称对应。</li>
+<li>形成 926 条 define.xml 明示来源候选，其中 208 条直接连接 SDTM 到 ADaM，718 条连接 ADaM 内部变量。</li>
+<li>另有 407 个目标变量没有可直接显示的来源连线。其中 216 个标记为 Derived，101 个标记为 Assigned，88 个 predecessor 指向 SUPP 结构中的自定义字段，另有 2 个没有来源记录。这些项目需要结合源码和 SUPP QNAM/QVAL 规则复核，不能直接判为错误。</li>
+<li>从 SAP 文本形成 650 条待确认规则候选，覆盖分析集、基线、访视、给药日期、安全性、疗效、生存终点、实验室、ECG、生命体征等主题。候选不是自动批准的规则。</li>
+<li>扫描 17 份程序，形成 708 个静态程序步骤、113 条宏/外部依赖线索和 261 条待核提示。其中 160 条来自连续比较表达式，101 条来自关键变量条件赋值。静态解析不能展开缺失宏，也不能验证实际运行路径。</li>
+</ul>
+<h3>已对得上的规则候选</h3>
+<ul>
+<li><strong>全分析集 FAS</strong>：SAP 文件标注第 15 页写明至少接受一次研究药物且中心病理确认为 FL。ADaM define.xml 的 <code>MT.ADSL.FASFL</code> 方法也写明同样条件；ADSL 源码通过正剂量给药记录和 <code>SUPPDM.CPATH</code> 生成 FASFL。证据位置为 <code>sascode/adsl.txt</code> L90–L95、L858–L862，以及 ADaM define.xml 的 <code>MT.ADSL.FASFL</code>。</li>
+<li><strong>安全集和支持性安全集</strong>：SAP 文件标注第 15 页分别要求至少接受一次研究药物，以及再有至少一次基线后安全性评估。ADaM define.xml 的 <code>MT.ADSL.SAFFL/SAFSFL</code> 与 ADSL 源码 L863–L868 能找到对应逻辑候选。</li>
+<li><strong>缺失因果关系</strong>：SAP 文件标注第 30 页规定缺失研究药物因果关系的 TEAE 按相关处理，ADAE 源码 L164–L165 将缺失 <code>AEREL</code> 设为相关。</li>
+<li><strong>敏感性终点衍生</strong>：SAP 文件标注第 18 页规定主要终点为 IRC Cheson 2007 ORR，Lugano 2014 ORR 用作敏感性分析。ADRS 源码 L747、L786 定义了 <code>BESTOR14</code>、<code>ORR14</code> 衍生候选。</li>
+</ul>
+<p>这些是规则文本、define 方法和源码之间的静态一致候选。缺少宏展开、SAP 全文、真实数据与运行结果，不能把它们作为最终符合性结论。</p>
+<h2>智航工作台页面做什么</h2>
+<p>本次适配版从原始 <code>原始文档/智航工作台.html</code> 复制出 <code>统计审评PoC/web/zhihang-workbench.html</code>，在原页面的侧边栏、导航和卡片界面中新增“SDTM→ADaM实验”入口。原始文件保持原样，原页面里的项目资料、规则审阅、衍生关系、程序解释和中心验证等入口继续保留。新增页面把本次单研究实验组织为四阶段：材料与来源解析、SAP 规则与程序核验、独立复核程序候选、敏感性分析复核。</p>
+<p>页面上传材料后，会将本轮文件发送到同一台电脑上运行的 PoC Python 服务。服务解析 define.xml 元数据、SAP 文本和 SAS 源码，返回来源候选、规则候选、程序步骤、静态风险和宏依赖。页面能查看、搜索、分页和下载 CSV，也能将少量经人工确认的来源关系与规则关联，形成部分 SAS 候选。普通解析和静态审阅不调用外部模型；模型需在 Agent 面板单独打开并按任务勾选。平台不访问 CRF/EDC，不读取临床受试者行，也不执行 SAS。</p>
+<h2>怎样运行页面并进行实验</h2>
+<p>在终端进入 PoC 目录并启动本地服务。工作台统一使用 8766 端口：</p>
+<pre><code class="language-bash">cd &quot;/Users/annie/Desktop/北大/全重课题AI辅助编程/统计审评PoC&quot;
+source .venv/bin/activate
+python3 -m poc.server
+</code></pre>
+<p>启动后保持终端打开，在浏览器访问 <code>http://127.0.0.1:8766/</code>，并打开 <code>http://127.0.0.1:8766/api/health</code> 确认服务状态。直接双击 HTML 会绕过本地 API，不能运行实验。</p>
+<p>上传本目录中的 <code>sdtm define/define.xml</code>、<code>adam define/define.xml</code>、<code>sap/SAP_20261127.pdf</code> 和 <code>sascode/</code> 中全部 17 个 <code>.txt</code> 文件。将前两份 XML 分别标记为 SDTM 与 ADaM define.xml，将 PDF 标记为 SAP/规则材料，将 17 份 TXT 标记为申请人 ADaM 衍生 SAS 源码。勾选材料确认后点击“运行静态审阅实验”。</p>
+<p>在资料页核对文件名、角色和解析计数。进入“审评规则”查看规则原文和引用位置；进入“衍生关系”点击连线/节点查看 define.xml 明示关系及待核项。该图采用桑基式左右排布，但连线等宽，不表示患者数或数据量。进入“程序与解释”查看 17 份 SAS 的步骤、静态提示和宏依赖。敏感性分析依赖完整主结果程序及有据的分析集/评估标准变体。本目录缺少主结果分析程序、TFL 和患者级 ADaM 数据，不能生成并验证完整敏感性分析。</p>
+<h2>2026-12-08 Chrome 工作台合成材料 UAT</h2>
+<p>另用 <code>统计审评PoC/examples/synthetic/define_sdtm.xml</code>、<code>define_adam_from_sdtm.xml</code>、<code>sap_excerpt.txt</code> 和 <code>applicant_baseline.sas</code> 在 Chrome 工作台实际上传和解析。这不是上述 20 份 20261127 材料实验的替代或新增临床分析。页面解析显示 4 条 define.xml 明示来源、0 条待核、7 条规则候选、4 个 SAS 步骤和 1 条静态风险提示。</p>
+<p>在 <code>.env</code> 已配置的 DeepSeek-V4-Flash 下，2026-12-08 的合成材料页面 UAT 三种任务均收到 HTTP 200。真实研究材料的最新模型核查发生在 2026-12-10，使用 SAP 第 1、28、29 页摘录和 <code>adrs.txt</code> 相关源码片段进行规则—代码对照，HTTP 200，返回 5 条候选，但 0 条 SAS 引文能与所选源码片段精确匹配，因此全部被降为“证据未核实”，未作为判断结论。调用编号为 <code>rule_comparison_20261210_111734_fb7473a4</code>，服务商请求编号为 <code>01a25df4cf274e4f5e09e3beb025e623</code>。调用清单位于 <code>统计审评PoC/knowledge_db/manifests/</code>。模型候选仍需人工核对。</p>
+<h2>怎样判断本轮实验结果</h2>
+<p>本轮判断分为材料处理、静态证据和中心数值复核三层。材料处理检查 20 份输入的用途、哈希、两个 define.xml 是否解析、17 份源码是否进入步骤解析。当前分析代码从这批 SAP 提取 650 条规则候选；此前版本记录为 649 条，属于不同解析快照，正式汇报应引用同一份报告与摘要。静态证据还包括 926 条明确来源边、407 项待核项、708 个 SAS 步骤及 261 条风险提示。所有数量均为候选或扫描计数。</p>
+<p>不能用规则候选数量、来源连线数量或风险提示数量表示准确率。静态提示需专家抽查和逐项裁定。SAP 按项目方确认作为完整材料使用；数值复核仍需宏/自定义格式、获批分析数据、独立程序和 TFL，并在获批 SAS 环境运行后，才能判断结果是否符合规则。本轮没有这些条件，因此数值验证未完成。</p>
+<h2>系统页面完成情况</h2>
+<p>智航页面已沿用原工作台入口，并把原需求四阶段映射为“资料与来源、规则审阅、衍生关系、程序与解释、代码工作台、中心验证”等操作入口。Chrome 合成材料 UAT 已验证上传、材料声明、解析、三种模型任务选择和模型结果显示。17 份 SAS 源码原文件是 <code>.txt</code>，页面可按“申请人 SAS 源码”角色解析，不需要改扩展名。代码候选和敏感性入口虽可操作，但因当前材料和算法实现有限，会有 TODO 或阻断，不代表功能交付完整。</p>
+<p>本目录 20 份材料由 <code>运行实验.py</code> 通过当前 Python 分析模块完成静态实验，运行结果将更新到 <code>实验摘要.json</code> 和本报告。当前工作台服务使用 8766 端口。真实材料浏览器上传和模型调用、合成材料 UAT、离线静态分析是不同的实验记录，需分开陈述。PoC 不执行 SAS，也没有生产级身份权限和跨用户任务持久化工作流。</p>
+<h2>Agent 本地编排检查</h2>
+<p>2026-12-08 使用同一批 20 份材料，通过智航后端 <code>/api/agent-review</code> 运行“基线描述性复核”任务，HTTP 200。该次设置 <code>use_model=false</code>，未调用外部大模型。这是一次基线任务就绪检查，不是对全部 SAP 规则逐项审核。</p>
+<p>Agent 共整理 8 条任务规则候选，其中 6 条可定位到来源；检查 ADaM 的 1,333 个变量；扫描出 3 条本地 SAS 静态提示；提出 5 个字段映射建议。映射检查结果：分析集标志、治疗组和受试者编号均有多个同等字段候选，暂时不能唯一确定；年龄和性别候选分别为 ADSL.AGE、ADSL.SEX，仍待人工确认。</p>
+<p>工具按顺序执行：</p>
+<ul>
+<li><code>apply_task_method</code>：应用 baseline_review@0.1.0 检查清单；未确定的口径交由审阅员确认（completed）</li>
+<li><code>extract_rule_evidence</code>：6 条规则找到文件来源；2 条缺少直接证据（completed）</li>
+<li><code>optional_model_rule_review</code>：离线模式；未向外部服务发送资料（skipped）</li>
+<li><code>inspect_define_xml</code>：1333 个变量，17 个数据集（completed）</li>
+<li><code>scan_applicant_sas</code>：发现 3 条静态复核提示（completed）</li>
+<li><code>trace_candidate_dependencies</code>：67 个节点，930 条候选边（completed）</li>
+<li><code>suggest_variable_mapping</code>：为 5 个必需字段给出候选（completed）</li>
+<li><code>evaluate_readiness</code>：发现阻断项（completed）</li>
+</ul>
+<p>任务最终状态为“阻断”。基线模板所需的分析集标志、治疗组和受试者键出现多个同等字段候选，Agent 不能擅自选一个，所以没有允许生成 SAS。年龄和性别有候选，也仍需人工核实。阻断代表材料和规则不足以自动给出唯一映射，不代表系统确认了统计错误。详细结构化记录保存在 <code>Agent本地编排审阅摘要.json</code>。</p>
+<h3>优先核查事项</h3>
+<table>
+<thead>
+<tr>
+<th>优先级</th>
+<th>事项与源码证据</th>
+<th>SAP 依据</th>
+<th>初步判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高</td>
+<td><strong>剂量占位符</strong>（运行阻断 / 待补原值）&lt;br&gt;sascode/adexs.txt L144、L218；同文件修订说明 L26 也写有 yyy</td>
+<td>SAP PDF 标注第 16–54 页的部分研究药名称/剂量在文本提取中为空，需查看原页</td>
+<td>可执行代码中出现 yyy。需确认它是脱敏占位符并从已批准规格恢复实际剂量/频次，当前文件不能作为可复算版本。</td>
+</tr>
+<tr>
+<td>高</td>
+<td><strong>外部宏和程序依赖</strong>（无法完成运行复核）&lt;br&gt;17 个程序共扫描到 %include 34 次、%sdtm_merge_supp 28 次、%import_spec_adam 17 次、%ADaM_final 17 次、%ut_saslogcheck 17 次</td>
+<td>程序头注明 SAS Enterprise Guide 8.3 / Windows；宏定义、source2、ADaM spec 文件未随本目录提供</td>
+<td>源码中的宏展开和最终数据处理无法复现。需取得与本次版本匹配的宏、setup/source2、ADaM spec 及自定义数据源定义。</td>
+</tr>
+<tr>
+<td>高</td>
+<td><strong>基线同日判定</strong>（待统计专家裁定）&lt;br&gt;sascode/adlb.txt L339–L348、sascode/adeg.txt L243–L256</td>
+<td>SAP PDF 物理第 3 页（文件标注第 17 页）§4.1.4</td>
+<td>SAP 规定给药同日只有在方案安排于给药前且无证据表明给药后测量时才可作为基线。现有 LB 代码按日期 &lt;= 首次给药日筛选，EG 代码包含 Day 1，未在这些片段中看到对同日时间/方案顺序的核验。</td>
+</tr>
+<tr>
+<td>高</td>
+<td><strong>连续比较表达式</strong>（需逐项按 SAS 逻辑复核）&lt;br&gt;静态扫描在 17 份程序中标出 160 条连续比较表达式。例：adae.txt L168 <code>TRTSDT &lt;= ASTDT &lt;= MINDT</code>；adrs.txt 中多处用 <code>450 &lt;= AVAL &lt;= 480</code> 形式划分等级。</td>
+<td>SAP 文件标注第 17 页 §4.1.4、第 48 页 §5.2.10.1 及第 49–51 页实验室/ECG/生命体征分析标准。</td>
+<td>SAS 会按顺序计算比较表达式。如果代码意图是判断一个值是否落在区间内，需要确认语法是否实现了这个意图，常见写法是分别比较并用 AND 连接。160 条都是待核线索，需抽查具体 SAS 语句及其运行结果后判断实际影响。</td>
+</tr>
+<tr>
+<td>高</td>
+<td><strong>TEAE 时间窗和特殊事件</strong>（疑似口径差异，需确认）&lt;br&gt;sascode/adae.txt L164–L171；AESI 另在 L184–L191 标记，但未见写回 TRTEMFL</td>
+<td>SAP PDF 物理第 10 页（文件标注第 24 页）§4.4.1；物理第 16 页（文件标注第 30 页）§5.1.2.2；物理第 34 页（文件标注第 48 页）§5.2.10.1</td>
+<td>代码将缺失因果关系设为相关，常规窗口也按末次给药后 30 天或新抗肿瘤治疗较早者判断。SAP 还将窗口后的相关 SAE 和 AESI 纳入 TEAE，但 TRTEMFL 的窗口外条件只检查相关性和 SAE，后续 AESI 标记没有写回 TRTEMFL。若 %ADaM_final 或其他未提供步骤没有补这项逻辑，可能漏记窗口外 AESI。需统计专家确认。</td>
+</tr>
+<tr>
+<td>中</td>
+<td><strong>SUPP 变量来源</strong>（待确认来源映射）&lt;br&gt;ADaM define.xml 中有 88 个 predecessor 来源引用为 SUPP 域自定义字段；SDTM define.xml 描述这些字段为 QNAM/QVAL 结构，代码通过 %sdtm_merge_supp 合并</td>
+<td>SDTM/ADaM define.xml 来源说明与申请人程序中的 SUPP 合并步骤</td>
+<td>这 88 个字段不能按 SUPPDM.RSUBJID 这类名称直接在 define.xml 变量表中匹配。需展开 QNAM/QVAL 与宏规则，确认目标字段对应的 SUPP 记录。</td>
+</tr>
+<tr>
+<td>中</td>
+<td><strong>SAP 文本定位</strong>（页码仅作描述，不作阻断）&lt;br&gt;PDF 共 40 个物理页，页面标注从 Confidential Page 15 of 59 到 Page 54 of 59</td>
+<td>SAP_20261127.pdf</td>
+<td>按项目方说明，本轮 SAP 作为完整文件使用；页脚页码范围只作文件信息，不作为前置条件阻断。审阅员仍需在原文中确认主要分析和敏感性分析相关条款，检查文本提取是否保留表格及研究药剂量等关键信息。</td>
+</tr>
+<tr>
+<td>高</td>
+<td><strong>数值复算条件</strong>（本轮不能执行）&lt;br&gt;目录中没有 .sas7bdat、.xpt、CSV 分析数据、SAS Log、LST 或 TFL 表格，当前环境 PATH 中没有 SAS</td>
+<td>本轮实验范围</td>
+<td>可完成元数据和源代码静态审阅，不能运行申请人或独立 SAS、计算样本数/百分比/中位数，也不能比较最终结果表。</td>
+</tr>
+<tr>
+<td>中</td>
+<td><strong>敏感性分析程序输入</strong>（未完成阶段门槛）&lt;br&gt;本目录包含 ADaM 衍生程序 sascode/adrs.txt 与 sascode/adtte.txt，没有主要结果 TFL 分析程序</td>
+<td>SAP PDF 物理第 1、28、29 页（文件标注第 15、42、43 页），第 5.2.8.1–5.2.8.2 节</td>
+<td>主要分析为 IRC 按 Cheson 2007 标准在 FAS 中评估 ORR。SAP 另列 IRC/Lugano 2014/FAS、IRC/Cheson 2007/IRC 疗效可评价集、IRC/Lugano 2014/IRC 疗效可评价集三种组合。ADRS 源码含 BESTOR14/ORR14 等终点衍生逻辑，但没有完整主要 ORR 分析/TFL 程序，故不能生成并验证这三种完整敏感性分析程序。</td>
+</tr>
+</tbody>
+</table>
+<h2>四项需求当前完成情况</h2>
+<table>
+<thead>
+<tr>
+<th>交付</th>
+<th>本轮结果</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>独立衍生和分析程序</td>
+<td>已建立可追溯的规则/变量候选，但真实字段、连接键、SUPP 宏和关键统计口径还需专家确认；未生成可执行并验证的全套独立程序。</td>
+<td>部分完成，待输入和人工确认</td>
+</tr>
+<tr>
+<td>数据关系动态图</td>
+<td>已输出 define.xml 明示关系候选和未解析项，可加载到关系图界面。</td>
+<td>静态候选已形成，407 项待核</td>
+</tr>
+<tr>
+<td>敏感性分析程序</td>
+<td>SAP 给出了 Lugano 2014 ORR 敏感性分析规定，<code>sascode/adrs.txt</code> 包含相应衍生代码；没有主要结果分析/TFL 程序作为修改基础。</td>
+<td>不能生成完整的敏感性分析程序</td>
+</tr>
+<tr>
+<td>申请人程序解读与 SAP 比对</td>
+<td>已形成 SAP 引文候选、SAS 步骤和本报告中的优先核查事项。当前规则抽取仍是文本候选，最终结论需专家逐条确认。</td>
+<td>静态审阅已做，差异尚未关闭</td>
+</tr>
+</tbody>
+</table>
+<h2>目前还不能得出的结论</h2>
+<p>本轮不能说“程序运行正确”“统计结果一致”“TFL 符合 SAP”或“已完成敏感性分析”。原因是没有受试者数据、主要结果分析程序和表格壳/TFL，宏及自定义输入文件也不完整，当前环境没有 SAS 执行程序。要完成数字复核，需要在医院批准的 SAS 环境运行申请人程序和独立程序，并按受试者/分析集/治疗组/终点等适当主键比较结果。</p>
+<h2>文件与复现</h2>
+<ul>
+<li><code>运行实验.py</code>：实验脚本。</li>
+<li><code>实验结果/材料清单.csv</code>：输入相对路径、角色、大小和 SHA-256。</li>
+<li><code>实验结果/SAP规则候选.csv</code>：可回查页码的文本候选，仍需专家确认。</li>
+<li><code>实验结果/来源关系候选.csv</code>：926 条明确关系和 407 条待核关系。</li>
+<li><code>实验结果/SAS静态提示.csv</code>：赋值线索及外部宏依赖。</li>
+<li><code>实验结果/实验摘要.json</code>：机器可读汇总。</li>
+<li><code>实验结果/敏感性分析前置条件检查.json</code>：SAP、ADaM 字段、主要分析程序、表壳及中心执行条件的机器可读检查结果。</li>
+<li><code>实验结果/统计审评实验流程图.png</code>：可嵌入 Word 和汇报材料的流程图。</li>
+<li><code>实验结果/统计审评实验流程图_可编辑.pptx</code>：可编辑 PowerPoint 流程图。</li>
+<li><code>实验结果/统计审评实验流程图.svg</code>：矢量源图。</li>
+<li><code>实验结果/20261127统计审评实验报告.docx</code>：正式排版的实验报告。</li>
+<li><code>实验结果/报告生成.py</code>：从 Markdown 生成 Word 的脚本。</li>
+</ul>
+<p>在安装 <code>统计审评PoC/requirements.txt</code> 的 Python 环境中运行：</p>
+<pre><code class="language-bash">../统计审评PoC/.venv/bin/python 运行实验.py
+../统计审评PoC/.venv/bin/python 绘制实验流程图.py
+../统计审评PoC/.venv/bin/python 实验结果/报告生成.py
+</code></pre>
+</main></body></html>

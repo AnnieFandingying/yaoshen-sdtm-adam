@@ -1,0 +1,128 @@
+{
+  "invocation_id": "rule_comparison_20261210_111734_fb7473a4",
+  "timestamp": "2026-12-10T11:17:34.229516",
+  "task_type": "rule_comparison",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127_sensitivity_excerpt.txt",
+      "sha256": "3b0f870bba5be6a45e79b40acb694c7a502265ac1424e2a180c3fdefee7c12ed",
+      "role": "screened_rules",
+      "characters": 7055
+    },
+    {
+      "filename": "adrs.txt",
+      "sha256": "6ca1ecb5ea2560ac28815de3e36eeae6f3c178c5f772808fc0a824b6ecd612d1",
+      "role": "applicant_sas",
+      "characters": 3984
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_code_comparison-v1",
+    "variables": {
+      "selected_file_count": 2,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127_sensitivity_excerpt.txt",
+          "characters_sent": 7055,
+          "text_sha256": "3b0f870bba5be6a45e79b40acb694c7a502265ac1424e2a180c3fdefee7c12ed"
+        },
+        {
+          "filename": "adrs.txt",
+          "characters_sent": 3984,
+          "text_sha256": "6ca1ecb5ea2560ac28815de3e36eeae6f3c178c5f772808fc0a824b6ecd612d1"
+        }
+      ],
+      "prompt_characters": 12067
+    },
+    "full_prompt_sha256": "f6bfba871a730990263c5ac5d0e3d7fdb20061c3b9a9c360e86ab9633996bb0b",
+    "full_prompt_preview": "[已脱敏] rule_code_comparison 请求，包含 2 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "57e9737a70c01130f991b03a31eac1c350d95545f87aaf01e016edef8b3604d0",
+    "result": {
+      "task": "rule_code_comparison",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 5,
+      "source_quote_match_count": 0,
+      "candidates": [
+        {
+          "rule_source": "SAP_20261127_sensitivity_excerpt.txt",
+          "rule_quote": "• ORR evaluated by IRC (Lugano 2014 criteria) on FAS . ORR, BOR, maximum percent tumor reduction from baseline in target lesions, percent tumor reduction from baseline in target lesions will be summarized and listed using the same methods as described in Section 5.2.8.1;",
+          "sas_source": "adrs.txt",
+          "sas_quote": "代码引文未能在所选源码中精确匹配",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码中定义了ORR14并基于mybor3计算，但未明确分析集是否为FAS，且未区分IRC与investigator，是否与SAP中IRC评估的FAS分析集一致？",
+          "evidence_verified": false,
+          "status": "证据未核实"
+        },
+        {
+          "rule_source": "SAP_20261127_sensitivity_excerpt.txt",
+          "rule_quote": "• ORR evaluated by IRC (Cheson 2007 criteria) on IRC efficacy evaluable set . ORR and BOR will be summarized using the same methods as described in Section 5.2.8.1;",
+          "sas_source": "adrs.txt",
+          "sas_quote": "代码引文未能在所选源码中精确匹配",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码中定义了ORR07，但未提供IRC efficacy evaluable set的筛选逻辑，且未明确评估者是否为IRC，无法确认与SAP分析集完全对应。",
+          "evidence_verified": false,
+          "status": "证据未核实"
+        },
+        {
+          "rule_source": "SAP_20261127_sensitivity_excerpt.txt",
+          "rule_quote": "BOR will be summarized (number and percentage of subjects) by category (CR, PR, SD, PD, NE or missing).",
+          "sas_source": "adrs.txt",
+          "sas_quote": "代码引文未能在所选源码中精确匹配",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码中BESTOR07的生成逻辑包含了NE分类，但并未完整展示CR/PR/SD/PD的所有分类赋值，是否涵盖了SAP要求的全部BOR类别？",
+          "evidence_verified": false,
+          "status": "证据未核实"
+        },
+        {
+          "rule_source": "SAP_20261127_sensitivity_excerpt.txt",
+          "rule_quote": "Sensitivity analyses will be performed on the efficacy evaluable set for ORR, CR rate, and CBR.",
+          "sas_source": "adrs.txt",
+          "sas_quote": "代码引文未能在所选源码中精确匹配",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码中定义了CR14，但未确认是否在efficacy evaluable set分析集中，且CBR计算未显示，无法验证SAP中敏感性分析的所有指标。",
+          "evidence_verified": false,
+          "status": "证据未核实"
+        },
+        {
+          "rule_source": "SAP_20261127_sensitivity_excerpt.txt",
+          "rule_quote": "The maximum percent tumor reduction from baseline in target lesions and percent tumor reduction from baseline in target lesions at each visit will be summarized (n, mean, standard deviation, median, quartiles, minimum, maximum).",
+          "sas_source": "adrs.txt",
+          "sas_quote": "代码引文未能在所选源码中精确匹配",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码中未见任何关于肿瘤缩减百分比的计算或汇总逻辑，无法与SAP中该统计要求建立对应关系。",
+          "evidence_verified": false,
+          "status": "证据未核实"
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_code_comparison', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 5, 'source_quote_match_count': 0, 'candidates': [{'rule_source': 'SAP_20261127_sensitivity_excerpt.txt', 'rule_quote': '• ORR evaluated by IRC (Lugano 2014 criteria) on FAS . ORR, BOR, maximum percent tumor reduction from baseline in target lesions, percent tumor reduction from baseline in target lesions will be summarized and listed using the same methods as described in Section 5.2.8.1;', 'sa..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 63407.748707999985,
+    "provider_request_id": "01a25df4cf274e4f5e09e3beb025e623",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

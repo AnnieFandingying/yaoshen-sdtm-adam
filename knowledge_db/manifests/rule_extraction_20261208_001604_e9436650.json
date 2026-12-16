@@ -1,0 +1,112 @@
+{
+  "invocation_id": "rule_extraction_20261208_001604_e9436650",
+  "timestamp": "2026-12-08T00:16:04.818357",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "sap_excerpt.txt",
+      "sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c",
+      "role": "screened_rules",
+      "characters": 228
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "sap_excerpt.txt",
+          "characters_sent": 228,
+          "text_sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c"
+        }
+      ],
+      "prompt_characters": 438
+    },
+    "full_prompt_sha256": "f89cfabfac30bd819685e4b7df253c8ac5d03bccdaa69a953cd9db4c36d9b164",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "60b987b9eee0cfeb0a7ada50d87369e76b9eb7da154303c8debb461876797009",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 5,
+      "source_quote_match_count": 5,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "FAS定义",
+          "status": "待人工确认",
+          "evidence": "全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。",
+          "source": "sap_excerpt.txt",
+          "question": "该定义是否与最终确认的SAP一致？是否需明确随机后未接受治疗但脱落病例的处理？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "主要疗效分析集",
+          "status": "待人工确认",
+          "evidence": "主要疗效按随机分组进行分析",
+          "source": "sap_excerpt.txt",
+          "question": "是否所有主要疗效分析均基于FAS？是否需说明是否包含FASFL='Y'以外的受试者？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_3",
+          "name": "基线描述纳入标准",
+          "status": "待人工确认",
+          "evidence": "ADSL 中 FASFL='Y' 的受试者纳入基线描述。",
+          "source": "sap_excerpt.txt",
+          "question": "基线描述是否仅基于FAS？ADSL中FASFL的定义和赋值逻辑是否明确？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_4",
+          "name": "基线年龄汇总统计量",
+          "status": "待人工确认",
+          "evidence": "基线年龄以连续变量汇总，采用均值、标准差、中位数、四分位数、最小值和最大值",
+          "source": "sap_excerpt.txt",
+          "question": "是否需补充缺失值处理方法和精确的分位数定义（如Q1/Q3）？是否按治疗组分别汇总？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_5",
+          "name": "性别频数列示",
+          "status": "待人工确认",
+          "evidence": "性别按治疗组列示频数。",
+          "source": "sap_excerpt.txt",
+          "question": "是否还包括百分比？是否需明确频数表格的展示格式（如n(%)）？",
+          "evidence_verified": true
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 5, 'source_quote_match_count': 5, 'candidates': [{'id': 'model_candidate_1', 'name': 'FAS定义', 'status': '待人工确认', 'evidence': '全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。', 'source': 'sap_excerpt.txt', 'question': '该定义是否与最终确认的SAP一致？是否需明确随机后未接受治疗但脱落病例的处理？', 'evidence_verified': True}, {'id': 'model_candidate_2', 'name': '主要疗效分析集', 'status': '待人工确认', 'evidence': '主要疗效按随机分组进行分析', 'source': 'sap_excerpt.txt', 'questi..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 11426.057125000003,
+    "provider_request_id": "01a2514a81dc7d2e4fbc8ab6aef16698",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

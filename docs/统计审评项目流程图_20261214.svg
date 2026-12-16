@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1180" viewBox="0 0 1920 1180" role="img" aria-label="统计审评 AI PoC 项目完整流程图">
+<title>统计审评 AI PoC 项目完整流程图</title>
+<defs>
+  <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11 Z" fill="#176451"/></marker>
+  <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11 Z" fill="#3A657C"/></marker>
+</defs>
+<rect width="1920" height="1180" fill="#FFFFFF"/>
+<g font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif">
+<text x="72" y="90" font-size="42" font-weight="700" fill="#233C36">统计审评 AI PoC 项目完整流程</text>
+<text x="74" y="130" font-size="24" font-weight="400" fill="#657A72">真实研究审阅与合成敏感性分析演示分开运行，所有统计口径由人员确认</text>
+<line x1="72" y1="152" x2="1848" y2="152" stroke="#CADBD3" stroke-width="3"/>
+<text x="74" y="210" font-size="25" font-weight="600" fill="#176451">A 真实研究材料审阅路径</text>
+<rect x="70" y="225" width="250" height="165" rx="18" fill="#EFF6F2" stroke="#176451" stroke-width="3"/>
+<text x="90" y="267" font-size="26" font-weight="600" fill="#176451">1 材料登记</text>
+<text x="90" y="307" font-size="20" font-weight="400" fill="#233C36">define.xml / SAP</text>
+<text x="90" y="337" font-size="20" font-weight="400" fill="#233C36">申请人 SAS / TFL</text>
+<path d="M325 308 H372" fill="none" stroke="#176451" stroke-width="4" marker-end="url(#arrow-green)"/>
+<rect x="380" y="225" width="250" height="165" rx="18" fill="#EFF6F2" stroke="#176451" stroke-width="3"/>
+<text x="400" y="267" font-size="26" font-weight="600" fill="#176451">2 本机解析</text>
+<text x="400" y="307" font-size="20" font-weight="400" fill="#233C36">数据集变量</text>
+<text x="400" y="337" font-size="20" font-weight="400" fill="#233C36">规则与 SAS 步骤</text>
+<path d="M635 308 H682" fill="none" stroke="#176451" stroke-width="4" marker-end="url(#arrow-green)"/>
+<rect x="690" y="225" width="250" height="165" rx="18" fill="#EFF6F2" stroke="#176451" stroke-width="3"/>
+<text x="710" y="267" font-size="26" font-weight="600" fill="#176451">3 证据与风险</text>
+<text x="710" y="307" font-size="20" font-weight="400" fill="#233C36">来源图 / 待核项</text>
+<text x="710" y="337" font-size="20" font-weight="400" fill="#233C36">程序风险线索</text>
+<path d="M945 308 H992" fill="none" stroke="#176451" stroke-width="4" marker-end="url(#arrow-green)"/>
+<rect x="1000" y="225" width="250" height="165" rx="18" fill="#FFF5E2" stroke="#A66D1D" stroke-width="3"/>
+<text x="1020" y="267" font-size="26" font-weight="600" fill="#A66D1D">4 人工确认</text>
+<text x="1020" y="307" font-size="20" font-weight="400" fill="#233C36">规则 / 字段映射</text>
+<text x="1020" y="337" font-size="20" font-weight="400" fill="#233C36">口径与范围</text>
+<path d="M1255 308 H1302" fill="none" stroke="#176451" stroke-width="4" marker-end="url(#arrow-green)"/>
+<rect x="1310" y="225" width="250" height="165" rx="18" fill="#EFF6F2" stroke="#176451" stroke-width="3"/>
+<text x="1330" y="267" font-size="26" font-weight="600" fill="#176451">5 生成候选</text>
+<text x="1330" y="307" font-size="20" font-weight="400" fill="#233C36">有限 SAS 复核</text>
+<text x="1330" y="337" font-size="20" font-weight="400" fill="#233C36">代码版本与哈希</text>
+<path d="M1565 308 H1612" fill="none" stroke="#176451" stroke-width="4" marker-end="url(#arrow-green)"/>
+<rect x="1620" y="225" width="250" height="165" rx="18" fill="#FFF5E2" stroke="#A66D1D" stroke-width="3"/>
+<text x="1640" y="267" font-size="26" font-weight="600" fill="#A66D1D">6 中心验证</text>
+<text x="1640" y="307" font-size="20" font-weight="400" fill="#233C36">获批 SAS 执行</text>
+<text x="1640" y="337" font-size="20" font-weight="400" fill="#233C36">Log / 结果比对</text>
+<rect x="515" y="420" width="840" height="115" rx="18" fill="#EDF4F8" stroke="#3A657C" stroke-width="3"/>
+<text x="535" y="462" font-size="26" font-weight="600" fill="#3A657C">可选 Agent / 大模型辅助</text>
+<text x="535" y="502" font-size="20" font-weight="400" fill="#233C36">本地工具整理证据；经授权后模型只接收选定的 SAP/SAS 片段，输出仍需人工核验</text>
+<path d="M815 420 V397" fill="none" stroke="#3A657C" stroke-width="4" marker-end="url(#arrow-blue)" stroke-dasharray="10 8"/>
+<path d="M1045 420 V397" fill="none" stroke="#3A657C" stroke-width="4" marker-end="url(#arrow-blue)" stroke-dasharray="10 8"/>
+<text x="74" y="580" font-size="18" font-weight="400" fill="#A66D1D">真实研究中心执行与最终结果核对需医院批准环境；当前本机 PoC 不接收患者数据、不执行 SAS。</text>
+<line x1="72" y1="615" x2="1848" y2="615" stroke="#CADBD3" stroke-width="2"/>
+<text x="74" y="675" font-size="25" font-weight="600" fill="#3A657C">B 独立的合成 ORR 敏感性分析演示路径</text>
+<rect x="105" y="695" width="350" height="160" rx="18" fill="#EDF4F8" stroke="#3A657C" stroke-width="3"/>
+<text x="125" y="737" font-size="26" font-weight="600" fill="#3A657C">1 上传演示包</text>
+<text x="125" y="777" font-size="20" font-weight="400" fill="#233C36">配套 01–06 材料</text>
+<text x="125" y="807" font-size="20" font-weight="400" fill="#233C36">加固定 07 虚构 CSV</text>
+<path d="M460 775 H552" fill="none" stroke="#3A657C" stroke-width="4" marker-end="url(#arrow-blue)"/>
+<rect x="560" y="695" width="350" height="160" rx="18" fill="#EDF4F8" stroke="#3A657C" stroke-width="3"/>
+<text x="580" y="737" font-size="26" font-weight="600" fill="#3A657C">2 确认规则与映射</text>
+<text x="580" y="777" font-size="20" font-weight="400" fill="#233C36">binary / ADSL</text>
+<text x="580" y="807" font-size="20" font-weight="400" fill="#233C36">FASFL、TRTA、RESP</text>
+<path d="M915 775 H1007" fill="none" stroke="#3A657C" stroke-width="4" marker-end="url(#arrow-blue)"/>
+<rect x="1015" y="695" width="350" height="160" rx="18" fill="#EDF4F8" stroke="#3A657C" stroke-width="3"/>
+<text x="1035" y="737" font-size="26" font-weight="600" fill="#3A657C">3 本机 Python 计算</text>
+<text x="1035" y="777" font-size="20" font-weight="400" fill="#233C36">主要 ORR +</text>
+<text x="1035" y="807" font-size="20" font-weight="400" fill="#233C36">三种方案对照</text>
+<path d="M1370 775 H1462" fill="none" stroke="#3A657C" stroke-width="4" marker-end="url(#arrow-blue)"/>
+<rect x="1470" y="695" width="350" height="160" rx="18" fill="#EDF4F8" stroke="#3A657C" stroke-width="3"/>
+<text x="1490" y="737" font-size="26" font-weight="600" fill="#3A657C">4 查看结果与代码</text>
+<text x="1490" y="777" font-size="20" font-weight="400" fill="#233C36">ORR 表格 / CI</text>
+<text x="1490" y="807" font-size="20" font-weight="400" fill="#233C36">三份 SAS 候选</text>
+<rect x="205" y="910" width="1510" height="175" rx="18" fill="#FFF5E2" stroke="#A66D1D" stroke-width="3"/>
+<text x="235" y="955" font-size="26" font-weight="600" fill="#A66D1D">演示边界</text>
+<text x="235" y="1005" font-size="20" font-weight="400" fill="#233C36">仅虚构数据；必须在独立临时工作区使用，不能混入真实研究材料。</text>
+<text x="235" y="1045" font-size="20" font-weight="400" fill="#233C36">中心验证结果由本机 Python 计算；三份 SAS 只是候选，未在 SAS 编译、执行或独立验证。</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="09  贯穿案例：TEAE 的 8% 为什么会被算成 100%">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">09  贯穿案例：TEAE 的 8% 为什么会被算成 100%</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">合成示例：安全集 100 人，8 人发生 12 件 TEAE；并非真实研究数据。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  案例解释  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">10</text>
+<rect x="72.0" y="206.4" width="474.0" height="162.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="309.0" y="280.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="56.666666666666664" font-weight="700" text-anchor="middle" fill="#176451">100</text>
+<text x="309.0" y="335.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="middle" fill="#61766F">安全集分母 N</text>
+<rect x="564.0" y="206.4" width="474.0" height="162.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="801.0000000000001" y="280.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="56.666666666666664" font-weight="700" text-anchor="middle" fill="#176451">8</text>
+<text x="801.0000000000001" y="335.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="middle" fill="#61766F">至少一次事件人数 n</text>
+<rect x="1056.0" y="206.4" width="474.0" height="162.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1293.0" y="280.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="56.666666666666664" font-weight="700" text-anchor="middle" fill="#176451">12</text>
+<text x="1293.0" y="335.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="middle" fill="#61766F">事件次数 e</text>
+<rect x="72.0" y="414.0" width="708.0" height="198.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="93.60000000000001" y="458.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">正确口径：8 / 100 = 8%</text>
+<text x="93.60000000000001" y="525.1999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">从已确认的人群来源计算分母；事件来源算人数和次</text>
+<text x="93.60000000000001" y="557.7333333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">数。</text>
+<rect x="822.0" y="414.0" width="708.0" height="198.0" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="843.5999999999999" y="458.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">错误候选：8 / 8 = 100%</text>
+<text x="843.5999999999999" y="525.1999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">若只从已有 TEAE 的人群取分母，会排除无事件的安</text>
+<text x="843.5999999999999" y="557.7333333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">全集成员。</text>
+<text x="90.0" y="687.9" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">Agent 定位规则和可疑代码 → 人确认映射 → SAS 独立复算 → 差异 92 个百分点 → 专家确认根因</text>
+<text x="90.0" y="793.3" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="23.333333333333332" font-weight="400" text-anchor="start" fill="#61766F">可复用的是“独立核查分母”的方法；100 人、8 人和研究窗口保留在本研究档案。</text>
+</svg>

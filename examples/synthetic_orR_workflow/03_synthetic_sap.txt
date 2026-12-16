@@ -1,0 +1,29 @@
+合成演示统计分析计划摘录
+研究编号：SYN-ORR-DEMO
+版本：SYNTHETIC-1.0
+
+本文件为虚构的教学材料，只用于演示统计审评工作台操作，不是原研究 SAP 或任何真实研究的编程依据。
+
+分析集
+主要疗效分析基于全分析集 FAS。FAS 中所有受试者均进入 ORR 分母。IRC 疗效可评价集（IRC efficacy evaluable set）的具体纳入条件在本演示中由合成标志 IRCEVFL=Y 表示，真实研究必须依据获批方案定义。
+
+主要疗效与应答
+主要终点 IRC ORR 按 Cheson 2007 标准评估。合成 ADSL 中 RESP=1 表示 CR 或 PR，应答率按应答人数除以 FAS 分母计算，并使用双侧 95% Clopper-Pearson 精确置信区间。
+最佳总体疗效 BOR 为 CR、PR、SD、PD、NE 或缺失。CR 或 PR 计作应答。
+
+缺失日期与缺失值
+FAS 中 BOR 为 NE 或缺失的记录保留在分母中；合成 ADSL 的 RESP=0 表示非应答，包括 NE 或缺失。不得删除这些受试者。IRC 疗效可评价集按 IRCEVFL=Y 选择。实际研究应由专家对照完整方案确认缺失与不可评价处理。
+
+敏感性分析
+Sensitivity analysis 1：IRC 按 Lugano 2014 标准评估，使用 FAS，输出 ORR 和 BOR。
+Sensitivity analysis 2：IRC 按 Cheson 2007 标准评估，使用 IRC efficacy evaluable set，输出 ORR 和 BOR。
+Sensitivity analysis 3：IRC 按 Lugano 2014 标准评估，使用 IRC efficacy evaluable set，输出 ORR 和 BOR。
+
+敏感性分析目的
+分别改变评估标准、分析人群或两者，比较各方案下的应答人数、分母、ORR 和置信区间。结果差异仅作描述，不依据本合成示例自动判定通过或失败。
+
+输出要求
+按分析方案列出 CR、PR、SD、PD、NE、缺失人数，应答人数、分析分母、ORR 和双侧 95% Clopper-Pearson 区间。
+
+专家确认事项
+每次正式研究必须核对获批 SAP 版本、评估标准编码、人群定义、变量含义、分母、缺失/NE 处理、置信区间和表格格式。系统识别的文字是候选，不代表已批准。

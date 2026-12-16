@@ -1,0 +1,14 @@
+{
+  "version": "V3.2",
+  "slides": 21,
+  "editable": true,
+  "figure_slides": {
+    "4": "统计审评PoC流程总览",
+    "5": "业务Agent工具链",
+    "11": "业务任务状态恢复",
+    "13": "模块方法持续改进"
+  },
+  "layout_warnings": [],
+  "textboxes": 343,
+  "native_connectors": 62
+}

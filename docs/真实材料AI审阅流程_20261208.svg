@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="590" viewBox="0 0 1320 590" role="img" aria-labelledby="title desc">
+  <title id="title">统计审评真实材料处理与 AI 辅助流程</title>
+  <desc id="desc">真实材料先由本机系统解析，AI 仅在用户选择并授权后处理指定的 SAP 或 SAS 片段。模型结果经过引文核对和专家确认后，才进入有限范围的 SAS 候选生成和中心复算。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52796b"/>
+    </marker>
+    <marker id="arrow-muted" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b9891"/>
+    </marker>
+    <style>
+      .title{font:600 26px 'PingFang SC','Microsoft YaHei',sans-serif;fill:#183c35}
+      .subtitle{font:15px 'PingFang SC','Microsoft YaHei',sans-serif;fill:#61736e}
+      .box{fill:#fff;stroke:#b8cfc2;stroke-width:2;rx:12}
+      .box-ai{fill:#fff9ee;stroke:#d6b779;stroke-width:2;rx:12}
+      .box-out{fill:#eef5f0;stroke:#90b6a1;stroke-width:2;rx:12}
+      .number{font:600 13px 'SFMono-Regular',Consolas,monospace;fill:#34745e}
+      .head{font:600 17px 'PingFang SC','Microsoft YaHei',sans-serif;fill:#183c35}
+      .body{font:14px 'PingFang SC','Microsoft YaHei',sans-serif;fill:#52645d}
+      .line{fill:none;stroke:#52796b;stroke-width:2.5;marker-end:url(#arrow)}
+      .line-muted{fill:none;stroke:#8b9891;stroke-width:2;stroke-dasharray:6 5;marker-end:url(#arrow-muted)}
+      .label{font:13px 'PingFang SC','Microsoft YaHei',sans-serif;fill:#6e7d76}
+      .note{font:13px 'PingFang SC','Microsoft YaHei',sans-serif;fill:#56675f}
+    </style>
+  </defs>
+  <rect width="1320" height="590" fill="#f5f8f6"/>
+  <text x="42" y="48" class="title">统计审评真实材料处理与 AI 辅助流程</text>
+  <text x="42" y="76" class="subtitle">页面只显示本轮上传与解析结果；模型辅助需要单独启用、选材和授权。</text>
+
+  <rect x="38" y="122" width="188" height="148" class="box"/>
+  <text x="56" y="151" class="number">01 · 输入</text>
+  <text x="56" y="181" class="head">上传本研究材料</text>
+  <text x="56" y="209" class="body">define.xml、SAP、SAS</text>
+  <text x="56" y="234" class="body">确认材料边界与用途</text>
+
+  <rect x="258" y="122" width="188" height="148" class="box"/>
+  <text x="276" y="151" class="number">02 · 本机处理</text>
+  <text x="276" y="181" class="head">解析与检查</text>
+  <text x="276" y="209" class="body">读取变量、原文、步骤</text>
+  <text x="276" y="234" class="body">不自动调用外部模型</text>
+
+  <rect x="478" y="122" width="188" height="148" class="box"/>
+  <text x="496" y="151" class="number">03 · 形成候选</text>
+  <text x="496" y="181" class="head">关系与风险线索</text>
+  <text x="496" y="209" class="body">来源图、待核项、规则</text>
+  <text x="496" y="234" class="body">程序步骤和风险提示</text>
+
+  <rect x="698" y="122" width="188" height="148" class="box-ai"/>
+  <text x="716" y="151" class="number">04 · 可选 AI</text>
+  <text x="716" y="181" class="head">指定任务与材料</text>
+  <text x="716" y="209" class="body">仅选 SAP 文字或 SAS 源码</text>
+  <text x="716" y="234" class="body">后端真实请求模型服务</text>
+
+  <rect x="918" y="122" width="188" height="148" class="box"/>
+  <text x="936" y="151" class="number">05 · 复核</text>
+  <text x="936" y="181" class="head">证据与人工确认</text>
+  <text x="936" y="209" class="body">核对引文是否回到原文</text>
+  <text x="936" y="234" class="body">专家决定规则是否适用</text>
+
+  <rect x="1138" y="122" width="144" height="148" class="box-out"/>
+  <text x="1154" y="151" class="number">06 · 后续</text>
+  <text x="1154" y="181" class="head">SAS 复核</text>
+  <text x="1154" y="209" class="body">生成有限候选</text>
+  <text x="1154" y="234" class="body">中心执行与比对</text>
+
+  <path d="M226 196 H252" class="line"/>
+  <path d="M446 196 H472" class="line"/>
+  <path d="M666 196 H692" class="line"/>
+  <path d="M886 196 H912" class="line"/>
+  <path d="M1106 196 H1132" class="line"/>
+
+  <path d="M572 270 V330 H1012 V276" class="line-muted"/>
+  <rect x="672" y="309" width="240" height="35" rx="17" fill="#f5f8f6"/>
+  <text x="692" y="332" class="label">关闭 AI 时，候选直接交人工审阅</text>
+
+  <rect x="38" y="389" width="1244" height="146" rx="12" fill="#fff" stroke="#d9e4dd" stroke-width="1.5"/>
+  <text x="62" y="421" class="head">系统边界</text>
+  <text x="62" y="452" class="note">define.xml 用于本机解析，不发送给外部模型。临床观测数据、TFL 和 SAS Log 不属于本次模型输入。</text>
+  <text x="62" y="481" class="note">模型只产生待审候选。引文匹配不等于统计结论正确，人工确认后才能进入代码生成范围。</text>
+  <text x="62" y="510" class="note">PoC 不执行 SAS。中心在获批环境运行申请人程序与复核候选，检查 Log、样本集合、分母和结果差异。</text>
+</svg>

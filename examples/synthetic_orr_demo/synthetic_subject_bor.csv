@@ -1,0 +1,9 @@
+synthetic_subject_id,fas_flag,irc_efficacy_evaluable_flag,cheson2007_bor,lugano2014_bor
+SYN-001,Y,Y,CR,CR
+SYN-002,Y,Y,PR,PR
+SYN-003,Y,Y,PR,SD
+SYN-004,Y,Y,SD,PR
+SYN-005,Y,Y,PD,PD
+SYN-006,Y,Y,NE,PR
+SYN-007,Y,N,MISSING,MISSING
+SYN-008,Y,N,MISSING,MISSING

@@ -1,0 +1,25 @@
+flowchart LR
+  A[登记一项研究的资料<br/>Protocol / SAP / define.xml / 申请人 SAS / TFL] --> B[本地解析并登记文件版本]
+  B --> C[Agent 识别复核任务]
+  C --> D[从医院业务 Skill 库加载已发布版本]
+  D --> E[按 Skill 编排受控审评工具]
+  E --> E1[定位 SAP / Protocol 规则证据]
+  E --> E2[解析 define.xml 并提出 ADaM 字段映射]
+  E --> E3[扫描 SAS 风险并整理候选依赖]
+  E1 --> F[汇总证据、引用、工具轨迹、阻断项]
+  E2 --> F
+  E3 --> F
+  F --> G{统计审阅员核对规则、口径和映射}
+  G -->|材料不足 / 证据不清 / 映射有歧义| H[补材料、修订映射或保留阻断]
+  H --> C
+  G -->|逐项确认| I[选定复核任务与已确认 ADaM 映射]
+  I --> J[按受约束模板生成 SAS 候选程序]
+  J --> K[在医院批准的 SAS 环境执行]
+  K --> L[检查 SAS Log 并比较结构化汇总结果]
+  L --> M{统计专家与 SAS Programmer 独立复核}
+  M -->|有差异 / 方法口径待核实| N[定位规则、数据映射、分母、去重或版本原因]
+  N --> G
+  M -->|达到预先约定的验收标准| O[记录结果、证据、版本和人工处置]
+
+  classDef control fill:#fff5df,stroke:#b07827,color:#3b2c16;
+  class G,M control;

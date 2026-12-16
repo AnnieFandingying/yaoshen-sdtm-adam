@@ -1,0 +1,157 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>统计审评 AI PoC 方案 V2.2</title><style>
+:root{--green:#176451;--ink:#233c36;--muted:#657a72;--line:#d7e5de}
+*{box-sizing:border-box}body{margin:0;background:#edf2ef;color:var(--ink);font-family:'PingFang SC','Microsoft YaHei',Arial,sans-serif;font-size:15px;line-height:1.85}
+.toolbar{position:sticky;top:0;padding:12px 24px;background:#173d35;color:white;z-index:5;display:flex;justify-content:space-between;align-items:center}.toolbar button{background:white;color:#173d35;border:0;border-radius:5px;padding:8px 18px;cursor:pointer}
+main{max-width:1000px;margin:28px auto;padding:64px 70px;background:white;box-shadow:0 8px 35px #163e3310}
+h1{font-size:36px;line-height:1.5;margin:12px 0 24px;color:var(--green)}h2{font-size:24px;line-height:1.5;margin:38px 0 16px;padding-top:12px;border-top:2px solid var(--line);color:var(--green)}h3{font-size:18px;color:var(--green);margin:24px 0 12px}p{margin:10px 0 14px}li{padding-left:2px;margin:5px 0}ul,ol{padding-left:25px}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.7;margin:20px 0;table-layout:fixed}th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf3ee;color:#176451;font-weight:650;text-align:left}tbody tr:nth-child(even){background:#fafcfb}
+.two-columns th:first-child{width:22%}.three-columns th:first-child{width:23%}.three-columns th:not(:first-child){width:38.5%}
+code{font-family:Menlo,Consolas,monospace;background:#f1f5f3;padding:1px 4px;font-size:.9em;overflow-wrap:anywhere}strong{color:#204c3d}figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figcaption{font-size:12px;color:var(--muted);line-height:1.6;margin-top:10px}.meta{color:var(--muted);font-size:14px}.badge{color:var(--green);letter-spacing:2px;font-size:13px}.scope{border-left:4px solid #bb8d39;background:#fff8e9;padding:14px 20px;margin:25px 0}.toc{display:flex;flex-wrap:wrap;gap:7px 15px;padding:15px 0 23px;border-bottom:1px solid var(--line)}.toc a{font-size:13px;color:var(--green);text-decoration:none}.diagram-chapter{margin-top:25px}
+@media print{.two-columns{font-size:8.4pt!important;line-height:1.35!important}.two-columns td,.two-columns th{padding:3.5pt 6pt!important}}
+@page{size:A4;margin:16mm 17mm 18mm}
+@media print{body{background:white;font-size:10pt;line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact}.toolbar,.toc{display:none}main{margin:0;padding:0;max-width:none;box-shadow:none}h1{font-size:26pt}h2{font-size:16pt;margin:17pt 0 9pt;break-after:avoid}h3{font-size:12pt;break-after:avoid}p{margin:5pt 0 8pt;orphans:3;widows:3}table{font-size:8.7pt;line-height:1.55;margin:12pt 0}th,td{padding:5.5pt 7pt}tr{break-inside:avoid}thead{display:table-header-group}li{margin:3pt 0}figure{margin:9pt 0;break-inside:avoid}figcaption{font-size:8pt}figure img{max-height:148mm;object-fit:contain}.diagram-chapter{break-before:page;margin:0}.diagram-chapter h2{margin-top:0}.diagram-chapter p{font-size:10pt;line-height:1.6}.badge{font-size:9pt}.meta{font-size:9pt}.scope{padding:10pt 13pt}.new-page{break-before:page}}
+</style></head><body><div class="toolbar"><span>统计审评 AI PoC 方案 · V2.2</span><button onclick="window.print()">打印 / 保存 PDF</button></div><main><div class="badge">STATISTICAL REVIEW AI · POC PROPOSAL</div><h1>统计审评 AI PoC 方案</h1><div class="toc"><a href="#s1">1. 要解决的问题</a><a href="#s2">2. 依据材料与范围</a><a href="#s3">3. 方法与流程</a><a href="#s4">4. 功能设计</a><a href="#s5">5. 风险控制与验证策略</a><a href="#s6">6. 工作量、人力与周期</a><a href="#s7">7. 建议验收指标</a></div>
+<p>版本：V2.2｜2026-11-13｜沿用原方案结构，将方法复用融入现有业务模块。</p>
+
+<section class="chapter" id="s1"><h2>1. 要解决的问题</h2>
+<p>统计审评的重复统计编程工作依赖分析数据定义、SAP 规则、申请人程序和输出表之间的一致理解。规则分散在不同材料中，手工映射字段和复核分析逻辑耗时；数据衍生路径不直观；硬赋值、分母、分析集、缺失值、访视窗口和去重口径可能造成结果偏差。大模型可以帮助检索和组织证据，却不能代替统计人员确定 estimand、分析集或方法，也不能凭“代码能运行”证明结果可信。</p>
+<p>PoC 要回答的是：给定一个代表性研究的 ADaM define.xml、Protocol、SAP、申请人 SAS 程序和对应 TFL，能否以可追溯、可人工确认的方式提出规则候选，生成若干限定范围的 SAS 复核候选程序，并缩短程序理解和结果差异定位工作。</p>
+</section>
+<section class="chapter" id="s2"><h2>2. 依据材料与范围</h2>
+<p>Excel《统计分析审评智能体｜第一阶段 PoC 建设范围》把首期收窄到一项代表性研究、ADaM → SAS 分析 → TFL。纳入基线、安全性（AE、LB、VS/ECG）、简单连续/二分类疗效、一个预定义 TTE 的 KM、ADaM 到 TFL 的候选溯源、申请人程序/SAP 比对、SAS Log 与差异报告。需要 Protocol、SAP、ADaM 与 define.xml、申请人程序、TFL；SDTM 非必需。首期不做 SDTM→ADaM、MMRM、Cox、复杂多重性、复杂估计目标敏感性分析和生产系统。</p>
+<p>概念草案的早期边界写明不含临床数据；Excel 的后续范围则明确以现有 ADaM 为输入。二者应通过项目立项与数据安全审查统一口径。本 PoC 采取更保守的验证方式：先用合成数据和脱敏/合成文本跑通逻辑；临床 ADaM 只允许在医院批准的本地受控 SAS/计算环境接入。可选模型仅接收经批准的文档片段，不上传受试者级数据。</p>
+<p>《智航工作台.html》是交互原型，页面包含项目、资料、规则、溯源、代码、中心验证等分区；其内置项目内容和 SAS 都明确为模拟数据、SAS 未执行。本方案借鉴分区与“规则先确认、中心执行验证”的交互，不把其示例统计结论或代码当作正式实现。</p>
+</section>
+<section class="diagram-chapter" id="s3"><h2>3. 方法与流程</h2>
+<figure><img alt="统计审评 PoC 综合流程（含模块内 Skill 与任务恢复设计）" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjEzMjAiIHZpZXdCb3g9IjAgMCAxNjAwIDEzMjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0i57uf6K6h5a6h6K+EIEFJIFBvQ++9nOWOn+S4muWKoea1geeoi+aVtOWQiOeJiCI+CjxkZWZzPgogIDxtYXJrZXIgaWQ9ImFycm93IiBtYXJrZXJXaWR0aD0iMTAiIG1hcmtlckhlaWdodD0iMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAsMSBMOCw1IEwwLDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzYzODM3OSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48L21hcmtlcj4KICA8bWFya2VyIGlkPSJhbWJlciIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjEwIiByZWZYPSI4IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wLDEgTDgsNSBMMCw5IiBmaWxsPSJub25lIiBzdHJva2U9IiNiNDhiNDIiIHN0cm9rZS13aWR0aD0iMS42Ii8+PC9tYXJrZXI+CjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjE2MDAiIGhlaWdodD0iMTMyMCIgZmlsbD0iI2ZmZiIvPgo8ZyBmb250LWZhbWlseT0iUGluZ0ZhbmcgU0MsIE1pY3Jvc29mdCBZYUhlaSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZpbGw9IiMxNzNkMzUiPgo8dGV4dCB4PSI2NSIgeT0iNzIiIGZvbnQtc2l6ZT0iNDMiIGZvbnQtd2VpZ2h0PSI3MDAiPue7n+iuoeWuoeivhCBBSSBQb0PvvZzljp/kuJrliqHmtYHnqIvmlbTlkIjniYg8L3RleHQ+Cjx0ZXh0IHg9IjY1IiB5PSIxMTkiIGZvbnQtc2l6ZT0iMjUiIGZpbGw9IiM1YzcyNmIiPuaWueahiCBWMi4yIMK3IFNraWxsIOiejeWFpeWQhOWIhuaekOaooeWdlyDCtyDnoJTnqbblj6PlvoTku6XmnKznoJTnqbbnu4/noa7orqTnmoQgUHJvdG9jb2wgLyBTQVAg5Li65YeGPC90ZXh0Pgo8bGluZSB4MT0iNjUiIHkxPSIxNDciIHgyPSIxNTM1IiB5Mj0iMTQ3IiBzdHJva2U9IiNkNmU0ZGUiIHN0cm9rZS13aWR0aD0iMiIvPgoKPHJlY3QgeD0iMTMwIiB5PSIxOTAiIHdpZHRoPSI5MDAiIGhlaWdodD0iMTEyIiByeD0iMTUiIGZpbGw9IiNmMGY3ZjQiIHN0cm9rZT0iI2E4YzhiYiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjE1OCIgeT0iMjMzIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTc2NDUxIj4xICDnmbvorrDkuI7op6PmnpDnoJTnqbbotYTmlpk8L3RleHQ+Cjx0ZXh0IHg9IjE1OCIgeT0iMjc1IiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij5Qcm90b2NvbCAvIFNBUCAvIGRlZmluZS54bWwgLyDnlLPor7fkurogU0FTIC8gVEZMPC90ZXh0Pgo8cGF0aCBkPSJNNTgwIDMwMyBWMzM4IiBmaWxsPSJub25lIiBzdHJva2U9IiM2MzgzNzkiIHN0cm9rZS13aWR0aD0iMyIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiIC8+CjxyZWN0IHg9IjEzMCIgeT0iMzQwIiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjExMiIgcng9IjE1IiBmaWxsPSIjZjBmN2Y0IiBzdHJva2U9IiNhOGM4YmIiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxNTgiIHk9IjM4MyIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3NjQ1MSI+MiAgQWdlbnQg6K+G5Yir5Lu75Yqh77yM5aSN55So5qih5Z2X5YaF5pa55rOV77yIU2tpbGzvvIk8L3RleHQ+Cjx0ZXh0IHg9IjE1OCIgeT0iNDI1IiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7mo4Dmn6XmuIXljZXjgIHlt6XlhbfnuqbmnZ/jgIHmqKHmnb/lvJXnlKjkuI7lm57lvZLmoYjkvos8L3RleHQ+CjxwYXRoIGQ9Ik01ODAgNDUzIFY0ODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzYzODM3OSIgc3Ryb2tlLXdpZHRoPSIzIiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIgLz4KPHJlY3QgeD0iMTMwIiB5PSI0OTAiIHdpZHRoPSI5MDAiIGhlaWdodD0iMTEyIiByeD0iMTUiIGZpbGw9IiNmMGY3ZjQiIHN0cm9rZT0iI2E4YzhiYiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjE1OCIgeT0iNTMzIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTc2NDUxIj4zICBBZ2VudCDnvJbmjpLlt6XlhbfvvIzmsYfmgLvor4Hmja7kuI7lvoXlrqHpl67popg8L3RleHQ+Cjx0ZXh0IHg9IjE1OCIgeT0iNTc1IiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7op4TliJnor4Hmja4gwrcgQURhTSDlrZfmrrXmmKDlsIQgwrcgU0FTIOmjjumZqSDCtyDlgJnpgInkvp3otZY8L3RleHQ+CjxwYXRoIGQ9Ik01ODAgNjAzIFY2MzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzYzODM3OSIgc3Ryb2tlLXdpZHRoPSIzIiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIgLz4KPHJlY3QgeD0iMTMwIiB5PSI2NDAiIHdpZHRoPSI5MDAiIGhlaWdodD0iMTEyIiByeD0iMTUiIGZpbGw9IiNmZmY1ZTEiIHN0cm9rZT0iI2Q0YjQ3OCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjE1OCIgeT0iNjgzIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjYTA2YzIyIj40ICDnu5/orqHlrqHpmIXlkZjpgJDpobnnoa7orqTop4TliJnkuI7mmKDlsIQ8L3RleHQ+Cjx0ZXh0IHg9IjE1OCIgeT0iNzI1IiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7or4Hmja7kuI3otrPmiJbmnInmrafkuYnml7booaXmnZDmlpnjgIHkv67orqLmmKDlsITmiJbkv53nlZnpmLvmlq08L3RleHQ+CjxwYXRoIGQ9Ik01ODAgNzUzIFY3ODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzYzODM3OSIgc3Ryb2tlLXdpZHRoPSIzIiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIgLz4KPHJlY3QgeD0iMTMwIiB5PSI3OTAiIHdpZHRoPSI5MDAiIGhlaWdodD0iMTEyIiByeD0iMTUiIGZpbGw9IiNmMGY3ZjQiIHN0cm9rZT0iI2E4YzhiYiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjE1OCIgeT0iODMzIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTc2NDUxIj41ICDnlKjlt7Lnoa7orqTlj6PlvoTnlJ/miJAgU0FT77yM5Zyo5Y+X5o6n546v5aKD5omn6KGMPC90ZXh0Pgo8dGV4dCB4PSIxNTgiIHk9Ijg3NSIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3M2QzNSI+5aSN55So57uP6aqM6K+B5qih5p2/77yb5YW35L2T5Y+C5pWw5LiO5Y+j5b6E5p2l6Ieq5pys56CU56m2PC90ZXh0Pgo8cGF0aCBkPSJNNTgwIDkwMyBWOTM4IiBmaWxsPSJub25lIiBzdHJva2U9IiM2MzgzNzkiIHN0cm9rZS13aWR0aD0iMyIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiIC8+CjxyZWN0IHg9IjEzMCIgeT0iOTQwIiB3aWR0aD0iOTAwIiBoZWlnaHQ9IjExMiIgcng9IjE1IiBmaWxsPSIjZmZmNWUxIiBzdHJva2U9IiNkNGI0NzgiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxNTgiIHk9Ijk4MyIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2EwNmMyMiI+NiAg5qOA5p+lIExvZ+OAgeavlOi+g+e7k+aenOW5tueLrOeri+WkjeaguDwvdGV4dD4KPHRleHQgeD0iMTU4IiB5PSIxMDI1IiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7moLjlr7nmlrnms5Xlj4rmlbDlgLzvvJvlrprkvY3liIbmr43jgIHljrvph43jgIHmmKDlsITmiJbniYjmnKzlt67lvII8L3RleHQ+CjxwYXRoIGQ9Ik01ODAgMTA1MyBWMTA4OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjM4Mzc5IiBzdHJva2Utd2lkdGg9IjMiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIiAvPgo8cmVjdCB4PSIxMzAiIHk9IjEwOTAiIHdpZHRoPSI5MDAiIGhlaWdodD0iMTUwIiByeD0iMTUiIGZpbGw9IiNmMGY3ZjQiIHN0cm9rZT0iI2E4YzhiYiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjE1OCIgeT0iMTEzMyIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3NjQ1MSI+NyAg5b2S5qGj6K+B5o2u5LiO5Lq65bel5Yaz5a6a77yM57u05oqk5Y6f5qih5Z2X5pa55rOVPC90ZXh0Pgo8dGV4dCB4PSIxNTgiIHk9IjExNzUiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzNkMzUiPumAmueUqOaUuei/m++8muaOiOadg+ahiOS+iyDihpIg5LiT5a625a6h5qC4IOKGkiDlm57lvZLmtYvor5Ug4oaSIOWuoeaJuTwvdGV4dD4KPHRleHQgeD0iMTU4IiB5PSIxMjE0IiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7pgJrov4flkI7mm7TmlrAgU2tpbGwg54mI5pys77yb56CU56m254m55L6L5L+d55WZ5Zyo56CU56m25qGj5qGIPC90ZXh0Pgo8cGF0aCBkPSJNMTMwIDY5NiBIODAgVjU0NiBIMTI4IiBmaWxsPSJub25lIiBzdHJva2U9IiNiNDhiNDIiIHN0cm9rZS13aWR0aD0iMyIgbWFya2VyLWVuZD0idXJsKCNhbWJlcikiIC8+Cjx0ZXh0IHg9IjU3IiB5PSI2NzQiIHRyYW5zZm9ybT0icm90YXRlKC05MCA1NyA2NzQpIiBmb250LXNpemU9IjIzIiBmaWxsPSIjYTA2YzIyIj7ooaXor4Hmja4gLyDph43mlrDmo4Dmn6U8L3RleHQ+CjxwYXRoIGQ9Ik0xMDMwIDk5NiBIMTA4MCBWNjk2IEgxMDMyIiBmaWxsPSJub25lIiBzdHJva2U9IiNiNDhiNDIiIHN0cm9rZS13aWR0aD0iMyIgbWFya2VyLWVuZD0idXJsKCNhbWJlcikiIC8+Cjx0ZXh0IHg9IjExMDYiIHk9IjkzNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDExMDYgOTM3KSIgZm9udC1zaXplPSIyMyIgZmlsbD0iI2EwNmMyMiI+5pyJ5beu5byC77ya6L+95rqv5LiO5YaN56Gu6K6kPC90ZXh0Pgo8dGV4dCB4PSI2MDUiIHk9IjEwODIiIGZvbnQtc2l6ZT0iMjMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzY0NTEiPuespuWQiOmihOiuvuagh+WHhuW5tuS6uuW3peehruiupDwvdGV4dD4KPHBhdGggZD0iTTEzMCAxMTY1IEgyOCBWMzk2IEgxMjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzYzODM3OSIgc3Ryb2tlLXdpZHRoPSIzIiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIgc3Ryb2tlLWRhc2hhcnJheT0iOSA4Ii8+Cjx0ZXh0IHg9IjUzIiB5PSIxMDY1IiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgNTMgMTA2NSkiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiM1YzcyNmIiPuS7heaJueWHhueahOaWsOaWueazleeJiOacrOS+m+WQjue7reS7u+WKoeS9v+eUqDwvdGV4dD4KPHJlY3QgeD0iMTE0MCIgeT0iMTkwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjM1MCIgcng9IjE2IiBmaWxsPSIjZjhmYWY5IiBzdHJva2U9IiNkNGUwZGEiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMTY1IiB5PSIyMzYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzY0NTEiPuWkjeeUqOaWueazleiejeWFpeWOn+aooeWdlzwvdGV4dD4KPHRleHQgeD0iMTE2NSIgeT0iMjg5IiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7ln7rnur/vvJrkurrnvqTjgIHln7rnur/jgIHph43lpI3orrDlvZU8L3RleHQ+Cjx0ZXh0IHg9IjExNjUiIHk9IjMzMSIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3M2QzNSI+QUXvvJrkurrmlbDjgIHkuovku7bmlbDkuI7liIbmr408L3RleHQ+Cjx0ZXh0IHg9IjExNjUiIHk9IjM3MyIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3M2QzNSI+55aX5pWI77ya6K6/6KeG44CB5qC35pys44CB5q+U6L6D5pa55ZCRPC90ZXh0Pgo8dGV4dCB4PSIxMTY1IiB5PSI0MTUiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzNkMzUiPktN77ya5pe26Ze044CB5LqL5Lu25ZKM5Yig5aSx57yW56CBPC90ZXh0Pgo8dGV4dCB4PSIxMTY1IiB5PSI0NTciIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzNkMzUiPumqjOivge+8mumjjumZqeahiOS+i+S4juWbnuW9kua1i+ivlTwvdGV4dD4KPHJlY3QgeD0iMTE0MCIgeT0iNTkwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjM2NSIgcng9IjE2IiBmaWxsPSIjZjhmYWY5IiBzdHJva2U9IiNkNGUwZGEiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMTY1IiB5PSI2MzYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzY0NTEiPuWkmui9ruS7u+WKoeS/neWtmOS7gOS5iDwvdGV4dD4KPHRleHQgeD0iMTE2NSIgeT0iNjg5IiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7ku7vliqHnvJblj7fjgIHlvZPliY3mraXpqqQ8L3RleHQ+Cjx0ZXh0IHg9IjExNjUiIHk9IjczMSIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3M2QzNSI+5p2Q5paZ54mI5pys5LiO5bey56Gu6K6k6KeE5YiZPC90ZXh0Pgo8dGV4dCB4PSIxMTY1IiB5PSI3NzMiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzNkMzUiPuWtl+auteaYoOWwhOOAgeacquWGs+mXrumimDwvdGV4dD4KPHRleHQgeD0iMTE2NSIgeT0iODE1IiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7nqIvluo/niYjmnKzkuI4gU0FTIOS9nOS4mue8luWPtzwvdGV4dD4KPHRleHQgeD0iMTE2NSIgeT0iODU3IiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7nu5PmnpzkvY3nva7jgIHkv67mlLnkuI7kurrlt6XlpITnva48L3RleHQ+Cjx0ZXh0IHg9IjExNjUiIHk9Ijg5OSIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3M2QzNSI+5oGi5aSN5pe25aSN5qC46L6T5YWl5pyJ5peg5Y+Y5YyWPC90ZXh0Pgo8cmVjdCB4PSIxMTQwIiB5PSIxMDA1IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIzMCIgcng9IjE2IiBmaWxsPSIjZjhmYWY5IiBzdHJva2U9IiNkNGUwZGEiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMTY1IiB5PSIxMDUxIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTc2NDUxIj7lvZPliY3ljp/lnovovrnnlYw8L3RleHQ+Cjx0ZXh0IHg9IjExNjUiIHk9IjExMDQiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzNkMzUiPuW3suacieWbuuWumuW3peWFt+e8luaOkjwvdGV4dD4KPHRleHQgeD0iMTE2NSIgeT0iMTE0NiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3M2QzNSI+5oyB5LmF5YyW5LiO5pa55rOV54mI5pys6LCD55So5b6F5bu6PC90ZXh0Pgo8dGV4dCB4PSIxMTY1IiB5PSIxMTg4IiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTczZDM1Ij7ml6Doh6rliqjlrabkuaDmiJblj43ppojmm7TmlrA8L3RleHQ+Cjx0ZXh0IHg9IjY1IiB5PSIxMjg2IiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNWM3MjZiIj7plb/ku7vliqHpnaDnirbmgIHkuI7mo4Dmn6XngrnmgaLlpI3vvJtTa2lsbCDlpI3nlKjnu4/pqozor4HnmoTmlrnms5XjgILlj43ppojnu7TmiqTlsZ7kuo7ljp/mnInpqozor4Hpl63njq/vvIzkuI3mm7/ku6Pkurrlt6XlrqHor4TjgII8L3RleHQ+CjwvZz48L3N2Zz4="><figcaption>统计审评 PoC 综合流程（含模块内 Skill 与任务恢复设计）。为便于阅读，此图合并了部分相邻步骤；详细节点及分支见同目录 Mermaid 源文件。</figcaption></figure>
+<p>这里的 Skill 是分析模块里可复用的方法资产，不是一个新的 Agent、独立业务阶段或 PoC 子系统。它融入基线、安全性、疗效、KM、SAS 检查和结果验证模块，例如检查清单、工具调用约束、风险模式、已验证模板说明和回归案例。Agent 识别任务后，按现有模块工作流使用相应资产；审阅员照常确认研究规则，SAS 照常执行与验证。反馈治理也放在现有结果验证与质量管理中：可复用的改进经专家审核、回归测试和审批后更新相关模块；研究特例只进本研究档案。</p>
+<p>本项目有多轮审评和返工：规则候选需人工核对；代码在 SAS 执行后还会根据 Log 与结果差异重新检查规则、映射、分母和去重；类似分析模块也可能在后续研究重复使用。因此沉淀经验证的通用检查方法有价值。单项研究的分析口径、数据映射和结论属于研究记录，不因复用而写进跨研究方法；未经验证的反馈也不直接改写生产规则。</p>
+<p>多轮与耗时本身不是必须建设 Skill 的理由。一个审评任务可能等待人工确认、补充资料或外部 SAS 执行，跨天恢复依赖任务状态和检查点：需保存任务编号、当前步骤、材料版本、已确认规则、未决问题、程序版本、执行编号和结果位置。任务恢复时校验材料是否变化；发生变化的规则和下游结果须重新确认，不能只依赖聊天记录。连续多次模型调用也不等于持续学习。</p>
+<p>Skill 解决的是“下次遇到同类问题怎么做”。只有方法能够重复使用、适用范围明确、有独立验证案例和维护责任人时，才值得把检查步骤、工具约束、模板引用及正反例规范化。首期可先保留少量模块内清单、模板和测试用例；不需要等到大量对话后才能沉淀，也不需要每次任务结束都生成新 Skill。</p>
+<table class="three-columns">
+<thead>
+<tr>
+<th>多轮任务中产生的内容</th>
+<th>保存到哪里</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本任务执行到哪一步、哪些事项待补、哪次 SAS 运行失败</td>
+<td>任务状态与检查点</td>
+<td>等待或中断后恢复工作</td>
+</tr>
+<tr>
+<td>本研究 SAP 的分析集、访视、分母及人工确认记录</td>
+<td>研究规则与证据档案</td>
+<td>保持本研究口径一致、追溯依据</td>
+</tr>
+<tr>
+<td>可复用的分母核查步骤、重复记录检查、已验证模板与回归案例</td>
+<td>对应分析模块的方法资产（Skill）</td>
+<td>供后续同类任务复用</td>
+</tr>
+</tbody>
+</table>
+<p>例如 TEAE 模块可沉淀“从本研究确认的分析人群独立核对分母、区分受试者人数和事件数”的步骤；本研究的安全集人数、治疗期间窗口和字段映射留在研究记录。发现一例分母差异后，先核实原因；若属于可复用的检查改进，再在原模块维护中补测试、审核并更新方法版本。</p>
+<h3>Agent 在哪里工作</h3>
+<p>在医院目标设计中，Agent 位于资料解析之后、人工确认之前。它先确定基线、安全性、疗效或 KM 等复核任务，再使用该分析模块内已验证的检查方法和模板说明，编排 <code>extract_rule_evidence</code>（定位规则短引文）、<code>inspect_define_xml</code>（读取数据集/变量）、<code>suggest_variable_mapping</code>（提出任务字段候选）、<code>scan_applicant_sas</code>（查找硬赋值、排序去重、宏依赖等静态风险）、<code>trace_candidate_dependencies</code>（构造程序文本的候选依赖）和 <code>evaluate_readiness</code>（整理缺项与阻断）。每步记录工具、模块方法版本、状态和摘要，审阅员可以查看它为何给出阻断。当前 PoC 的任务分支仍由固定代码控制，尚未实现独立的 Skill 注册库或动态加载。</p>
+<p>这里的“Agent”指可追踪的本地工具编排和条件判断，并非能自行作出统计决定的自主审评员。大模型默认关闭；启用后只对获准的 Protocol/SAP 文本提出附加候选，引用必须能与上传原文匹配，否则显示为未核实。当前 Agent 不批准规则、不生成/运行 SAS；SAS 候选程序由人工确认后的独立工作台生成，执行需在外部受控 SAS 环境完成。</p>
+<p>当前原型已有固定工具链、条件判断、规则确认入口、有限模板和日志/CSV 比对；尚未接入模块方法包的版本化调用，也未实现跨天持久化任务状态、SAS 作业调度或自动反馈更新。下文的方法资产维护和长任务恢复是目标设计，不代表软件已经实现。</p>
+<p>当前 PoC 没有自动从反馈学习或更新生产规则的能力。医院可在原有验证与质量管理流程中保留经授权的去标识化反馈和差异案例，再由统计专家判断是否值得补进某个分析模块的检查清单、模板说明或回归测试。变更经过固定案例回归、QA 和版本审批后，才供后续任务使用，并保留回滚记录；新版本不追溯改写既往审评结论。完整在线知识库或自动学习平台不属于首期 PoC。</p>
+<h3>为什么采用这个设计</h3>
+<ol>
+<li>Agent 把零散材料检查串成有轨迹的工具链，帮助审阅员集中查看证据、映射、风险与缺项。统计口径来自 SAP、Protocol 和经审评筛选的规则，必须先定位原文并经人确认；自由生成统计逻辑会把模型幻觉传播到结果。</li>
+<li>通过明确的字段映射和少数固定模板限制代码生成范围，使变量名、分析任务、来源和确认状态可审计。模板不试图自动推断复杂分析方法。</li>
+<li>在中心 SAS 中执行，复用医院已有软件和宏治理，不把 SAS 运行能力假设成 PoC 服务的一部分；运行环境隔离也便于信息安全控制。</li>
+<li>验证分为语法/运行检查、日志检查、数值结果对照、统计逻辑独立复核四层。可执行是必要条件，不是正确性证据。</li>
+<li>数据关系视图明确标注“文本候选依赖”，避免把 XML 字段匹配误认为完整的宏展开、数据血缘或 SAS 语义分析。</li>
+<li>将重复检查方法留在相应分析模块内复用；研究特定口径留在研究规则记录中，避免另建平台或跨研究套用 SAP 规则。</li>
+</ol>
+</section>
+<section class="chapter" id="s4"><h2>4. 功能设计</h2>
+<p>下表保留原有功能模块，并将拟沉淀的方法嵌入其中；其中“内嵌检查方法”、反馈版本治理和持久化状态管理是待建设内容。现有原型的具体实现边界以上文和项目 README 为准。</p>
+<table class="three-columns">
+<thead>
+<tr>
+<th>模块</th>
+<th>功能与模块内方法设计</th>
+<th>人工控制点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资料解析</td>
+<td>define.xml 数据集/变量、DOCX/PDF/TXT/SAS 文本与 CSV</td>
+<td>核对文件版本、页码和解析遗漏</td>
+</tr>
+<tr>
+<td>规则候选与 Agent</td>
+<td>固定工具链编排关键词证据、define.xml 解析、单数据集变量映射、SAS 风险扫描和候选依赖；方法清单与工具约束内嵌于对应分析任务</td>
+<td>对照 SAP 原文逐条确认/阻断；映射歧义或材料缺失时补充或阻断</td>
+</tr>
+<tr>
+<td>基线</td>
+<td>连续年龄描述统计、性别频数模板；内嵌分析集、基线日期、分类水平、缺失及重复记录检查方法</td>
+<td>确认该研究的分析集、基线定义、变量映射、分类水平与缺失口径</td>
+</tr>
+<tr>
+<td>安全性</td>
+<td>TEAE 事件候选频数；内嵌人数/事件数、SOC/PT 层级、分母和零事件组检查方法</td>
+<td>确认 TEAE 窗口、分析集、治疗组、分母、严重程度和相关性口径</td>
+</tr>
+<tr>
+<td>简单疗效</td>
+<td>ANCOVA 候选、二分类风险差候选；内嵌访视、比较方向、样本量与 CI 检查方法</td>
+<td>确认 estimand、终点、模型、CI、多重性和缺失处理</td>
+</tr>
+<tr>
+<td>KM</td>
+<td>已有 ADTTE 的单终点 PROC LIFETEST 候选；内嵌时间、事件/删失编码和风险人数检查方法</td>
+<td>确认终点、时间单位、删失定义和指定风险人数时点</td>
+</tr>
+<tr>
+<td>溯源与 SAS 检查</td>
+<td>define.xml 元数据和 SAS 文本候选边；内嵌硬赋值、去重键、宏依赖及未知边的风险案例</td>
+<td>人工检查宏、SQL、数据集版本、TFL 标签；风险提示不直接判定程序错误</td>
+</tr>
+<tr>
+<td>中心验证与反馈</td>
+<td>SAS Log、按主键对齐 CSV、预设容差、问题分类及回归案例</td>
+<td>独立编程和统计解释；批准后更新对应模块方法版本并保留变更记录</td>
+</tr>
+</tbody>
+</table>
+<p>LB 全参数 Shift、CTCAE Shift、异常值趋势、Listing，VS/ECG 多终点，以及复杂 TFL 自动复核尚未在本 PoC 中实现；原工作簿中的完整模块范围不能由当前窄原型替代。正式扩展需提供经批准的既有 Macro、参数字典、测试夹具和统计专家验收集。</p>
+</section>
+<section class="chapter" id="s5"><h2>5. 风险控制与验证策略</h2>
+<ul>
+<li>数据最小化：接口只在本机处理文件，不将原始上传落盘。使用外部模型前需确认供应商、网络边界和文档脱敏；界面逐份勾选允许发送的方案/SAP 文本，服务端再次按文件类型和序号过滤，模型不可接收 define.xml、SAS、日志或患者级 CSV。</li>
+<li>规则可追溯：正式目标是让每条候选绑定原文件、版本、段落/页码和短引文。本原型只返回文件名和附近文本，不能自动证明版本或页码；审阅员须回到原材料核对。正式系统应保存页码定位及哈希。</li>
+<li>生成器 fail-closed：未确认规则不出代码；未映射的变量或不支持的方法阻断，不静默填默认统计口径。</li>
+<li>SAS 安全：仅在受控环境执行；检查路径、宏版本、编码/格式和日志；代码独立复核。外部宏依赖必须锁定版本并记录。</li>
+<li>验证集：选代表性研究，针对每个终点建立已核准规则、期望摘要统计和边界场景。覆盖重复 AE、缺失记录、治疗组切换、零事件、小样本、重复受试者访视、极端值及分类排序。</li>
+<li>方法沉淀：将跨研究可复用的检查清单、工具约束、模板说明和回归案例分别保存在相应分析模块中，标记适用范围与验证版本；研究自己的规则证据与审阅结论留在该研究档案。</li>
+<li>迭代治理：审阅反馈先作为研究案例归档。经统计专家判断为通用且可验证的改进，才进入相关模块回归测试与审批；未通过时保留现行版本。不把单次反馈自动训练成规则。</li>
+<li>长任务恢复：在原有任务编排与中心执行中保存状态和检查点；恢复时核对输入版本，绑定 SAS 作业编号并避免重复提交。先保存可复现的任务证据，再评估哪些方法值得跨任务复用。</li>
+<li>差异判定：预先区分舍入差异、格式差异、记录集合差异和数值差异。容差按统计指标定义，不能使用一个全局阈值掩盖临床重要偏差。</li>
+<li>AI 角色：辅助检索与草拟，不主导审评结论、不自动批准程序、不自行写入生产规则库。模型版本、提示、输入摘要和人工决定均应留痕。</li>
+</ul>
+</section>
+<section class="chapter" id="s6"><h2>6. 工作量、人力与周期</h2>
+<p>Excel 三个工作表给出 1,600 小时总量：功能模块小时合计与角色小时合计均为 1,600 小时（约 200 人日，按 8 小时/人日折算）。角色为资深生物统计专家 70h、统计 AI Developer 360h、高级 SAS Programmer 280h、AI 产品经理 150h、AI/Agent 工程师 380h、后端/平台工程师 360h。</p>
+<p>工作簿给了工时，没有给日历排期。若安排 5 名全职等效人员，每周工作 5 天、每天 8 小时，纯工时下限约 8 周；考虑资料准备、宏接入、统计规则确认、并行开发和 UAT 返工，建议按 10–14 周排期。这是估算建议，实际周期取决于人员组合、审批和资料可用性。先锁定代表性研究、SAP 和宏；前两周完成变量/规则盘点及验收集，再并行做安全性和疗效模板、资料/溯源与执行接口，最后集中集成测试和 UAT。</p>
+<p>可复用方法作为各功能模块的检查项、模板说明与测试用例一并建设；不另立 Skill 平台建设阶段。任务恢复纳入原有 Agent/平台工程化工作拆分。新增的持久化状态、方法版本管理与验证工作仍需核对工时，融入流程不意味着零成本或已经包含在 1,600 小时内。完整注册库、动态检索或自动学习不默认纳入 PoC。</p>
+<p>需留意工作簿范围含有源文档未提及的 ADaM/TFL 数据处理路径，同时概念草案“输出主要结果”与 PoC“仅程序生成、不处理数据”有语义差别。建议立项时明确 PoC 实际是否可读取受控临床数据、是否自动运行 SAS、差异报告涵盖 TFL 还是仅汇总 CSV，再固化验收条款。</p>
+</section>
+<section class="chapter" id="s7"><h2>7. 建议验收指标</h2>
+<ol>
+<li>文件解析：define.xml 数据集与变量映射经人工抽检通过；关键 SAP 规则都可定位到确切版本和页/段。</li>
+<li>规则提取：评估候选规则召回率和误报率；没有证据的规则不得进入生成流程。</li>
+<li>程序质量：代表性场景中语法/运行通过率、Log 错误发现率、与独立参考统计量的差异均按预设阈值验收；发布前每个任务有 SAS Programmer 与生物统计专家签核。</li>
+<li>溯源：抽查关键 TFL 结果到 ADaM 数据集、变量、筛选和汇总逻辑的路径，未知边清楚标记。</li>
+<li>方法复用与治理：各分析模块使用的检查清单、模板说明和回归案例可追溯至验证版本；研究特定规则不被误当作通用口径；反馈变更经批准后才用于后续任务。</li>
+<li>人因与安全：审阅员可追溯、拒绝及反馈候选；无数据越权、无未批准外发；审评员可以忽略 AI 建议并独立判断。</li>
+</ol>
+</section></main></body></html>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" Version="1.3.2" FileType="Snapshot" FileOID="SYNTHETIC-ORR-001-ADAM">
+  <Study OID="STUDY.SYNTHETIC.ORR">
+    <MetaDataVersion OID="MDV.SYNTHETIC.ORR" Name="Synthetic ADaM definitions only">
+      <ItemGroupDef OID="IG.ADSL" Name="ADSL" Repeating="No">
+        <ItemRef ItemOID="IT.ADSL.USUBJID" Mandatory="Yes" />
+        <ItemRef ItemOID="IT.ADSL.FASFL" Mandatory="Yes" />
+        <ItemRef ItemOID="IT.ADSL.IRCEVFL" Mandatory="No" />
+        <ItemRef ItemOID="IT.ADSL.TRTAN" Mandatory="No" />
+        <ItemRef ItemOID="IT.ADSL.TRTA" Mandatory="No" />
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.ADRS" Name="ADRS" Repeating="Yes">
+        <ItemRef ItemOID="IT.ADRS.USUBJID" Mandatory="Yes" />
+        <ItemRef ItemOID="IT.ADRS.PARAMCD" Mandatory="Yes" />
+        <ItemRef ItemOID="IT.ADRS.RSEVAL" Mandatory="No" />
+        <ItemRef ItemOID="IT.ADRS.AVALC" Mandatory="No" />
+        <ItemRef ItemOID="IT.ADRS.RSMETHOD" Mandatory="No" />
+        <ItemRef ItemOID="IT.ADRS.ADT" Mandatory="No" />
+        <ItemRef ItemOID="IT.ADRS.AVAL" Mandatory="No" />
+      </ItemGroupDef>
+
+      <ItemDef OID="IT.ADSL.USUBJID" Name="USUBJID" DataType="text"><Description><TranslatedText>Synthetic example subject identifier definition; no identifiers or records are included.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADSL.FASFL" Name="FASFL" DataType="text"><Description><TranslatedText>Illustrative full analysis set flag; actual derivation must be confirmed from the study SAP.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADSL.IRCEVFL" Name="IRCEVFL" DataType="text"><Description><TranslatedText>Illustrative IRC efficacy evaluable set flag; the inclusion criteria are not specified by this mock metadata.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADSL.TRTAN" Name="TRTAN" DataType="integer"><Description><TranslatedText>Illustrative numeric treatment code.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADSL.TRTA" Name="TRTA" DataType="text"><Description><TranslatedText>Illustrative actual treatment label.</TranslatedText></Description></ItemDef>
+
+      <ItemDef OID="IT.ADRS.USUBJID" Name="USUBJID" DataType="text"><Description><TranslatedText>Subject identifier key linking to ADSL.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADRS.PARAMCD" Name="PARAMCD" DataType="text"><Description><TranslatedText>Illustrative response parameter code, including a possible BOR parameter.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADRS.RSEVAL" Name="RSEVAL" DataType="text"><Description><TranslatedText>Illustrative response assessor, such as IRC; actual controlled terminology requires confirmation.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADRS.AVALC" Name="AVALC" DataType="text"><Description><TranslatedText>Illustrative character analysis value, such as CR, PR, SD, PD or NE; actual coding requires confirmation.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADRS.RSMETHOD" Name="RSMETHOD" DataType="text"><Description><TranslatedText>Illustrative response assessment method field; actual criteria coding requires confirmation.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADRS.ADT" Name="ADT" DataType="date"><Description><TranslatedText>Illustrative analysis date for response assessment records.</TranslatedText></Description></ItemDef>
+      <ItemDef OID="IT.ADRS.AVAL" Name="AVAL" DataType="float"><Description><TranslatedText>Illustrative numeric tumor measurement or change value; exact meaning depends on the confirmed parameter.</TranslatedText></Description></ItemDef>
+    </MetaDataVersion>
+  </Study>
+</ODM>

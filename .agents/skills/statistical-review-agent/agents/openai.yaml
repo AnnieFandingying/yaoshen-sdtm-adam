@@ -1,0 +1,3 @@
+interface:
+  display_name: "Clinical Statistical Review"
+  short_description: "Prepare evidence-linked clinical statistical review candidates"

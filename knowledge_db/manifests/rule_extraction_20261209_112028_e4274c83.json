@@ -1,0 +1,175 @@
+{
+  "invocation_id": "rule_extraction_20261209_112028_e4274c83",
+  "timestamp": "2026-12-09T11:20:28.538640",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127.pdf",
+      "sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+      "role": "screened_rules",
+      "characters": 83375
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "characters_sent": 20000,
+          "text_sha256": "dad61216d394d0156a26541b726a41bfb7b2b5ef8393a7af382300c6217ccf28"
+        }
+      ],
+      "prompt_characters": 20677
+    },
+    "full_prompt_sha256": "033f32f6d1cac887b025ada82a5ea608131ca13496f65c80350f6c20655cea8c",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "35d1fcd571a6e2f567c04fd1a1127c3c4b409ed51486d8a4d08a80186d7f2b1d",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 12,
+      "source_quote_match_count": 4,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "FAS定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "FAS要求中央实验室确认FL，但FL的具体定义或确认标准在SAP中未明确，需确认是否符合方案。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "SS定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "SS仅按接受至少一次给药定义，未排除重大方案偏离，需确认是否有额外排除规则。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_3",
+          "name": "基线定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "同一日期的评估，SAP说明若安排在给药前则视为治疗前，需确认如何处理具体时间顺序不清的情况。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_4",
+          "name": "ORR分母",
+          "status": "待人工确认",
+          "evidence": "The denominator for calculating ORR will include all patients in the corresponding analysis population.",
+          "source": "SAP_20261127.pdf",
+          "question": "ORR分母为相应分析人群的所有患者，但未明确是否排除FAS中无基线可测量病灶者，需确认与IRC可评价集的关系。",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_5",
+          "name": "PFS删失规则A1",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "A1规则中若基线评估不充分但存在部分数据，是否一律以首剂日期删失？需确认不充分评估的具体定义。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_6",
+          "name": "PFS删失规则C2",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "连续缺失评估的时间窗口判定复杂，需确认不同阶段（如第24周前/后）的窗口计算是否准确应用。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_7",
+          "name": "PFS事件日期",
+          "status": "待人工确认",
+          "evidence": "Date of progression is determined based on the earliest of the dates of the component that triggered the progression.",
+          "source": "SAP_20261127.pdf",
+          "question": "若进展由多个成分触发（如新病灶与靶病灶增大），仅取最早日期，需确认是否涵盖所有触发成分的日期判断。",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_8",
+          "name": "PFS删失日期",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "同一访视内扫描日期不同时取最晚日期，需确认是否所有扫描组件都计算在内，包括非评估性的扫描。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_9",
+          "name": "OS删失规则",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "死亡日期完全缺失时以最后已知存活日期删失，但SAP未说明部分缺失（如仅有年月）时的插补规则，需确认。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_10",
+          "name": "TTR分母",
+          "status": "待人工确认",
+          "evidence": "TTR only applies to patients who achieve CR or PR.",
+          "source": "SAP_20261127.pdf",
+          "question": "TTR仅用于应答者，但未明确若应答后失访或后续数据缺失如何处理，需确认是否沿用PFS删失规则。",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_11",
+          "name": "DoR终点日期",
+          "status": "待人工确认",
+          "evidence": "The end date of DoR should be the same as PFS progression date or date of death due to any cause.",
+          "source": "SAP_20261127.pdf",
+          "question": "DoR终点与PFS事件一致，但对于死亡发生在进展之后的情况，是否以较早者为准？需明确。",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_12",
+          "name": "CBR定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "CBR中SD是否要求持续至少一定时间（如8周）？SAP未明确，需确认。",
+          "evidence_verified": false
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 12, 'source_quote_match_count': 4, 'candidates': [{'id': 'model_candidate_1', 'name': 'FAS定义', 'status': '待人工确认', 'evidence': '模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。', 'source': 'SAP_20261127.pdf', 'question': 'FAS要求中央实验室确认FL，但FL的具体定义或确认标准在SAP中未明确，需确认是否符合方案。', 'evidence_verified': False}, {'id': 'model_candidate_2', 'name': 'SS定义', 'status': '待人工确认', 'evidence': '模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。', 'so..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 23706.33133299998,
+    "provider_request_id": "01a258d11ba71c0e34a1cd8133761941",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

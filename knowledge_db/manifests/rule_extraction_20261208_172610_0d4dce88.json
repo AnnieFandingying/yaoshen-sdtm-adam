@@ -1,0 +1,157 @@
+{
+  "invocation_id": "rule_extraction_20261208_172610_0d4dce88",
+  "timestamp": "2026-12-08T17:26:10.388927",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127.pdf",
+      "sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+      "role": "screened_rules",
+      "characters": 83375
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "characters_sent": 20000,
+          "text_sha256": "dad61216d394d0156a26541b726a41bfb7b2b5ef8393a7af382300c6217ccf28"
+        }
+      ],
+      "prompt_characters": 20642
+    },
+    "full_prompt_sha256": "d3eb072e55092e01ba90b52c3dc8e0c83207fcbe590ba7dd029c1188ce79ed3c",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "0e183547fd2cf3e81b74015921fd098139b53e168d5d43bbf8e362dc8a6dc1f0",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 10,
+      "source_quote_match_count": 6,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "FAS定义",
+          "status": "待人工确认",
+          "evidence": "Full analysis set (FAS) includes all patients who received at least one dose of with FL confirmed by central lab. This data set is primarily used for analysis of efficacy data.",
+          "source": "SAP_20261127.pdf",
+          "question": "文本中药物名称和FL未明确，需确认",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "BOR定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "后续抗肿瘤治疗起始时间与进展同日时的处理规则未明确",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_3",
+          "name": "PFS计算",
+          "status": "待人工确认",
+          "evidence": "PFS (months) = (Earliest event date – first dose date + 1) / 30.4375 ，if PD/death (Censoring date – first dose date + 1) / 30.4375 ，if censored",
+          "source": "SAP_20261127.pdf",
+          "question": "此处公式中用中文逗号，需确认符号格式",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_4",
+          "name": "PFS删失规则A1",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "无基线肿瘤评估但后续有评估时是否仍按此规则？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_5",
+          "name": "PFS删失规则C2",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "缺失评估的定义中基于计划评估时点的时长计算需人工确认",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_6",
+          "name": "PFS随访时间",
+          "status": "待人工确认",
+          "evidence": "PFS follow-up time is defined as the time from the date of the first dose of study drug to the date of the last adequate tumor assessment or progression / death due to any cause.",
+          "source": "SAP_20261127.pdf",
+          "question": "对删失患者，最后一次充分评估日期如何与删失日期协调？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_7",
+          "name": "TTR计算",
+          "status": "待人工确认",
+          "evidence": "TTR (months) = (Date of first CR/PR – first dose date + 1) / 30.4375. Date of CR/PR should be the latest date of scan / exam /sampling collection from the visit where first CR/PR is achieved.",
+          "source": "SAP_20261127.pdf",
+          "question": "若同一访视内扫描日期不同，取最晚日期是否合理？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_8",
+          "name": "DoR计算",
+          "status": "待人工确认",
+          "evidence": "DoR (months) = (PD/death date – date of first CR/PR + 1) / 30.4375 ，if PD/death (Censoring date – date of first CR/PR + 1) / 30.4375 ，if censored",
+          "source": "SAP_20261127.pdf",
+          "question": "DoR删失规则引用PFS表2，但对DoR起始日期与PFS删失规则匹配需确认",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_9",
+          "name": "OS计算",
+          "status": "待人工确认",
+          "evidence": "OS (months) = (Date of death – first dose date + 1) / 30.4375 ，if died before data cut-off date (Last known alive date – first dose date + 1) / 30.4375 ，if censored",
+          "source": "SAP_20261127.pdf",
+          "question": "死亡日期完全缺失时按删失处理是否需确认",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_10",
+          "name": "暴露持续时间计算",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "文本中药物名称缺失，需确认具体药物",
+          "evidence_verified": false
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 10, 'source_quote_match_count': 6, 'candidates': [{'id': 'model_candidate_1', 'name': 'FAS定义', 'status': '待人工确认', 'evidence': 'Full analysis set (FAS) includes all patients who received at least one dose of with FL confirmed by central lab. This data set is primarily used for analysis of efficacy data.', 'source': 'SAP_20261127.pdf', 'question': '文本中药物名称和FL未明确，需确认', 'evidence_verified': True}, {'id'..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 23076.94916699984,
+    "provider_request_id": "01a254f98dd031ccb40026434b7448e3",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

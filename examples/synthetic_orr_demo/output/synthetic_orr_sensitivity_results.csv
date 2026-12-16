@@ -1,0 +1,5 @@
+﻿analysis,population,criteria,responders,denominator,orr_percent,ci_lower_percent,ci_upper_percent,cr,pr,sd,pd,ne,missing,difference_from_primary_pp,ci_overlaps_primary
+主要分析,FAS,Cheson 2007,3,8,37.5,8.523341413725353,75.51367836334484,1,2,1,1,1,2,0.0,True
+敏感性分析 1,FAS,Lugano 2014,4,8,50.0,15.701277048705798,84.29872295129421,1,3,1,1,0,2,12.5,True
+敏感性分析 2,IRC 疗效可评价集,Cheson 2007,3,6,50.0,11.81172487570252,88.18827512429748,1,2,1,1,1,0,12.5,True
+敏感性分析 3,IRC 疗效可评价集,Lugano 2014,4,6,66.66666666666666,22.277809550351215,95.67281317072582,1,3,1,1,0,0,29.166666666666657,True

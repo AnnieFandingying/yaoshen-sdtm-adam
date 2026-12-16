@@ -1,0 +1,175 @@
+{
+  "invocation_id": "rule_extraction_20261208_175838_8b27e01b",
+  "timestamp": "2026-12-08T17:58:38.644128",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127.pdf",
+      "sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+      "role": "screened_rules",
+      "characters": 83375
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "characters_sent": 20000,
+          "text_sha256": "dad61216d394d0156a26541b726a41bfb7b2b5ef8393a7af382300c6217ccf28"
+        }
+      ],
+      "prompt_characters": 20677
+    },
+    "full_prompt_sha256": "033f32f6d1cac887b025ada82a5ea608131ca13496f65c80350f6c20655cea8c",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "7c02e0f80b973258679fc8116221931ecbb1028fa936c80212d8209d324f6fb3",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 12,
+      "source_quote_match_count": 4,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "FAS定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "FAS要求'with FL confirmed by central lab'，请确认FL（滤泡性淋巴瘤）诊断确认的具体时间窗和标准，以及是否所有入组患者均需中心实验室确认？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "SS定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "SS仅要求至少一次给药，是否包含给药但无任何安全性评估的患者？与Safety supporting analysis set的区别需明确。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_3",
+          "name": "基线定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "同一天评估但实际时间晚于给药时如何处理？SAP未明确若时间顺序未知且未按计划安排的评估，请确认具体判定规则。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_4",
+          "name": "ORR分母",
+          "status": "待人工确认",
+          "evidence": "ORR is defined as the proportion of patients who achieve CR or PR. The denominator for calculating ORR will include all patients in the corresponding analysis population.",
+          "source": "SAP_20261127.pdf",
+          "question": "ORR分母明确为对应分析人群全部患者，请确认是否FAS中所有患者（包括无基线可测量病灶者）均纳入分母？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_5",
+          "name": "BOR定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "BOR的评估窗口期未明确具体访视窗口时点，需确认是否按方案规定的评估间隔并考虑缺失/延迟评估的处理？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_6",
+          "name": "PFS起始时间",
+          "status": "待人工确认",
+          "evidence": "PFS is defined as the time from the first dose of study drug to disease recurrence / PD or death due to any cause, whichever comes first.",
+          "source": "SAP_20261127.pdf",
+          "question": "PFS起始时间为首次给药日期，请确认是否与随机化日期不同？若存在随机化后延迟给药，是否需敏感性分析？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_7",
+          "name": "PFS删失规则D",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "规则D要求'last adequate assessment'，若患者仅有基线评估且无后续评估，是否按A2规则（censored at first dose date）处理？请确认优先顺序。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_8",
+          "name": "PFS删失规则E",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "若新抗肿瘤治疗与PD同日发生，SAP注释4假设进展先于治疗，但规则E似乎未涵盖同日情况，请确认同日时按事件还是删失处理？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_9",
+          "name": "PFS随访时间定义",
+          "status": "待人工确认",
+          "evidence": "PFS follow-up time is defined as the time from the date of the first dose of study drug to the date of the last adequate tumor assessment or progression / death due to any cause.",
+          "source": "SAP_20261127.pdf",
+          "question": "PFS随访时间中'last adequate tumor assessment'是否需按相同规则处理缺失评估？请确认与删失日期的一致性。",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_10",
+          "name": "OS删失规则",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "死亡日期完全缺失但已知死亡时，按删失处理是否合适？需确认是否允许使用规则4.1.2中的替代日期（last known alive date作为死亡日期替代）还是仅作为删失日期？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_11",
+          "name": "DoR删失规则",
+          "status": "待人工确认",
+          "evidence": "The censoring rules for PFS (Table 2) will be applied for patients without disease progression or death after objective response.",
+          "source": "SAP_20261127.pdf",
+          "question": "DoR适用PFS删失规则，但TTR仅用于达到CR/PR的患者，请确认DoR的起点'first objective response'日期是否使用最新扫描日期，与TTR定义一致？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_12",
+          "name": "治疗期间定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "SAP_20261127.pdf",
+          "question": "治疗期间定义中'30 days after last dose'是否包含最后给药当天？请确认暴露时长计算时'last dose date'的定义与4.1.1是否一致。",
+          "evidence_verified": false
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 12, 'source_quote_match_count': 4, 'candidates': [{'id': 'model_candidate_1', 'name': 'FAS定义', 'status': '待人工确认', 'evidence': '模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。', 'source': 'SAP_20261127.pdf', 'question': \"FAS要求'with FL confirmed by central lab'，请确认FL（滤泡性淋巴瘤）诊断确认的具体时间窗和标准，以及是否所有入组患者均需中心实验室确认？\", 'evidence_verified': False}, {'id': 'model_candidate_2', 'name': 'SS定义', 'status': '待人工确认', 'evidence': '..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 25513.113041999997,
+    "provider_request_id": "01a25517488bceeb37ab8bf4a399183c",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "ADSL",
+  "population_flag": "FASFL",
+  "population_value": "Y",
+  "treatment": "TRTAN",
+  "subject": "USUBJID",
+  "age": "AGE",
+  "sex": "SEX",
+  "treatment_emergent": "TRTEMFL",
+  "soc": "AEBODSYS",
+  "pt": "AEDECOD",
+  "change": "CHG",
+  "baseline": "BASE",
+  "response": "RESP",
+  "time": "AVAL",
+  "event": "CNSR"
+}

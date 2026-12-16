@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="08  简单疗效与 KM：只实现预先确认的统计方法">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">08  简单疗效与 KM：只实现预先确认的统计方法</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">不自动推断 estimand，不用默认缺失策略替代 SAP。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  分析模块  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">09</text>
+<rect x="66.0" y="222.0" width="480.0" height="474.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="87.6" y="266.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">连续型疗效</text>
+<text x="87.6" y="333.20000000000005" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">AVAL / CHG / PCHG</text>
+<text x="87.6" y="365.73333333333335" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">描述或指定简单比较</text>
+<text x="87.6" y="398.2666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">适用时使用 ANCOVA</text>
+<text x="87.6" y="430.8" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="87.6" y="463.33333333333337" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">检查终点、访视、模型样本</text>
+<text x="87.6" y="495.8666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">确认协变量、缺失和 CI</text>
+<text x="87.6" y="528.4000000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">输出估计、CI 与指定检验</text>
+<rect x="561.5999999999999" y="222.0" width="480.0" height="474.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="583.1999999999999" y="266.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">二分类疗效</text>
+<text x="583.1999999999999" y="333.20000000000005" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">应答率、CI、简单比较</text>
+<text x="583.1999999999999" y="365.73333333333335" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="583.1999999999999" y="398.2666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">检查应答编码与分母</text>
+<text x="583.1999999999999" y="430.8" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">确认缺失是否算未应答</text>
+<text x="583.1999999999999" y="463.33333333333337" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">核对风险差方向与 CI 方法</text>
+<text x="583.1999999999999" y="495.8666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">检查零格、小样本与类别序</text>
+<text x="583.1999999999999" y="528.4000000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">输出比例、效应和差异</text>
+<rect x="1057.2" y="222.0" width="476.40000000000003" height="474.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1078.8" y="266.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">单终点 KM</text>
+<text x="1078.8" y="333.20000000000005" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">基于已有 ADTTE</text>
+<text x="1078.8" y="365.73333333333335" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">PROC LIFETEST</text>
+<text x="1078.8" y="398.2666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38"></text>
+<text x="1078.8" y="430.8" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">检查时间单位和事件/删失码</text>
+<text x="1078.8" y="463.33333333333337" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">确认指定概率和风险时点</text>
+<text x="1078.8" y="495.8666666666667" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">输出曲线、中位时间及 CI</text>
+<text x="1078.8" y="528.4000000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.666666666666668" font-weight="400" text-anchor="start" fill="#183D38">不重新衍生 ADTTE / Cox</text>
+<rect x="66.0" y="735.6" width="1470.0" height="76.8" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="90.0" y="777.78" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="26.0" font-weight="700" text-anchor="start" fill="#A77822">CNSR 与 EVENT 不可直接改名互换；不支持的方法应阻断并转人工程序处理。</text>
+</svg>

@@ -1,0 +1,175 @@
+{
+  "invocation_id": "rule_extraction_20261209_111729_29f3cb2f",
+  "timestamp": "2026-12-09T11:17:29.309643",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "SAP_20261127.pdf",
+      "sha256": "e8614a85c185a8074e8bd5260f1eb761defc5522be26508d5ad73f20f686cfed",
+      "role": "screened_rules",
+      "characters": 83375
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "SAP_20261127.pdf",
+          "characters_sent": 20000,
+          "text_sha256": "dad61216d394d0156a26541b726a41bfb7b2b5ef8393a7af382300c6217ccf28"
+        }
+      ],
+      "prompt_characters": 20677
+    },
+    "full_prompt_sha256": "033f32f6d1cac887b025ada82a5ea608131ca13496f65c80350f6c20655cea8c",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "8c4005e3a866ac9f291716b069bf81aee4bfb3b7b2c97450ec24bacd70e6943f",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 12,
+      "source_quote_match_count": 0,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "FAS分析集定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "FL确认是否必须由中心实验室完成？若中心实验室结果缺失或延迟，是否纳入FAS需进一步明确。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "SS安全分析集定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "SS中未提及FL确认，是否所有接受至少一剂的患者都纳入？对于无任何安全性评估的患者如何处理？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_3",
+          "name": "基线定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "同日评估被默认视为治疗前，但若实际在给药后完成且无明确信息，如何判定？是否需要额外规则？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_4",
+          "name": "ORR分母定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "对应分析人群指的是FAS还是其他？若患者因缺少可测量病灶或未评估被排除，分母是否调整？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_5",
+          "name": "PFS删失规则（规则A1/A2）",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "A1和A2中，若患者有死亡但死亡日期已知，是否仍按删失处理？需确认与A3的衔接。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_6",
+          "name": "PFS计算（加1/30.4375）",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "PFS时间是否总是加1？若首剂日期与事件日期同日，是否合理？需确认日期的边界。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_7",
+          "name": "OS删失及死亡日期缺失处理",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "死亡日期部分缺失（如仅年/月）时如何处理？完全缺失定义为无任何日期信息吗？",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_8",
+          "name": "暴露持续时间计算",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "此计算分母为7天，但若患者中断治疗后再继续，是否仍简单按首末日计算？需确认是否有中断调整。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_9",
+          "name": "治疗期定义",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "若新抗肿瘤治疗在末次给药后30天内开始，治疗期是否截断至治疗开始日？需明确事件归因。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_10",
+          "name": "数据截止规则",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "对于结束日期在截止日期之后的事件，是否仅当开始日期≤截止日期才纳入？需确认为'ongoing'的处理。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_11",
+          "name": "BOR定义（最佳总体反应）",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "若在进展前开始后续治疗，BOR是否仅基于后续治疗前的评估？需明确后续治疗定义。",
+          "evidence_verified": false
+        },
+        {
+          "id": "model_candidate_12",
+          "name": "TTR定义（仅适用于应答者）",
+          "status": "待人工确认",
+          "evidence": "模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。",
+          "source": "模型未引用已上传文件",
+          "question": "对于未达到CR/PR的患者，TTR在分析中如何处置（是否排除还是视为缺失）？需明确。",
+          "evidence_verified": false
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 12, 'source_quote_match_count': 0, 'candidates': [{'id': 'model_candidate_1', 'name': 'FAS分析集定义', 'status': '待人工确认', 'evidence': '模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。', 'source': '模型未引用已上传文件', 'question': 'FL确认是否必须由中心实验室完成？若中心实验室结果缺失或延迟，是否纳入FAS需进一步明确。', 'evidence_verified': False}, {'id': 'model_candidate_2', 'name': 'SS安全分析集定义', 'status': '待人工确认', 'evidence': '模型提供的引文未能在所列原文件中精确匹配；请人工定位，不能据此确认。', 'so..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 43378.59358300011,
+    "provider_request_id": "01a258ce5f96a1140365ba397b791458",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

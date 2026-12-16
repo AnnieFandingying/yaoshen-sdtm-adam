@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="01  要解决什么问题">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">01  要解决什么问题</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">目标不是自动作出审评结论，而是帮助审阅员更快找到依据、发现并解释差异。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  问题与目标  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">02</text>
+<rect x="66.0" y="210.0" width="414.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="80.4" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">材料</text>
+<rect x="480.0" y="210.0" width="480.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="494.40000000000003" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">回答的问题</text>
+<rect x="960.0" y="210.0" width="576.0" height="63.6" rx="0" fill="#176451" stroke="#FFFFFF"/>
+<text x="974.3999999999999" y="248.85" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="700" text-anchor="start" fill="#FFFFFF">需要关联的对象</text>
+<rect x="66.0" y="273.6" width="414.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">Protocol / 研究方案</text>
+<rect x="480.0" y="273.6" width="480.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="494.40000000000003" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">研究怎样设计？</text>
+<rect x="960.0" y="273.6" width="576.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="974.3999999999999" y="311.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">终点、治疗安排、随访背景</text>
+<rect x="66.0" y="361.20000000000005" width="414.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">SAP / 统计分析计划</text>
+<rect x="480.0" y="361.20000000000005" width="480.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="494.40000000000003" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">应当按什么口径分析？</text>
+<rect x="960.0" y="361.20000000000005" width="576.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="974.3999999999999" y="398.84999999999997" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">人群、基线、访视、分母、缺失</text>
+<rect x="66.0" y="448.8" width="414.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">ADaM 定义 / define.xml</text>
+<rect x="480.0" y="448.8" width="480.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="494.40000000000003" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">分析数据与字段是什么意思？</text>
+<rect x="960.0" y="448.8" width="576.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="974.3999999999999" y="486.45" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">数据集、变量、编码与衍生说明</text>
+<rect x="66.0" y="536.4000000000001" width="414.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="80.4" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">申请人 SAS</text>
+<rect x="480.0" y="536.4000000000001" width="480.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="494.40000000000003" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">实际上怎样计算？</text>
+<rect x="960.0" y="536.4000000000001" width="576.0" height="87.6" rx="0" fill="#FFFFFF" stroke="#CBDDD5"/>
+<text x="974.3999999999999" y="574.05" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">筛选、去重、模型与宏依赖</text>
+<rect x="66.0" y="624.0" width="414.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="80.4" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">TFL / 表、图、列表</text>
+<rect x="480.0" y="624.0" width="480.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="494.40000000000003" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">最终报告了什么？</text>
+<rect x="960.0" y="624.0" width="576.0" height="87.6" rx="0" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="974.3999999999999" y="661.6500000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.0" font-weight="400" text-anchor="start" fill="#183D38">表号、行列、统计量与脚注</text>
+<rect x="66.0" y="744.0" width="1470.0" height="76.8" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="90.0" y="787.5750000000002" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="27.5" font-weight="700" text-anchor="start" fill="#176451">每个复核任务绑定：规则依据 → 字段映射 → 程序步骤 → 结果单元格</text>
+</svg>

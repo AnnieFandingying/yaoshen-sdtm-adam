@@ -1,0 +1,112 @@
+{
+  "invocation_id": "rule_extraction_20261207_232801_83ce2076",
+  "timestamp": "2026-12-07T23:28:01.599494",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "sap_excerpt.txt",
+      "sha256": "",
+      "role": "screened_rules",
+      "characters": 228
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_candidates-v1",
+    "variables": {
+      "selected_file_count": 1,
+      "selected_files": [
+        {
+          "filename": "sap_excerpt.txt",
+          "characters_sent": 228,
+          "text_sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c"
+        }
+      ],
+      "prompt_characters": 438
+    },
+    "full_prompt_sha256": "f89cfabfac30bd819685e4b7df253c8ac5d03bccdaa69a953cd9db4c36d9b164",
+    "full_prompt_preview": "[已脱敏] rule_candidates 请求，包含 1 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "2dba6dc448eb98f240d2a9027172976377de8cc521eeb30a7ed1a3cc7f28212c",
+    "result": {
+      "task": "rule_candidates",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 5,
+      "source_quote_match_count": 5,
+      "candidates": [
+        {
+          "id": "model_candidate_1",
+          "name": "全分析集定义",
+          "status": "待人工确认",
+          "evidence": "全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。",
+          "source": "sap_excerpt.txt",
+          "question": "该FAS定义是否符合实际SAP？文本为合成演示，请确认真实SAP中FAS定义是否一致。",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_2",
+          "name": "主要疗效分析原则",
+          "status": "待人工确认",
+          "evidence": "主要疗效按随机分组进行分析",
+          "source": "sap_excerpt.txt",
+          "question": "按随机分组分析是否指ITT原则？需确认分析集和缺失数据处理方法。",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_3",
+          "name": "基线描述纳入标准",
+          "status": "待人工确认",
+          "evidence": "ADSL 中 FASFL='Y' 的受试者纳入基线描述。",
+          "source": "sap_excerpt.txt",
+          "question": "FASFL变量是否在ADSL中定义？需确认FASFL的具体生成规则。",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_4",
+          "name": "年龄汇总统计",
+          "status": "待人工确认",
+          "evidence": "基线年龄以连续变量汇总，采用均值、标准差、中位数、四分位数、最小值和最大值",
+          "source": "sap_excerpt.txt",
+          "question": "汇总统计量是否完整？是否需包括缺失值数量？",
+          "evidence_verified": true
+        },
+        {
+          "id": "model_candidate_5",
+          "name": "性别频数统计",
+          "status": "待人工确认",
+          "evidence": "性别按治疗组列示频数。",
+          "source": "sap_excerpt.txt",
+          "question": "频数是否需包括百分比？是否需进行组间比较？",
+          "evidence_verified": true
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_candidates', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 5, 'source_quote_match_count': 5, 'candidates': [{'id': 'model_candidate_1', 'name': '全分析集定义', 'status': '待人工确认', 'evidence': '全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。', 'source': 'sap_excerpt.txt', 'question': '该FAS定义是否符合实际SAP？文本为合成演示，请确认真实SAP中FAS定义是否一致。', 'evidence_verified': True}, {'id': 'model_candidate_2', 'name': '主要疗效分析原则', 'status': '待人工确认', 'evidence': '主要疗效按随机分组进行分析', 'source': 'sap_excerpt.txt', '..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 7876.758958,
+    "provider_request_id": "01a2511e83678260aa6c3cbafb81688e",
+    "provider_status_code": null
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "invocation_id": "rule_extraction_20261207_202615_bf97f551",
+  "timestamp": "2026-12-07T20:26:15.318473",
+  "task_type": "rule_extraction",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Pro",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "sap_excerpt.txt",
+      "sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c",
+      "role": "screened_rules",
+      "characters": 228
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule-candidates-v2",
+    "variables": {
+      "selected_file_count": 1
+    },
+    "full_prompt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "full_prompt_preview": ""
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "error",
+    "sha256": null,
+    "preview": "None"
+  },
+  "execution": {
+    "success": false,
+    "error_message": "模型服务返回 HTTP 503；未采纳模型结果。服务端说明：System is too busy now. Please try again later.",
+    "execution_time_ms": null
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

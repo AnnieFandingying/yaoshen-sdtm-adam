@@ -1,0 +1,88 @@
+{
+  "invocation_id": "rule_comparison_20261208_000759_b19313c7",
+  "timestamp": "2026-12-08T00:07:59.676228",
+  "task_type": "rule_comparison",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Pro",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "sap_excerpt.txt",
+      "sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c",
+      "role": "screened_rules",
+      "characters": 228
+    },
+    {
+      "filename": "applicant_baseline.sas",
+      "sha256": "e64f5f74e8a014f688debcc3d28d137f5dbd6fb3667b746cce1cca91a644dccb",
+      "role": "applicant_sas",
+      "characters": 725
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_code_comparison-v1",
+    "variables": {
+      "selected_file_count": 2,
+      "selected_files": [
+        {
+          "filename": "sap_excerpt.txt",
+          "characters_sent": 228,
+          "text_sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c"
+        },
+        {
+          "filename": "applicant_baseline.sas",
+          "characters_sent": 725,
+          "text_sha256": "e64f5f74e8a014f688debcc3d28d137f5dbd6fb3667b746cce1cca91a644dccb"
+        }
+      ],
+      "prompt_characters": 1395
+    },
+    "full_prompt_sha256": "081fd9e7d4b88c63afdb7b19c418f948195e0abd6042327db7f3088b1950d35c",
+    "full_prompt_preview": "[已脱敏] rule_code_comparison 请求，包含 2 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "bc71b3cdc106b0587dbf5594a3f07ab853891e0cd3c17d282b120b8b674d121a",
+    "result": {
+      "task": "rule_code_comparison",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Pro",
+      "candidate_count": 1,
+      "source_quote_match_count": 1,
+      "candidates": [
+        {
+          "rule_source": "sap_excerpt.txt",
+          "rule_quote": "主要疗效按随机分组进行分析",
+          "sas_source": "applicant_baseline.sas",
+          "sas_quote": "class TRTAN;",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "核对实际分析集与分组规则",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_code_comparison', 'provider_model': 'deepseek-ai/DeepSeek-V4-Pro', 'candidate_count': 1, 'source_quote_match_count': 1, 'candidates': [{'rule_source': 'sap_excerpt.txt', 'rule_quote': '主要疗效按随机分组进行分析', 'sas_source': 'applicant_baseline.sas', 'sas_quote': 'class TRTAN;', 'candidate_assessment': 'insufficient_evidence', 'question': '核对实际分析集与分组规则', 'evidence_verified': True, 'status': '待人工核对'}]}"
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 0.06466599999999101,
+    "provider_request_id": null,
+    "provider_status_code": null
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}

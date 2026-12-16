@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="10  长任务靠状态与检查点恢复">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1599.9999599999999" height="900.0" rx="0" fill="#FFFFFF" stroke="#FFFFFF"/>
+<rect x="54.0" y="52.8" width="7.199999999999999" height="54.0" rx="0" fill="#176451" stroke="#176451"/>
+<text x="81.60000000000001" y="92.25" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="45.0" font-weight="700" text-anchor="start" fill="#183D38">10  长任务靠状态与检查点恢复</text>
+<text x="81.60000000000001" y="146.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="22.0" font-weight="400" text-anchor="start" fill="#61766F">等待专家、补材料或外部 SAS 时保存任务，不让模型持续运行。</text>
+<polyline points="66.0,846.0 1536.0,846.0" fill="none" stroke="#CBDDD5" stroke-width="1.3333333333333333" />
+<text x="66.0" y="873.46" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="15.333333333333334" font-weight="400" text-anchor="start" fill="#61766F">统计审评 AI PoC · V3.2  |  任务状态图  |  目标设计；现状见第 20 页</text>
+<text x="1532.3999999999999" y="872.65" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="18.333333333333332" font-weight="400" text-anchor="end" fill="#176451">11</text>
+<rect x="72.0" y="228.0" width="332.4" height="168.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="93.60000000000001" y="272.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">已登记 / 已解析</text>
+<text x="93.60000000000001" y="336.72" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.0" font-weight="400" text-anchor="start" fill="#183D38">材料版本与哈希</text>
+<rect x="446.40000000000003" y="228.0" width="332.4" height="168.0" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="468.00000000000006" y="272.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">待规则确认</text>
+<text x="468.00000000000006" y="336.72" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.0" font-weight="400" text-anchor="start" fill="#183D38">规则、映射与未决项</text>
+<rect x="820.8" y="228.0" width="332.4" height="168.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="842.4" y="272.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">可生成 / 程序复核</text>
+<text x="842.4" y="336.72" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.0" font-weight="400" text-anchor="start" fill="#183D38">确认快照与代码版本</text>
+<rect x="1195.2" y="228.0" width="332.4" height="168.0" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="1216.8000000000002" y="272.7" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">待 SAS / 执行中</text>
+<text x="1216.8000000000002" y="336.72" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.0" font-weight="400" text-anchor="start" fill="#183D38">环境、作业号及幂等键</text>
+<polyline points="404.40000000000003,312.0 446.40000000000003,312.0" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<polyline points="778.8000000000001,312.0 820.8,312.0" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<polyline points="1153.1999999999998,312.0 1195.2,312.0" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="1195.2" y="504.0" width="332.4" height="171.6" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="1216.8000000000002" y="548.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">待差异复核</text>
+<text x="1216.8000000000002" y="612.72" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.0" font-weight="400" text-anchor="start" fill="#183D38">Log、结果、问题与决定</text>
+<rect x="820.8" y="504.0" width="332.4" height="171.6" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="842.4" y="548.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#176451">已归档</text>
+<text x="842.4" y="612.72" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.0" font-weight="400" text-anchor="start" fill="#183D38">签核证据与原版本快照</text>
+<polyline points="1362.0,396.0 1362.0,504.0" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<polyline points="1195.2,589.2 1153.1999999999998,589.2" fill="none" stroke="#176451" stroke-width="2.5" marker-end="url(#a)" />
+<rect x="72.0" y="504.0" width="705.6" height="171.6" rx="12" fill="#FFF4DE" stroke="#CBDDD5"/>
+<text x="93.60000000000001" y="548.6999999999999" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="30.0" font-weight="700" text-anchor="start" fill="#A77822">异常：等待资料 / 执行失败 / 需返工</text>
+<text x="93.60000000000001" y="612.875" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">保存检查点；先查原作业，不盲目重提。</text>
+<text x="93.60000000000001" y="642.3583333333333" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="24.166666666666668" font-weight="400" text-anchor="start" fill="#183D38">SAP 或输入改变：受影响的确认与下游结果失效。</text>
+<polyline points="1195.2,484.8 1195.2,448.8 612.0,448.8 612.0,396.0" fill="none" stroke="#A77822" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#a)" />
+<text x="720.0" y="431.40000000000003" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start" fill="#A77822">差异返工：重新确认并复算</text>
+<rect x="66.0" y="738.0" width="1470.0" height="76.8" rx="12" fill="#EFF6F2" stroke="#CBDDD5"/>
+<text x="90.0" y="780.0250000000001" font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif" font-size="25.833333333333332" font-weight="700" text-anchor="start" fill="#176451">恢复依据是结构化检查点与版本；聊天历史不能替代研究规则、审批和运行证据。</text>
+</svg>

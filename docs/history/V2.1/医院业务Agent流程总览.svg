@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1320" viewBox="0 0 1600 1320" role="img" aria-label="医院统计审评 Agent｜业务运行流程">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L8,5 L0,9" fill="none" stroke="#638379" stroke-width="1.6"/></marker>
+  <marker id="amber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,1 L8,5 L0,9" fill="none" stroke="#b48b42" stroke-width="1.6"/></marker>
+</defs>
+<rect width="1600" height="1320" fill="#fff"/>
+<g font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif" fill="#173d35">
+<text x="65" y="72" font-size="43" font-weight="700">医院统计审评 Agent｜业务运行流程</text>
+<text x="65" y="119" font-size="25" fill="#5c726b">目标设计 V2.1 · Skill 属于医院业务 Agent · 研究口径以本研究经确认的 Protocol / SAP 为准</text>
+<line x1="65" y1="147" x2="1535" y2="147" stroke="#d6e4de" stroke-width="2"/>
+
+<rect x="130" y="190" width="900" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="158" y="233" font-size="32" font-weight="600" fill="#176451">1  登记与解析研究资料</text>
+<text x="158" y="275" font-size="28" font-weight="400" fill="#173d35">Protocol / SAP / define.xml / 申请人 SAS / TFL</text>
+<path d="M580 303 V338" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" />
+<rect x="130" y="340" width="900" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="158" y="383" font-size="32" font-weight="600" fill="#176451">2  Agent 识别任务并加载已发布 Skill</text>
+<text x="158" y="425" font-size="28" font-weight="400" fill="#173d35">固定本次 Skill 版本，检查任务适用范围与输入条件</text>
+<path d="M580 453 V488" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" />
+<rect x="130" y="490" width="900" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="158" y="533" font-size="32" font-weight="600" fill="#176451">3  Agent 编排本地工具，汇总审阅候选</text>
+<text x="158" y="575" font-size="28" font-weight="400" fill="#173d35">规则证据 · ADaM 字段映射 · SAS 风险 · 候选依赖</text>
+<path d="M580 603 V638" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" />
+<rect x="130" y="640" width="900" height="112" rx="15" fill="#fff5e1" stroke="#d4b478" stroke-width="2"/>
+<text x="158" y="683" font-size="32" font-weight="600" fill="#a06c22">4  统计审阅员逐项确认规则与映射</text>
+<text x="158" y="725" font-size="28" font-weight="400" fill="#173d35">证据不足或有歧义时补材料、修改映射或保留阻断</text>
+<path d="M580 753 V788" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" />
+<rect x="130" y="790" width="900" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="158" y="833" font-size="32" font-weight="600" fill="#176451">5  模板生成复核 SAS，在受控环境执行</text>
+<text x="158" y="875" font-size="28" font-weight="400" fill="#173d35">仅使用已确认规则；中心 SAS 接入需另行建设与验证</text>
+<path d="M580 903 V938" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" />
+<rect x="130" y="940" width="900" height="112" rx="15" fill="#fff5e1" stroke="#d4b478" stroke-width="2"/>
+<text x="158" y="983" font-size="32" font-weight="600" fill="#a06c22">6  检查 Log、比较结果并独立复核</text>
+<text x="158" y="1025" font-size="28" font-weight="400" fill="#173d35">核对方法及数值；定位分母、去重、映射或版本差异</text>
+<path d="M580 1053 V1088" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" />
+<rect x="130" y="1090" width="900" height="112" rx="15" fill="#f0f7f4" stroke="#a8c8bb" stroke-width="2"/>
+<text x="158" y="1133" font-size="32" font-weight="600" fill="#176451">7  归档证据、版本与人工决定</text>
+<text x="158" y="1175" font-size="28" font-weight="400" fill="#173d35">经授权的反馈进入独立的 Skill 持续改进流程</text>
+<path d="M130 696 H80 V546 H128" fill="none" stroke="#b48b42" stroke-width="3" marker-end="url(#amber)" />
+<text x="57" y="674" transform="rotate(-90 57 674)" font-size="23" fill="#a06c22">补证据 / 重新检查</text>
+<path d="M1030 996 H1080 V696 H1032" fill="none" stroke="#b48b42" stroke-width="3" marker-end="url(#amber)" />
+<text x="1106" y="937" transform="rotate(-90 1106 937)" font-size="23" fill="#a06c22">有差异：追溯与再确认</text>
+<text x="605" y="1082" font-size="23" font-weight="400" fill="#176451">符合预设标准并人工确认</text>
+<rect x="1140" y="190" width="400" height="350" rx="16" fill="#f8faf9" stroke="#d4e0da" stroke-width="2"/>
+<text x="1165" y="236" font-size="30" font-weight="600" fill="#176451">医院业务 Skill 库</text>
+<text x="1165" y="289" font-size="26" font-weight="400" fill="#173d35">基线 / AE / 疗效 / KM</text>
+<text x="1165" y="331" font-size="26" font-weight="400" fill="#173d35">检查清单与证据要求</text>
+<text x="1165" y="373" font-size="26" font-weight="400" fill="#173d35">工具白名单与输出规范</text>
+<text x="1165" y="415" font-size="26" font-weight="400" fill="#173d35">模板引用与回归案例</text>
+<text x="1165" y="457" font-size="26" font-weight="400" fill="#173d35">版本、责任人及审批状态</text>
+<path d="M1140 396 H1032" fill="none" stroke="#638379" stroke-width="3" marker-end="url(#arrow)" />
+<rect x="1140" y="590" width="400" height="365" rx="16" fill="#f8faf9" stroke="#d4e0da" stroke-width="2"/>
+<text x="1165" y="636" font-size="30" font-weight="600" fill="#176451">每项任务交付</text>
+<text x="1165" y="689" font-size="26" font-weight="400" fill="#173d35">规则卡片与原文引用</text>
+<text x="1165" y="731" font-size="26" font-weight="400" fill="#173d35">字段映射及确认状态</text>
+<text x="1165" y="773" font-size="26" font-weight="400" fill="#173d35">风险、缺项和待审问题</text>
+<text x="1165" y="815" font-size="26" font-weight="400" fill="#173d35">SAS 候选程序与 Log</text>
+<text x="1165" y="857" font-size="26" font-weight="400" fill="#173d35">汇总差异及处置记录</text>
+<text x="1165" y="899" font-size="26" font-weight="400" fill="#173d35">材料 / Skill / 工具版本</text>
+<rect x="1140" y="1005" width="400" height="230" rx="16" fill="#f8faf9" stroke="#d4e0da" stroke-width="2"/>
+<text x="1165" y="1051" font-size="30" font-weight="600" fill="#176451">当前原型边界</text>
+<text x="1165" y="1104" font-size="26" font-weight="400" fill="#173d35">已有固定工具编排</text>
+<text x="1165" y="1146" font-size="26" font-weight="400" fill="#173d35">业务 Skill 库待接入</text>
+<text x="1165" y="1188" font-size="26" font-weight="400" fill="#173d35">持续改进闭环待建设</text>
+<text x="65" y="1286" font-size="24" font-weight="400" fill="#5c726b">Agent 组织工作，Skill 复用方法；规则和审评结论由人确认。详细节点与分支见同目录 Mermaid 源文件。</text>
+</g></svg>

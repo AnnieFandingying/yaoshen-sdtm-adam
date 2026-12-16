@@ -1,0 +1,128 @@
+{
+  "invocation_id": "rule_comparison_20261208_100004_fbfcb329",
+  "timestamp": "2026-12-08T10:00:04.486971",
+  "task_type": "rule_comparison",
+  "model": {
+    "name": "deepseek-ai/DeepSeek-V4-Flash",
+    "version": "provider-reported-or-configured",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "top_p": 1.0
+  },
+  "input_materials": [
+    {
+      "filename": "sap_excerpt.txt",
+      "sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c",
+      "role": "screened_rules",
+      "characters": 228
+    },
+    {
+      "filename": "applicant_baseline.sas",
+      "sha256": "e64f5f74e8a014f688debcc3d28d137f5dbd6fb3667b746cce1cca91a644dccb",
+      "role": "applicant_sas",
+      "characters": 725
+    }
+  ],
+  "prompt": {
+    "template_version": "review-rule_code_comparison-v1",
+    "variables": {
+      "selected_file_count": 2,
+      "selected_files": [
+        {
+          "filename": "sap_excerpt.txt",
+          "characters_sent": 228,
+          "text_sha256": "9d9fa3bcc3a4dd04e727e0963e85cee23f40df89da1385037ef2fe1ccfeb355c"
+        },
+        {
+          "filename": "applicant_baseline.sas",
+          "characters_sent": 725,
+          "text_sha256": "e64f5f74e8a014f688debcc3d28d137f5dbd6fb3667b746cce1cca91a644dccb"
+        }
+      ],
+      "prompt_characters": 1395
+    },
+    "full_prompt_sha256": "081fd9e7d4b88c63afdb7b19c418f948195e0abd6042327db7f3088b1950d35c",
+    "full_prompt_preview": "[已脱敏] rule_code_comparison 请求，包含 2 份所选材料；正文未写入调用清单。"
+  },
+  "retrieval_config": null,
+  "component_versions": {
+    "agent": "role-filtered-tool-orchestrator"
+  },
+  "validation_set_version": null,
+  "output": {
+    "format": "verified_review_candidates",
+    "sha256": "a595dfdbcce50f51038a45a3d67738818df77ecaf5481b79a3c947e7e0058377",
+    "result": {
+      "task": "rule_code_comparison",
+      "provider_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "candidate_count": 5,
+      "source_quote_match_count": 5,
+      "candidates": [
+        {
+          "rule_source": "sap_excerpt.txt",
+          "rule_quote": "全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。主要疗效按随机分组进行分析，ADSL 中 FASFL='Y' 的受试者纳入基线描述。",
+          "sas_source": "applicant_baseline.sas",
+          "sas_quote": "where FASFL = 'Y';",
+          "candidate_assessment": "possible_match",
+          "question": "代码使用FASFL='Y'筛选受试者，与规则中FAS定义和纳入基线描述一致，但未验证是否所有FASFL='Y'的受试者均满足随机后至少接受一次研究治疗。",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "rule_source": "sap_excerpt.txt",
+          "rule_quote": "基线年龄以连续变量汇总，采用均值、标准差、中位数、四分位数、最小值和最大值；",
+          "sas_source": "applicant_baseline.sas",
+          "sas_quote": "proc means data=work.baseline_unique n mean std median q1 q3 min max; class TRTAN; var AGE; run;",
+          "candidate_assessment": "possible_match",
+          "question": "代码按TRTAN分组计算年龄的均值、标准差、中位数、四分位数等，与规则要求的汇总统计量相符，但规则未指定按治疗组分组，而代码使用TRTAN作为分组变量，需确认TRTAN是否为随机分组变量。",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "rule_source": "sap_excerpt.txt",
+          "rule_quote": "性别按治疗组列示频数。",
+          "sas_source": "applicant_baseline.sas",
+          "sas_quote": "proc freq data=work.baseline_unique; tables TRTAN * SEX / missing; run;",
+          "candidate_assessment": "possible_match",
+          "question": "代码使用TRTAN*SEX的交叉表展示频数，符合规则要求，但规则未明确是否包含缺失值，代码使用了/missing选项，需确认是否恰当。",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "rule_source": "sap_excerpt.txt",
+          "rule_quote": "基线年龄以连续变量汇总，采用均值、标准差、中位数、四分位数、最小值和最大值；",
+          "sas_source": "applicant_baseline.sas",
+          "sas_quote": "if AGE = 18 then AGE = 19; /* Deliberate review issue: changes observed age. */",
+          "candidate_assessment": "possible_difference",
+          "question": "代码在汇总前修改了AGE值（18改为19），而规则要求汇总基线年龄，未提及允许修改原始数据，这可能影响统计结果的真实性，需核实该修改是否属于已批准的处理方式。",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        },
+        {
+          "rule_source": "sap_excerpt.txt",
+          "rule_quote": "全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。",
+          "sas_source": "applicant_baseline.sas",
+          "sas_quote": "proc sort data=work.baseline_input out=work.baseline_unique nodupkey; by USUBJID; run;",
+          "candidate_assessment": "insufficient_evidence",
+          "question": "代码按USUBJID去重，但规则未明确ADSL中受试者是否唯一，若ADSL本身每个受试者一条记录，去重不会改变数据，但若存在重复，可能影响分析，需确认数据结构和去重的必要性。",
+          "evidence_verified": true,
+          "status": "待人工核对"
+        }
+      ]
+    },
+    "preview": "{'task': 'rule_code_comparison', 'provider_model': 'deepseek-ai/DeepSeek-V4-Flash', 'candidate_count': 5, 'source_quote_match_count': 5, 'candidates': [{'rule_source': 'sap_excerpt.txt', 'rule_quote': \"全分析集（FAS）定义为随机后至少接受一次研究治疗的受试者。主要疗效按随机分组进行分析，ADSL 中 FASFL='Y' 的受试者纳入基线描述。\", 'sas_source': 'applicant_baseline.sas', 'sas_quote': \"where FASFL = 'Y';\", 'candidate_assessment': 'possible_match', 'question': \"代码使用FASFL='Y'筛选受试者，与规则中FAS定义和纳入基线描述一致，但未验证是否所有FASFL='Y'的受试者均满足随机后至少接受一次研究治疗。\", 'evidence_veri..."
+  },
+  "execution": {
+    "success": true,
+    "error_message": null,
+    "execution_time_ms": 9942.219832999399,
+    "provider_request_id": "01a2536118a3167b66a506c3981b7fd5",
+    "provider_status_code": 200
+  },
+  "review": {
+    "reviewed": false,
+    "reviewer": null,
+    "decision": null,
+    "notes": null
+  }
+}
